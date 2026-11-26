@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\begin{axis}[xbar stacked,bar width=10pt,width=0.80\linewidth,height=44mm,xmin=0,xmax=100,
+ ymin=0.4,ymax=3.6,y dir=reverse,ytick={1,2,3},yticklabels={All (152),Agent (100),Reference (52)},
+ xlabel={Weighted share of removable source units (\%)},tick label style={font=\footnotesize},
+ label style={font=\footnotesize},xmajorgrids,grid style={black!8},
+ legend cell align=left,legend style={font=\scriptsize,at={(0.5,1.04)},anchor=south,legend columns=3,draw=none}]
+\addplot[fill=okverm,draw=white,line width=0.4pt] coordinates {(13.71,1) (14.15,2) (12.25,3)};
+\addlegendentry{No value}
+\addplot[fill=okorange!70,draw=white,line width=0.4pt] coordinates {(22.00,1) (14.87,2) (45.76,3)};
+\addlegendentry{Readability only}
+\addplot[fill=okblue!45,draw=white,line width=0.4pt] coordinates {(33.53,1) (33.97,2) (32.07,3)};
+\addlegendentry{Plausible behavioral value}
+\addplot[fill=okblue,draw=white,line width=0.4pt] coordinates {(29.22,1) (35.01,2) (9.93,3)};
+\addlegendentry{Required by the issue}
+\addplot[fill=okgrey!50,draw=white,line width=0.4pt] coordinates {(1.54,1) (2.01,2) (0.00,3)};
+\addlegendentry{Unclear}
+\end{axis}
+\end{tikzpicture}

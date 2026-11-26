@@ -1,0 +1,2342 @@
+{
+ "date": "2026-11-25",
+ "source": "Scopus Search API",
+ "results": {
+  "Q1 agent patches": {
+   "query": "TITLE-ABS-KEY((\"coding agent*\" OR agentic OR \"LLM-based agent*\" OR \"software engineering agent*\") AND (patch* OR repair OR \"issue resolution\") AND (SWE-bench OR repository-level OR \"GitHub issue*\")) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 47,
+   "top25_by_citations": [
+    {
+     "dc:title": "Evaluating Agent-based Program Repair at Google",
+     "dc:creator": "Rondon P.",
+     "prism:publicationName": "IEEE ACM International Conference on Software Engineering Software Engineering in Practice",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/ICSE-SEIP66354.2025.00038",
+     "citedby-count": "17"
+    },
+    {
+     "dc:title": "Evaluating Software Development Agents: Patch Patterns, Code Quality, and Issue Complexity in Real-World GitHub Scenarios",
+     "dc:creator": "Chen Z.",
+     "prism:publicationName": "Proceedings 2025 IEEE International Conference on Software Analysis Evolution and Reengineering Saner 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/SANER64311.2025.00068",
+     "citedby-count": "15"
+    },
+    {
+     "dc:title": "Alibaba LingmaAgent: Improving Automated Issue Resolution via Comprehensive Repository Exploration",
+     "dc:creator": "Ma Y.",
+     "prism:publicationName": "Proceedings of the ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2025-07-28",
+     "prism:doi": "10.1145/3696630.3728549",
+     "citedby-count": "13"
+    },
+    {
+     "dc:title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+     "dc:creator": "Zan D.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": null,
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Coding Agents: A Comprehensive Survey of Automated Bug Fixing Systems and Benchmarks",
+     "dc:creator": "Puvvadi M.",
+     "prism:publicationName": "2025 IEEE 14th International Conference on Communication Systems and Network Technologies Csnt 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/CSNT64827.2025.10968728",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Process-Centric Analysis of Agentic Software Systems",
+     "dc:creator": "Liu S.",
+     "prism:publicationName": "Proceedings of the ACM on Programming Languages",
+     "prism:coverDate": "2026-04-10",
+     "prism:doi": "10.1145/3798271",
+     "citedby-count": "7"
+    },
+    {
+     "dc:title": "UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench",
+     "dc:creator": "Yu B.",
+     "prism:publicationName": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.18653/v1/2025.acl-long.189",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Code generation with large language models: a survey from neural program synthesis to autonomous software development",
+     "dc:creator": "G\u00fclmez B.",
+     "prism:publicationName": "Applied Intelligence",
+     "prism:coverDate": "2026-04-01",
+     "prism:doi": "10.1007/s10489-026-07230-0",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Are \"solved Issues\" in SWE-bench Really Solved Correctly? An Empirical Study",
+     "dc:creator": "Wang Y.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering ICSE 2026",
+     "prism:coverDate": "2026-09-11",
+     "prism:doi": "10.1145/3744916.3764576",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Abstain and Validate: A Dual-LLM Policy for Reducing Noise in Agentic Program Repair",
+     "dc:creator": "Cambronero J.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering Software Engineering in Practice ICSE Seip 2026",
+     "prism:coverDate": "2026-07-11",
+     "prism:doi": "10.1145/3786583.3786858",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+     "dc:creator": "Raghavendra M.",
+     "prism:publicationName": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.18653/v1/2026.acl-long.697",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "TDFlow: Agentic Workflows for Test Driven Development",
+     "dc:creator": "Han K.",
+     "prism:publicationName": "Eacl 2026 19th Conference of the European Chapter of the Association for Computational Linguistics Proceedings of the Conference Vol 1 Long Papers",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.18653/v1/2026.eacl-long.70",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "NEMOTRON-CORTEXA: Enhancing LLM Agents for Software Engineering Tasks via Improved Localization and Solution Diversity",
+     "dc:creator": "Sohrabizadeh A.",
+     "prism:publicationName": "Proceedings of Machine Learning Research",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": null,
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Unified Software Engineering Agent as AI Software Engineer",
+     "dc:creator": "Applis L.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering ICSE 2026",
+     "prism:coverDate": "2026-09-11",
+     "prism:doi": "10.1145/3744916.3773202",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Exploring the Relationship Between Code Metrics and the Ability of Large Language Models to Solve Code Issues",
+     "dc:creator": "Ramirez O.",
+     "prism:publicationName": "2025 IEEE 16th International Conference on Cognitive Infocommunications Coginfocom 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/CogInfoCom66819.2025.11200869",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "MigrationBench: Repository-Level Code Migration Benchmark from Java 8",
+     "dc:creator": "Liu L.",
+     "prism:publicationName": "Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+     "prism:coverDate": "2026-08-08",
+     "prism:doi": "10.1145/3770855.3817526",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents",
+     "dc:creator": "Gao P.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering ICSE 2026",
+     "prism:coverDate": "2026-09-11",
+     "prism:doi": "10.1145/3744916.3773250",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Planning as graphs: Adaptive agentic planning for LLM agents",
+     "dc:creator": "Zhuang Y.",
+     "prism:publicationName": "Expert Systems with Applications",
+     "prism:coverDate": "2027-01-01",
+     "prism:doi": "10.1016/j.eswa.2026.133777",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Issue2Test: Generating Reproducing Test Cases from Issue Reports",
+     "dc:creator": "Nashid N.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering ICSE 2026",
+     "prism:coverDate": "2026-09-11",
+     "prism:doi": "10.1145/3744916.3773129",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Thinking Longer, Not Larger: Enhancing Software Engineering Agents via Scaling Test-Time Compute",
+     "dc:creator": "Ma Y.",
+     "prism:publicationName": "Proceedings 2025 40th IEEE ACM International Conference on Automated Software Engineering Ase 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/ASE63991.2025.00309",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "PatchPilot: A Cost-Efficient Software Engineering Agent with Early Attempts on Formal Verification",
+     "dc:creator": "Li H.",
+     "prism:publicationName": "Proceedings of Machine Learning Research",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": null,
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "LLM Agents Can See Code Repositories",
+     "dc:creator": "Ma D.",
+     "prism:publicationName": "Proceedings 2026 Proceedings of the 41st IEEE ACM International Conference on Automated Software Engineering Ase 2026",
+     "prism:coverDate": "2026-10-07",
+     "prism:doi": "10.1145/3832783.3834363",
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "Coordinating Agents on a Shared Git Workspace: An Empirical Study of Action-Space Observation for Agentic Software Engineering",
+     "dc:creator": "\u00d6zayt\u00fcrk H.",
+     "prism:publicationName": "Leibniz International Proceedings in Informatics Lipics",
+     "prism:coverDate": "2026-10-05",
+     "prism:doi": "10.4230/LIPIcs.ESEM.2026.18",
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents",
+     "dc:creator": "Xiang J.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 48th International Conference on Software Engineering ICSE 2026",
+     "prism:coverDate": "2026-09-11",
+     "prism:doi": "10.1145/3744916.3773108",
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "Cost-Effective Repository Exploration for Agentic Issue Localization",
+     "dc:creator": "Al Awad M.N.",
+     "prism:publicationName": "Agenticdev 2026 Proceedings of the 1st International Workshop on Agentic AI for Next Generation Software Development Co Located with Ase 2026",
+     "prism:coverDate": "2026-10-08",
+     "prism:doi": "10.1145/3843282.3844422",
+     "citedby-count": "0"
+    }
+   ]
+  },
+  "Q2 patch minimality": {
+   "query": "TITLE-ABS-KEY((\"program repair\" OR patch*) AND (minimal* OR minimiz* OR concise* OR \"unnecessary edit*\" OR \"redundant edit*\" OR \"code slop\" OR bloat)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 4111,
+   "top25_by_citations": [
+    {
+     "dc:title": "DTAM: Dense tracking and mapping in real-time",
+     "dc:creator": "Newcombe R.A.",
+     "prism:publicationName": "Proceedings of the IEEE International Conference on Computer Vision",
+     "prism:coverDate": "2011-12-01",
+     "prism:doi": "10.1109/ICCV.2011.6126513",
+     "citedby-count": "2000"
+    },
+    {
+     "dc:title": "Image classification with the fisher vector: Theory and practice",
+     "dc:creator": "S\u00e1nchez J.",
+     "prism:publicationName": "International Journal of Computer Vision",
+     "prism:coverDate": "2013-12-01",
+     "prism:doi": "10.1007/s11263-013-0636-x",
+     "citedby-count": "1373"
+    },
+    {
+     "dc:title": "Visual tracking via adaptive structural local sparse appearance model",
+     "dc:creator": "Jia X.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2012-10-01",
+     "prism:doi": "10.1109/CVPR.2012.6247880",
+     "citedby-count": "1344"
+    },
+    {
+     "dc:title": "Image Quality Assessment: Unifying Structure and Texture Similarity",
+     "dc:creator": "Ding K.",
+     "prism:publicationName": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+     "prism:coverDate": "2022-05-01",
+     "prism:doi": "10.1109/TPAMI.2020.3045810",
+     "citedby-count": "1317"
+    },
+    {
+     "dc:title": "Deep learning for digital pathology image analysis: A comprehensive tutorial with selected use cases",
+     "dc:creator": "Janowczyk A.",
+     "prism:publicationName": "Journal of Pathology Informatics",
+     "prism:coverDate": "2016-01-29",
+     "prism:doi": "10.4103/2153-3539.186902",
+     "citedby-count": "1251"
+    },
+    {
+     "dc:title": "Robust visual inertial odometry using a direct EKF-based approach",
+     "dc:creator": "Bloesch M.",
+     "prism:publicationName": "IEEE International Conference on Intelligent Robots and Systems",
+     "prism:coverDate": "2015-12-11",
+     "prism:doi": "10.1109/IROS.2015.7353389",
+     "citedby-count": "971"
+    },
+    {
+     "dc:title": "Group-based sparse representation for image restoration",
+     "dc:creator": "Zhang J.",
+     "prism:publicationName": "IEEE Transactions on Image Processing",
+     "prism:coverDate": "2014-01-01",
+     "prism:doi": "10.1109/TIP.2014.2323127",
+     "citedby-count": "807"
+    },
+    {
+     "dc:title": "Coupled dictionary training for image super-resolution",
+     "dc:creator": "Yang J.",
+     "prism:publicationName": "IEEE Transactions on Image Processing",
+     "prism:coverDate": "2012-07-27",
+     "prism:doi": "10.1109/TIP.2012.2192127",
+     "citedby-count": "800"
+    },
+    {
+     "dc:title": "IoT SENTINEL: Automated Device-Type Identification for Security Enforcement in IoT",
+     "dc:creator": "Miettinen M.",
+     "prism:publicationName": "Proceedings International Conference on Distributed Computing Systems",
+     "prism:coverDate": "2017-07-13",
+     "prism:doi": "10.1109/ICDCS.2017.283",
+     "citedby-count": "709"
+    },
+    {
+     "dc:title": "Automatically finding patches using genetic programming",
+     "dc:creator": "Weimer W.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2009-12-01",
+     "prism:doi": "10.1109/ICSE.2009.5070536",
+     "citedby-count": "648"
+    },
+    {
+     "dc:title": "BM3D frames and variational image deblurring",
+     "dc:creator": "Danielyan A.",
+     "prism:publicationName": "IEEE Transactions on Image Processing",
+     "prism:coverDate": "2012-04-01",
+     "prism:doi": "10.1109/TIP.2011.2176954",
+     "citedby-count": "648"
+    },
+    {
+     "dc:title": "Cut, Paste and Learn: Surprisingly Easy Synthesis for Instance Detection",
+     "dc:creator": "Dwibedi D.",
+     "prism:publicationName": "Proceedings of the IEEE International Conference on Computer Vision",
+     "prism:coverDate": "2017-12-22",
+     "prism:doi": "10.1109/ICCV.2017.146",
+     "citedby-count": "603"
+    },
+    {
+     "dc:title": "A parsimony approach to biological pathway reconstruction/inference for genomes and metagenomes",
+     "dc:creator": "Ye Y.",
+     "prism:publicationName": "Plos Computational Biology",
+     "prism:coverDate": "2009-01-01",
+     "prism:doi": "10.1371/journal.pcbi.1000465",
+     "citedby-count": "548"
+    },
+    {
+     "dc:title": "Knowledge-based Collaborative Deep Learning for Benign-Malignant Lung Nodule Classification on Chest CT",
+     "dc:creator": "Xie Y.",
+     "prism:publicationName": "IEEE Transactions on Medical Imaging",
+     "prism:coverDate": "2019-04-01",
+     "prism:doi": "10.1109/TMI.2018.2876510",
+     "citedby-count": "488"
+    },
+    {
+     "dc:title": "Robust video denoising using Low rank matrix completion",
+     "dc:creator": "Ji H.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2010-08-31",
+     "prism:doi": "10.1109/CVPR.2010.5539849",
+     "citedby-count": "476"
+    },
+    {
+     "dc:title": "Person re-identification by salience matching",
+     "dc:creator": "Zhao R.",
+     "prism:publicationName": "Proceedings of the IEEE International Conference on Computer Vision",
+     "prism:coverDate": "2013-01-01",
+     "prism:doi": "10.1109/ICCV.2013.314",
+     "citedby-count": "476"
+    },
+    {
+     "dc:title": "TSMixer: Lightweight MLP-Mixer Model for Multivariate Time Series Forecasting",
+     "dc:creator": "Ekambaram V.",
+     "prism:publicationName": "Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+     "prism:coverDate": "2023-08-04",
+     "prism:doi": "10.1145/3580305.3599533",
+     "citedby-count": "458"
+    },
+    {
+     "dc:title": "MIC: Masked Image Consistency for Context-Enhanced Domain Adaptation",
+     "dc:creator": "Hoyer L.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/CVPR52729.2023.01128",
+     "citedby-count": "449"
+    },
+    {
+     "dc:title": "Robust patch-based HDR reconstruction of dynamic scenes",
+     "dc:creator": "Sen P.",
+     "prism:publicationName": "ACM Transactions on Graphics",
+     "prism:coverDate": "2012-11-01",
+     "prism:doi": "10.1145/2366145.2366222",
+     "citedby-count": "441"
+    },
+    {
+     "dc:title": "Masked Autoencoders As Spatiotemporal Learners",
+     "dc:creator": "Feichtenhofer C.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "424"
+    },
+    {
+     "dc:title": "FreeNeRF: Improving Few-Shot Neural Rendering with Free Frequency Regularization",
+     "dc:creator": "Yang J.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/CVPR52729.2023.00798",
+     "citedby-count": "422"
+    },
+    {
+     "dc:title": "Learning Compact Binary Face Descriptor for Face Recognition",
+     "dc:creator": "Lu J.",
+     "prism:publicationName": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+     "prism:coverDate": "2015-10-01",
+     "prism:doi": "10.1109/TPAMI.2015.2408359",
+     "citedby-count": "388"
+    },
+    {
+     "dc:title": "Microneedle patch for the ultrasensitive quantification of protein biomarkers in interstitial fluid",
+     "dc:creator": "Wang Z.",
+     "prism:publicationName": "Nature Biomedical Engineering",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1038/s41551-020-00672-y",
+     "citedby-count": "384"
+    },
+    {
+     "dc:title": "Superpixels and supervoxels in an energy optimization framework",
+     "dc:creator": "Veksler O.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2010-01-01",
+     "prism:doi": "10.1007/978-3-642-15555-0_16",
+     "citedby-count": "383"
+    },
+    {
+     "dc:title": "Learning to dress 3D people in generative clothing",
+     "dc:creator": "Ma Q.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2020-01-01",
+     "prism:doi": "10.1109/CVPR42600.2020.00650",
+     "citedby-count": "379"
+    }
+   ]
+  },
+  "Q3 delta debugging": {
+   "query": "TITLE-ABS-KEY(\"delta debugging\" AND (dependenc* OR patch* OR change* OR commit*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 34,
+   "top25_by_citations": [
+    {
+     "dc:title": "Automatically finding patches using genetic programming",
+     "dc:creator": "Weimer W.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2009-12-01",
+     "prism:doi": "10.1109/ICSE.2009.5070536",
+     "citedby-count": "648"
+    },
+    {
+     "dc:title": "Cause reduction for quick testing",
+     "dc:creator": "Groce A.",
+     "prism:publicationName": "Proceedings IEEE 7th International Conference on Software Testing Verification and Validation Icst 2014",
+     "prism:coverDate": "2014-01-01",
+     "prism:doi": "10.1109/ICST.2014.37",
+     "citedby-count": "46"
+    },
+    {
+     "dc:title": "Iterative delta debugging",
+     "dc:creator": "Artho C.",
+     "prism:publicationName": "International Journal on Software Tools for Technology Transfer",
+     "prism:coverDate": "2011-06-01",
+     "prism:doi": "10.1007/s10009-010-0139-9",
+     "citedby-count": "38"
+    },
+    {
+     "dc:title": "Binary reduction of dependency graphs",
+     "dc:creator": "Kalhauge C.G.",
+     "prism:publicationName": "Esec Fse 2019 Proceedings of the 2019 27th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2019-08-12",
+     "prism:doi": "10.1145/3338906.3338956",
+     "citedby-count": "36"
+    },
+    {
+     "dc:title": "Cause reduction: Delta debugging, even without bugs",
+     "dc:creator": "Groce A.",
+     "prism:publicationName": "Software Testing Verification and Reliability",
+     "prism:coverDate": "2016-01-01",
+     "prism:doi": "10.1002/stvr.1574",
+     "citedby-count": "34"
+    },
+    {
+     "dc:title": "Reverse engineering input syntactic structure from program execution and its applications",
+     "dc:creator": "Lin Z.",
+     "prism:publicationName": "IEEE Transactions on Software Engineering",
+     "prism:coverDate": "2010-09-14",
+     "prism:doi": "10.1109/TSE.2009.54",
+     "citedby-count": "29"
+    },
+    {
+     "dc:title": "Practical isolation of failure-inducing changes for debugging regression faults",
+     "dc:creator": "Yu K.",
+     "prism:publicationName": "2012 27th IEEE ACM International Conference on Automated Software Engineering Ase 2012 Proceedings",
+     "prism:coverDate": "2012-01-01",
+     "prism:doi": "10.1145/2351676.2351681",
+     "citedby-count": "23"
+    },
+    {
+     "dc:title": "R2Z2: Detecting Rendering Regressions in Web Browsers through Differential Fuzz Testing",
+     "dc:creator": "Song S.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2022-07-05",
+     "prism:doi": "10.1145/3510003.3510044",
+     "citedby-count": "17"
+    },
+    {
+     "dc:title": "Tree preprocessing and test outcome caching for efficient hierarchical delta debugging",
+     "dc:creator": "Hodovan R.",
+     "prism:publicationName": "Proceedings 2017 IEEE ACM 12th International Workshop on Automation of Software Testing Ast 2017",
+     "prism:coverDate": "2017-06-29",
+     "prism:doi": "10.1109/AST.2017.4",
+     "citedby-count": "16"
+    },
+    {
+     "dc:title": "Towards automated debugging in software evolution: Evaluating delta debugging on real regression bugs from the developers' perspectives",
+     "dc:creator": "Yu K.",
+     "prism:publicationName": "Journal of Systems and Software",
+     "prism:coverDate": "2012-01-01",
+     "prism:doi": "10.1016/j.jss.2011.10.016",
+     "citedby-count": "16"
+    },
+    {
+     "dc:title": "Explaining Regressions via Alignment Slicing and Mending",
+     "dc:creator": "Wang H.",
+     "prism:publicationName": "IEEE Transactions on Software Engineering",
+     "prism:coverDate": "2021-11-01",
+     "prism:doi": "10.1109/TSE.2019.2949568",
+     "citedby-count": "14"
+    },
+    {
+     "dc:title": "Is the Ground Truth Really Accurate? Dataset Purification for Automated Program Repair",
+     "dc:creator": "Yang D.",
+     "prism:publicationName": "Proceedings 2021 IEEE International Conference on Software Analysis Evolution and Reengineering Saner 2021",
+     "prism:coverDate": "2021-03-01",
+     "prism:doi": "10.1109/SANER50967.2021.00018",
+     "citedby-count": "12"
+    },
+    {
+     "dc:title": "PPR: Pairwise Program Reduction",
+     "dc:creator": "Zhang M.",
+     "prism:publicationName": "Esec Fse 2023 Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2023-11-30",
+     "prism:doi": "10.1145/3611643.3616275",
+     "citedby-count": "11"
+    },
+    {
+     "dc:title": "Delta Debugging for Property-Based Regression Testing of Quantum Programs",
+     "dc:creator": "Pontolillo G.J.",
+     "prism:publicationName": "Proceedings 2024 IEEE ACM 5th International Workshop on Quantum Software Engineering Q Se 2024",
+     "prism:coverDate": "2024-04-16",
+     "prism:doi": "10.1145/3643667.3648219",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Toward a Better Understanding of Probabilistic Delta Debugging",
+     "dc:creator": "Zhang M.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/ICSE55347.2025.00117",
+     "citedby-count": "7"
+    },
+    {
+     "dc:title": "Practical Automatic Lightweight Nondeterminism and Flaky Test Detection and Debugging for Python",
+     "dc:creator": "Groce A.",
+     "prism:publicationName": "Proceedings 2020 IEEE 20th International Conference on Software Quality Reliability and Security Qrs 2020",
+     "prism:coverDate": "2020-12-01",
+     "prism:doi": "10.1109/QRS51102.2020.00035",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Automated patch extraction via syntax- and semantics-aware delta debugging on source code changes",
+     "dc:creator": "Hashimoto M.",
+     "prism:publicationName": "Esec Fse 2018 Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2018-10-26",
+     "prism:doi": "10.1145/3236024.3236047",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Iterative delta debugging",
+     "dc:creator": "Artho C.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2009-07-17",
+     "prism:doi": "10.1007/978-3-642-01702-5_13",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Debugging debugging: ACM SIGSOFT impact paper award keynote",
+     "dc:creator": "Zeller A.",
+     "prism:publicationName": "Esec Fse 09 Proceedings of the Joint 12th European Software Engineering Conference and 17th ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2009-01-01",
+     "prism:doi": "10.1145/1595696.1595736",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Constraint-based event trace reduction",
+     "dc:creator": "Wang J.",
+     "prism:publicationName": "Proceedings of the ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2016-11-01",
+     "prism:doi": "10.1145/2950290.2983964",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "Simplifying and Isolating Failure-Inducing Input: A Retrospective on Delta Debugging",
+     "dc:creator": "Zeller A.",
+     "prism:publicationName": "IEEE Transactions on Software Engineering",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/TSE.2025.3537167",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Enforcing murphy's law for advance identification of run-time failures",
+     "dc:creator": "Miller Z.",
+     "prism:publicationName": "Proceedings of the 2012 Usenix Annual Technical Conference Usenix Atc 2012",
+     "prism:coverDate": "2011-01-01",
+     "prism:doi": null,
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Towards practical debugging for regression faults",
+     "dc:creator": "Yu K.",
+     "prism:publicationName": "Proceedings IEEE 5th International Conference on Software Testing Verification and Validation Icst 2012",
+     "prism:coverDate": "2012-06-21",
+     "prism:doi": "10.1109/ICST.2012.132",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "C2D2: Extracting Critical Changes for Real-World Bugs with Dependency-Sensitive Delta Debugging",
+     "dc:creator": "Song X.",
+     "prism:publicationName": "Issta 2024 Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis",
+     "prism:coverDate": "2024-09-11",
+     "prism:doi": "10.1145/3650212.3652129",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Fine-grained JVM Test Program Reduction Method Based on Program Constraints",
+     "dc:creator": "Du Y.H.",
+     "prism:publicationName": "Ruan Jian Xue Bao Journal of Software",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.13328/j.cnki.jos.007108",
+     "citedby-count": "1"
+    }
+   ]
+  },
+  "Q4 untangling": {
+   "query": "TITLE-ABS-KEY(untangl* AND (commit* OR change* OR changeset*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 145,
+   "top25_by_citations": [
+    {
+     "dc:title": "Love me Tinder: Untangling emerging adults' motivations for using the dating application Tinder",
+     "dc:creator": "Sumter S.R.",
+     "prism:publicationName": "Telematics and Informatics",
+     "prism:coverDate": "2017-01-01",
+     "prism:doi": "10.1016/j.tele.2016.04.009",
+     "citedby-count": "395"
+    },
+    {
+     "dc:title": "The impact of tangled code changes",
+     "dc:creator": "Herzig K.",
+     "prism:publicationName": "IEEE International Working Conference on Mining Software Repositories",
+     "prism:coverDate": "2013-01-01",
+     "prism:doi": "10.1109/MSR.2013.6624018",
+     "citedby-count": "263"
+    },
+    {
+     "dc:title": "Untangling drivers of species distributions: Global sensitivity and uncertainty analyses of MaxEnt",
+     "dc:creator": "Convertino M.",
+     "prism:publicationName": "Environmental Modelling and Software",
+     "prism:coverDate": "2014-01-01",
+     "prism:doi": "10.1016/j.envsoft.2013.10.001",
+     "citedby-count": "164"
+    },
+    {
+     "dc:title": "Untangling fine-grained code changes",
+     "dc:creator": "Dias M.",
+     "prism:publicationName": "2015 IEEE 22nd International Conference on Software Analysis Evolution and Reengineering Saner 2015 Proceedings",
+     "prism:coverDate": "2015-04-08",
+     "prism:doi": "10.1109/SANER.2015.7081844",
+     "citedby-count": "109"
+    },
+    {
+     "dc:title": "Mtor activity and autophagy in senescent cells, a complex partnership",
+     "dc:creator": "Cayo A.",
+     "prism:publicationName": "International Journal of Molecular Sciences",
+     "prism:coverDate": "2021-08-01",
+     "prism:doi": "10.3390/ijms22158149",
+     "citedby-count": "92"
+    },
+    {
+     "dc:title": "Personal relationships, intimacy and the self in a mediated and global digital age",
+     "dc:creator": "Jamieson L.",
+     "prism:publicationName": "Digital Sociology Critical Perspectives",
+     "prism:coverDate": "2013-01-01",
+     "prism:doi": "10.1057/9781137297792_2",
+     "citedby-count": "86"
+    },
+    {
+     "dc:title": "Elucidating the response of crop plants towards individual, combined and sequentially occurring abiotic stresses",
+     "dc:creator": "Anwar K.",
+     "prism:publicationName": "International Journal of Molecular Sciences",
+     "prism:coverDate": "2021-06-01",
+     "prism:doi": "10.3390/ijms22116119",
+     "citedby-count": "80"
+    },
+    {
+     "dc:title": "XL-WSD: An Extra-Large and Cross-Lingual Evaluation Framework for Word Sense Disambiguation",
+     "dc:creator": "Pasini T.",
+     "prism:publicationName": "35th Aaai Conference on Artificial Intelligence Aaai 2021",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1609/aaai.v35i15.17609",
+     "citedby-count": "79"
+    },
+    {
+     "dc:title": "The impact of tangled code changes on defect prediction models",
+     "dc:creator": "Herzig K.",
+     "prism:publicationName": "Empirical Software Engineering",
+     "prism:coverDate": "2016-04-01",
+     "prism:doi": "10.1007/s10664-015-9376-6",
+     "citedby-count": "79"
+    },
+    {
+     "dc:title": "Functional changes in the gut microbiome contribute to transforming growth factor \u03b2-deficient colon cancer",
+     "dc:creator": "Daniel S.G.",
+     "prism:publicationName": "Msystems",
+     "prism:coverDate": "2017-09-01",
+     "prism:doi": "10.1128/mSystems.00065-17",
+     "citedby-count": "65"
+    },
+    {
+     "dc:title": "Hey! Are you committing tangled changes?",
+     "dc:creator": "Kirinuki H.",
+     "prism:publicationName": "22nd International Conference on Program Comprehension Icpc 2014 Proceedings",
+     "prism:coverDate": "2014-06-02",
+     "prism:doi": "10.1145/2597008.2597798",
+     "citedby-count": "61"
+    },
+    {
+     "dc:title": "ReposVul: A Repository-Level High-Quality Vulnerability Dataset",
+     "dc:creator": "Wang X.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-23",
+     "prism:doi": "10.1145/3639478.3647634",
+     "citedby-count": "58"
+    },
+    {
+     "dc:title": "CityScapeLab Berlin: A research platform for untangling urbanization effects on biodiversity",
+     "dc:creator": "von der Lippe M.",
+     "prism:publicationName": "Sustainability Switzerland",
+     "prism:coverDate": "2020-03-01",
+     "prism:doi": "10.3390/su12062565",
+     "citedby-count": "53"
+    },
+    {
+     "dc:title": "Untangling the adverse effects of late-night usage of smartphone-based SNS among University students",
+     "dc:creator": "Luqman A.",
+     "prism:publicationName": "Behaviour and Information Technology",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1080/0144929X.2020.1773538",
+     "citedby-count": "46"
+    },
+    {
+     "dc:title": "The role of digital technologies during relationship breakdowns",
+     "dc:creator": "Moncur W.",
+     "prism:publicationName": "Proceedings of the ACM Conference on Computer Supported Cooperative Work CSCW",
+     "prism:coverDate": "2016-02-27",
+     "prism:doi": "10.1145/2818048.2819925",
+     "citedby-count": "44"
+    },
+    {
+     "dc:title": "Lung Microbiome in Idiopathic Pulmonary Fibrosis and Other Interstitial Lung Diseases",
+     "dc:creator": "Amati F.",
+     "prism:publicationName": "International Journal of Molecular Sciences",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.3390/ijms23020977",
+     "citedby-count": "44"
+    },
+    {
+     "dc:title": "Untangling parametric schemata: Enhancing collaboration through modular programming",
+     "dc:creator": "Davis D.",
+     "prism:publicationName": "Designing Together Caadfutures 2011 Proceedings of the 14th International Conference on Computer Aided Architectural Design",
+     "prism:coverDate": "2011-01-01",
+     "prism:doi": null,
+     "citedby-count": "42"
+    },
+    {
+     "dc:title": "Components meet aspects: Assessing design stability of a software product line",
+     "dc:creator": "Tizzei L.P.",
+     "prism:publicationName": "Information and Software Technology",
+     "prism:coverDate": "2011-02-01",
+     "prism:doi": "10.1016/j.infsof.2010.08.007",
+     "citedby-count": "40"
+    },
+    {
+     "dc:title": "A fine-grained data set and analysis of tangling in bug fixing commits",
+     "dc:creator": "Herbold S.",
+     "prism:publicationName": "Empirical Software Engineering",
+     "prism:coverDate": "2022-11-01",
+     "prism:doi": "10.1007/s10664-021-10083-5",
+     "citedby-count": "40"
+    },
+    {
+     "dc:title": "Untangling MOOC learner networks",
+     "dc:creator": "Poquet O.",
+     "prism:publicationName": "ACM International Conference Proceeding Series",
+     "prism:coverDate": "2016-04-25",
+     "prism:doi": "10.1145/2883851.2883919",
+     "citedby-count": "37"
+    },
+    {
+     "dc:title": "ULNeF: Untangled Layered Neural Fields for Mix-and-Match Virtual Try-On",
+     "dc:creator": "Santesteban I.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "37"
+    },
+    {
+     "dc:title": "Information systems and the allure of organisational integration: A cautionary tale from the Irish financial services sector",
+     "dc:creator": "Mangan A.",
+     "prism:publicationName": "European Journal of Information Systems",
+     "prism:coverDate": "2009-01-01",
+     "prism:doi": "10.1057/ejis.2008.60",
+     "citedby-count": "35"
+    },
+    {
+     "dc:title": "Rule-based automatic software performance diagnosis and improvement",
+     "dc:creator": "Xu J.",
+     "prism:publicationName": "Performance Evaluation",
+     "prism:coverDate": "2012-11-01",
+     "prism:doi": "10.1016/j.peva.2009.11.003",
+     "citedby-count": "35"
+    },
+    {
+     "dc:title": "DRVC: A FRAMEWORK OF ANY-TO-ANY VOICE CONVERSION WITH SELF-SUPERVISED LEARNING",
+     "dc:creator": "Wang Q.",
+     "prism:publicationName": "ICASSP IEEE International Conference on Acoustics Speech and Signal Processing Proceedings",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.1109/ICASSP43922.2022.9747434",
+     "citedby-count": "31"
+    },
+    {
+     "dc:title": "Business model innovation and growth of manufacturing SMEs: a social exchange perspective",
+     "dc:creator": "Chen J.",
+     "prism:publicationName": "Journal of Manufacturing Technology Management",
+     "prism:coverDate": "2021-02-23",
+     "prism:doi": "10.1108/JMTM-03-2020-0089",
+     "citedby-count": "27"
+    }
+   ]
+  },
+  "Q5 history slicing": {
+   "query": "TITLE-ABS-KEY(\"history slicing\" OR \"semantic slicing\" OR \"functionality-relevant change*\") AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 35,
+   "top25_by_citations": [
+    {
+     "dc:title": "CodeShovel: Constructing method-level source code histories",
+     "dc:creator": "Grund F.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2021-11-05",
+     "prism:doi": "10.1109/ICSE43902.2021.00135",
+     "citedby-count": "45"
+    },
+    {
+     "dc:title": "History slicing: Assisting code-evolution tasks",
+     "dc:creator": "Servant F.",
+     "prism:publicationName": "Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering Fse 2012",
+     "prism:coverDate": "2012-12-24",
+     "prism:doi": "10.1145/2393596.2393646",
+     "citedby-count": "42"
+    },
+    {
+     "dc:title": "Fuzzy Fine-Grained Code-History Analysis",
+     "dc:creator": "Servant F.",
+     "prism:publicationName": "Proceedings 2017 IEEE ACM 39th International Conference on Software Engineering ICSE 2017",
+     "prism:coverDate": "2017-07-19",
+     "prism:doi": "10.1109/ICSE.2017.74",
+     "citedby-count": "29"
+    },
+    {
+     "dc:title": "Semantic Slicing of Software Version Histories",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "IEEE Transactions on Software Engineering",
+     "prism:coverDate": "2018-02-01",
+     "prism:doi": "10.1109/TSE.2017.2664824",
+     "citedby-count": "27"
+    },
+    {
+     "dc:title": "Semantic slicing of software version histories",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Proceedings 2015 30th IEEE ACM International Conference on Automated Software Engineering Ase 2015",
+     "prism:coverDate": "2016-01-04",
+     "prism:doi": "10.1109/ASE.2015.47",
+     "citedby-count": "21"
+    },
+    {
+     "dc:title": "History slicing",
+     "dc:creator": "Servant F.",
+     "prism:publicationName": "2011 26th IEEE ACM International Conference on Automated Software Engineering Ase 2011 Proceedings",
+     "prism:coverDate": "2011-01-01",
+     "prism:doi": "10.1109/ASE.2011.6100097",
+     "citedby-count": "21"
+    },
+    {
+     "dc:title": "Diagnosis-oriented alarm correlations",
+     "dc:creator": "Zhang D.",
+     "prism:publicationName": "Proceedings Asia Pacific Software Engineering Conference APSEC",
+     "prism:coverDate": "2013-01-01",
+     "prism:doi": "10.1109/APSEC.2013.33",
+     "citedby-count": "20"
+    },
+    {
+     "dc:title": "Precise semantic history slicing through dynamic delta refinement",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Ase 2016 Proceedings of the 31st IEEE ACM International Conference on Automated Software Engineering",
+     "prism:coverDate": "2016-08-25",
+     "prism:doi": "10.1145/2970276.2970336",
+     "citedby-count": "18"
+    },
+    {
+     "dc:title": "A dataset for dynamic discovery of semantic changes in version controlled software histories",
+     "dc:creator": "Zhu C.",
+     "prism:publicationName": "IEEE International Working Conference on Mining Software Repositories",
+     "prism:coverDate": "2017-06-29",
+     "prism:doi": "10.1109/MSR.2017.49",
+     "citedby-count": "16"
+    },
+    {
+     "dc:title": "Semantic Slicing across the Distributed Intelligent 6G Wireless Networks",
+     "dc:creator": "Loven L.",
+     "prism:publicationName": "Annual IEEE Communications Society Conference on Sensor Mesh and Ad Hoc Communications and Networks Workshops",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/SECON58729.2023.10287519",
+     "citedby-count": "14"
+    },
+    {
+     "dc:title": "Deriving a slicing algorithm via FermaT transformations",
+     "dc:creator": "Ward M.P.",
+     "prism:publicationName": "IEEE Transactions on Software Engineering",
+     "prism:coverDate": "2011-02-07",
+     "prism:doi": "10.1109/TSE.2010.13",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "FHistorian: Locating features in version histories",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "ACM International Conference Proceeding Series",
+     "prism:coverDate": "2017-09-25",
+     "prism:doi": "10.1145/3106195.3106216",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Fault localization by abstract interpretation and its applications",
+     "dc:creator": "Dimovski A.S.",
+     "prism:publicationName": "Journal of Computer Languages",
+     "prism:coverDate": "2024-08-01",
+     "prism:doi": "10.1016/j.cola.2024.101288",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Precise semantic history slicing through dynamic delta refinement",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Automated Software Engineering",
+     "prism:coverDate": "2019-12-01",
+     "prism:doi": "10.1007/s10515-019-00260-8",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Error Invariants for\u00a0Fault Localization via\u00a0Abstract Interpretation",
+     "dc:creator": "Dimovski A.S.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1007/978-3-031-44245-2_10",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "GenSlice: Generalized Semantic History Slicing",
+     "dc:creator": "Zhu C.",
+     "prism:publicationName": "Proceedings 2020 IEEE International Conference on Software Maintenance and Evolution Icsme 2020",
+     "prism:coverDate": "2020-09-01",
+     "prism:doi": "10.1109/ICSME46990.2020.00018",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Semantic slicing of architectural change commits: Towards semantic design review",
+     "dc:creator": "Mondal A.K.",
+     "prism:publicationName": "International Symposium on Empirical Software Engineering and Measurement",
+     "prism:coverDate": "2021-10-11",
+     "prism:doi": "10.1145/3475716.3484487",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "Variability-aware semantic slicing using code property graphs",
+     "dc:creator": "Gerling L.",
+     "prism:publicationName": "ACM International Conference Proceeding Series",
+     "prism:coverDate": "2019-09-09",
+     "prism:doi": "10.1145/3336294.3336312",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Managing software evolution through semantic history slicing",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Ase 2017 Proceedings of the 32nd IEEE ACM International Conference on Automated Software Engineering",
+     "prism:coverDate": "2017-11-20",
+     "prism:doi": "10.1109/ASE.2017.8115722",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "ContractScanner: Detecting and Localizing Vulnerabilities of Smart Contracts via Graph-Based Semantic Modeling of Source Code",
+     "dc:creator": "Wang B.",
+     "prism:publicationName": "IEEE Transactions on Network Science and Engineering",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1109/TNSE.2025.3583926",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "CSlicerCloud: A web-based semantic history slicing framework",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2018-05-27",
+     "prism:doi": "10.1145/3183440.3183491",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "A framework to provide customized reuse of open corpus content for adaptive systems",
+     "dc:creator": "Bayomi M.",
+     "prism:publicationName": "Ht 2015 Proceedings of the 26th ACM Conference on Hypertext and Social Media",
+     "prism:coverDate": "2015-08-24",
+     "prism:doi": "10.1145/2700171.2804450",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "FedDualFix: Hierarchical federated learning for adaptive multi-agent program repair via dual-modality modeling",
+     "dc:creator": "Ju X.",
+     "prism:publicationName": "Applied Soft Computing",
+     "prism:coverDate": "2026-10-01",
+     "prism:doi": "10.1016/j.asoc.2026.115898",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Semantic history slicing",
+     "dc:creator": "Li Y.",
+     "prism:publicationName": "Handbook of Re Engineering Software Intensive Systems into Software Product Lines",
+     "prism:coverDate": "2022-11-22",
+     "prism:doi": "10.1007/978-3-031-11686-5_3",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Variability Fault Localization by Abstract Interpretation and its Application to SPL Repair",
+     "dc:creator": "Dimovski A.S.",
+     "prism:publicationName": "Sle 2025 Proceedings Of18th ACM SIGPLAN International Conference on Software Language Engineering Co Located with Staf 2025",
+     "prism:coverDate": "2025-06-17",
+     "prism:doi": "10.1145/3732771.3742722",
+     "citedby-count": "1"
+    }
+   ]
+  },
+  "Q6 overfitting LLM": {
+   "query": "TITLE-ABS-KEY((overfitting OR \"patch correctness\" OR \"plausible patch*\") AND (LLM* OR \"large language model*\" OR agent*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 945,
+   "top25_by_citations": [
+    {
+     "dc:title": "Exploring the limitations of behavior cloning for autonomous driving",
+     "dc:creator": "Codevilla F.",
+     "prism:publicationName": "Proceedings of the IEEE International Conference on Computer Vision",
+     "prism:coverDate": "2019-10-01",
+     "prism:doi": "10.1109/ICCV.2019.00942",
+     "citedby-count": "580"
+    },
+    {
+     "dc:title": "Automated Program Repair in the Era of Large Pre-trained Language Models",
+     "dc:creator": "Xia C.S.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2023-07-26",
+     "prism:doi": "10.1109/ICSE48619.2023.00129",
+     "citedby-count": "501"
+    },
+    {
+     "dc:title": "Quantifying Generalization in Reinforcement Learning",
+     "dc:creator": "Cobbe K.",
+     "prism:publicationName": "Proceedings of Machine Learning Research",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": null,
+     "citedby-count": "296"
+    },
+    {
+     "dc:title": "Memorization Without Overfitting: Analyzing the Training Dynamics of Large Language Models",
+     "dc:creator": "Tirumala K.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "226"
+    },
+    {
+     "dc:title": "Reinforcement learning on web interfaces using workflow-guided exploration",
+     "dc:creator": "Liu E.Z.",
+     "prism:publicationName": "6th International Conference on Learning Representations Iclr 2018 Conference Track Proceedings",
+     "prism:coverDate": "2018-01-01",
+     "prism:doi": null,
+     "citedby-count": "192"
+    },
+    {
+     "dc:title": "The Primacy Bias in Deep Reinforcement Learning",
+     "dc:creator": "Nikishin E.",
+     "prism:publicationName": "Proceedings of Machine Learning Research",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "188"
+    },
+    {
+     "dc:title": "Efficient deep learning model for mitosis detection using breast histopathology images",
+     "dc:creator": "Saha M.",
+     "prism:publicationName": "Computerized Medical Imaging and Graphics",
+     "prism:coverDate": "2018-03-01",
+     "prism:doi": "10.1016/j.compmedimag.2017.12.001",
+     "citedby-count": "179"
+    },
+    {
+     "dc:title": "A Bayesian network approach for population synthesis",
+     "dc:creator": "Sun L.",
+     "prism:publicationName": "Transportation Research Part C Emerging Technologies",
+     "prism:coverDate": "2015-12-01",
+     "prism:doi": "10.1016/j.trc.2015.10.010",
+     "citedby-count": "175"
+    },
+    {
+     "dc:title": "Improving CLIP Training with Language Rewrites",
+     "dc:creator": "Fan L.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": null,
+     "citedby-count": "167"
+    },
+    {
+     "dc:title": "Automated Program Repair via Conversation: Fixing 162 out of 337 Bugs for $0.42 Each using ChatGPT",
+     "dc:creator": "Xia C.S.",
+     "prism:publicationName": "Issta 2024 Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis",
+     "prism:coverDate": "2024-09-11",
+     "prism:doi": "10.1145/3650212.3680323",
+     "citedby-count": "163"
+    },
+    {
+     "dc:title": "Quantifying generalization in reinforcement learning",
+     "dc:creator": "Cobbe K.",
+     "prism:publicationName": "36th International Conference on Machine Learning Icml 2019",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": null,
+     "citedby-count": "157"
+    },
+    {
+     "dc:title": "Virtual-Taobao: Virtualizing real-world online retail environment for reinforcement learning",
+     "dc:creator": "Shi J.C.",
+     "prism:publicationName": "33rd Aaai Conference on Artificial Intelligence Aaai 2019 31st Innovative Applications of Artificial Intelligence Conference Iaai 2019 and the 9th Aaai Symposium on Educational Advances in Artificial Intelligence Eaai 2019",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": "10.1609/aaai.v33i01.33014902",
+     "citedby-count": "153"
+    },
+    {
+     "dc:title": "LIVECODEBENCH: HOLISTIC AND CONTAMINATION FREE EVALUATION OF LARGE LANGUAGE MODELS FOR CODE",
+     "dc:creator": "Jain N.",
+     "prism:publicationName": "13th International Conference on Learning Representations Iclr 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": null,
+     "citedby-count": "138"
+    },
+    {
+     "dc:title": "Generalization in reinforcement learning with selective noise injection and information bottleneck",
+     "dc:creator": "Igl M.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": null,
+     "citedby-count": "136"
+    },
+    {
+     "dc:title": "Auxiliary Tasks and Exploration Enable ObjectGoal Navigation",
+     "dc:creator": "Ye J.",
+     "prism:publicationName": "Proceedings of the IEEE International Conference on Computer Vision",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1109/ICCV48922.2021.01581",
+     "citedby-count": "124"
+    },
+    {
+     "dc:title": "Deep Q-Learning with Q-Matrix Transfer Learning for Novel Fire Evacuation Environment",
+     "dc:creator": "Sharma J.",
+     "prism:publicationName": "IEEE Transactions on Systems Man and Cybernetics Systems",
+     "prism:coverDate": "2021-12-01",
+     "prism:doi": "10.1109/TSMC.2020.2967936",
+     "citedby-count": "123"
+    },
+    {
+     "dc:title": "Monitoring Tomato Leaf Disease through Convolutional Neural Networks",
+     "dc:creator": "Guerrero-Iba\u00f1ez A.",
+     "prism:publicationName": "Electronics Switzerland",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.3390/electronics12010229",
+     "citedby-count": "120"
+    },
+    {
+     "dc:title": "Clinical applications of artificial intelligence in sepsis: A narrative review",
+     "dc:creator": "Schinkel M.",
+     "prism:publicationName": "Computers in Biology and Medicine",
+     "prism:coverDate": "2019-12-01",
+     "prism:doi": "10.1016/j.compbiomed.2019.103488",
+     "citedby-count": "118"
+    },
+    {
+     "dc:title": "Classification of Paediatric Pneumonia Using Modified DenseNet-121 Deep-Learning Model",
+     "dc:creator": "Arulananth T.S.",
+     "prism:publicationName": "IEEE Access",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.1109/ACCESS.2024.3371151",
+     "citedby-count": "109"
+    },
+    {
+     "dc:title": "Envedit: Environment Editing for Vision-and-Language Navigation",
+     "dc:creator": "Li J.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.1109/CVPR52688.2022.01497",
+     "citedby-count": "108"
+    },
+    {
+     "dc:title": "Improving generalization in reinforcement learning with mixture regularization",
+     "dc:creator": "Wang K.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2020-01-01",
+     "prism:doi": null,
+     "citedby-count": "103"
+    },
+    {
+     "dc:title": "The dependence of effective planning horizon on model accuracy",
+     "dc:creator": "Jiang N.",
+     "prism:publicationName": "Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems Aamas",
+     "prism:coverDate": "2015-01-01",
+     "prism:doi": null,
+     "citedby-count": "100"
+    },
+    {
+     "dc:title": "Sentiment analysis and the complex natural language",
+     "dc:creator": "Khan M.T.",
+     "prism:publicationName": "Complex Adaptive Systems Modeling",
+     "prism:coverDate": "2016-12-01",
+     "prism:doi": "10.1186/s40294-016-0016-9",
+     "citedby-count": "98"
+    },
+    {
+     "dc:title": "Protecting against evaluation overfitting in empirical reinforcement learning",
+     "dc:creator": "Whiteson S.",
+     "prism:publicationName": "IEEE Ssci 2011 Symposium Series on Computational Intelligence Adprl 2011 2011 IEEE Symposium on Adaptive Dynamic Programming and Reinforcement Learning",
+     "prism:coverDate": "2011-09-05",
+     "prism:doi": "10.1109/ADPRL.2011.5967363",
+     "citedby-count": "93"
+    },
+    {
+     "dc:title": "RoboAgent: Generalization and Efficiency in Robot Manipulation via Semantic Augmentations and Action Chunking",
+     "dc:creator": "Bharadhwaj H.",
+     "prism:publicationName": "Proceedings IEEE International Conference on Robotics and Automation",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.1109/ICRA57147.2024.10611293",
+     "citedby-count": "93"
+    }
+   ]
+  },
+  "Q7 counterfactual": {
+   "query": "TITLE-ABS-KEY(counterfactual AND (program* OR code OR software) AND (repair OR debugging OR \"fault localization\" OR patch*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 59,
+   "top25_by_citations": [
+    {
+     "dc:title": "Sage: Practical and scalable ML-driven performance debugging in microservices",
+     "dc:creator": "Gan Y.",
+     "prism:publicationName": "International Conference on Architectural Support for Programming Languages and Operating Systems ASPLOS",
+     "prism:coverDate": "2021-04-17",
+     "prism:doi": "10.1145/3445814.3446700",
+     "citedby-count": "203"
+    },
+    {
+     "dc:title": "Seq2seq-Vis: A Visual Debugging Tool for Sequence-to-Sequence Models",
+     "dc:creator": "Strobelt H.",
+     "prism:publicationName": "IEEE Transactions on Visualization and Computer Graphics",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": "10.1109/TVCG.2018.2865044",
+     "citedby-count": "188"
+    },
+    {
+     "dc:title": "Causal inference for statistical fault localization",
+     "dc:creator": "Baah G.K.",
+     "prism:publicationName": "Issta 10 Proceedings of the 2010 International Symposium on Software Testing and Analysis",
+     "prism:coverDate": "2010-08-27",
+     "prism:doi": "10.1145/1831708.1831717",
+     "citedby-count": "102"
+    },
+    {
+     "dc:title": "Counterfactual Explanations for Multivariate Time Series",
+     "dc:creator": "Ates E.",
+     "prism:publicationName": "2021 International Conference on Applied Artificial Intelligence Icapai 2021",
+     "prism:coverDate": "2021-05-19",
+     "prism:doi": "10.1109/ICAPAI49758.2021.9462056",
+     "citedby-count": "99"
+    },
+    {
+     "dc:title": "Meaningfully Debugging Model Mistakes using Conceptual Counterfactual Explanations",
+     "dc:creator": "Abid A.",
+     "prism:publicationName": "Proceedings of Machine Learning Research",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "65"
+    },
+    {
+     "dc:title": "Causal testing: Understanding defects' root causes",
+     "dc:creator": "Johnson B.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2020-06-27",
+     "prism:doi": "10.1145/3377811.3380377",
+     "citedby-count": "51"
+    },
+    {
+     "dc:title": "Diagnosing missing events in distributed systems with negative provenance",
+     "dc:creator": "Wu Y.",
+     "prism:publicationName": "SIGCOMM 2014 Proceedings of the 2014 ACM Conference on Special Interest Group on Data Communication",
+     "prism:coverDate": "2014-08-17",
+     "prism:doi": "10.1145/2619239.2626335",
+     "citedby-count": "46"
+    },
+    {
+     "dc:title": "Unicorn: Reasoning about Confgurable System Performance through the Lens of Causality",
+     "dc:creator": "Iqbal M.S.",
+     "prism:publicationName": "Eurosys 2022 Proceedings of the 17th European Conference on Computer Systems",
+     "prism:coverDate": "2022-03-28",
+     "prism:doi": "10.1145/3492321.3519575",
+     "citedby-count": "30"
+    },
+    {
+     "dc:title": "Diagnosing missing events in distributed systems with negative provenance",
+     "dc:creator": "Wu Y.",
+     "prism:publicationName": "Computer Communication Review",
+     "prism:coverDate": "2015-02-25",
+     "prism:doi": "10.1145/2619239.2626335",
+     "citedby-count": "28"
+    },
+    {
+     "dc:title": "More Accurate Dynamic Slicing for Better Supporting Software Debugging",
+     "dc:creator": "Li X.",
+     "prism:publicationName": "Proceedings 2020 IEEE 13th International Conference on Software Testing Verification and Validation Icst 2020",
+     "prism:coverDate": "2020-10-01",
+     "prism:doi": "10.1109/ICST46399.2020.00014",
+     "citedby-count": "26"
+    },
+    {
+     "dc:title": "AdViCE: Aggregated Visual Counterfactual Explanations for Machine Learning Model Validation",
+     "dc:creator": "Gomez O.",
+     "prism:publicationName": "Proceedings 2021 IEEE Visualization Conference Short Papers Vis 2021",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1109/VIS49827.2021.9623271",
+     "citedby-count": "23"
+    },
+    {
+     "dc:title": "Masked Images Are Counterfactual Samples for Robust Fine-Tuning",
+     "dc:creator": "Xiao Y.",
+     "prism:publicationName": "Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/CVPR52729.2023.01944",
+     "citedby-count": "22"
+    },
+    {
+     "dc:title": "Answering why-not queries in software-defined networks with negative provenance",
+     "dc:creator": "Wu Y.",
+     "prism:publicationName": "Proceedings of the 12th ACM Workshop on Hot Topics in Networks Hotnets 2013",
+     "prism:coverDate": "2013-11-21",
+     "prism:doi": "10.1145/2535771.2535799",
+     "citedby-count": "20"
+    },
+    {
+     "dc:title": "CounterFault: Value-Based Fault Localization by Modeling and Predicting Counterfactual Outcomes",
+     "dc:creator": "Podgurski A.",
+     "prism:publicationName": "Proceedings 2020 IEEE International Conference on Software Maintenance and Evolution Icsme 2020",
+     "prism:coverDate": "2020-09-01",
+     "prism:doi": "10.1109/ICSME46990.2020.00044",
+     "citedby-count": "18"
+    },
+    {
+     "dc:title": "A combinatorial approach to explaining image classifiers",
+     "dc:creator": "Chandrasekaran J.",
+     "prism:publicationName": "Proceedings 2021 IEEE 14th International Conference on Software Testing Verification and Validation Workshops Icstw 2021",
+     "prism:coverDate": "2021-04-01",
+     "prism:doi": "10.1109/ICSTW52544.2021.00019",
+     "citedby-count": "13"
+    },
+    {
+     "dc:title": "AR-Pro: Counterfactual Explanations for Anomaly Repair with Formal Properties",
+     "dc:creator": "Ji X.",
+     "prism:publicationName": "Advances in Neural Information Processing Systems",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": null,
+     "citedby-count": "11"
+    },
+    {
+     "dc:title": "ArtiDiffuser: A unified framework for artifact restoration and synthesis for histology images via counterfactual diffusion model",
+     "dc:creator": "Wang C.",
+     "prism:publicationName": "Medical Image Analysis",
+     "prism:coverDate": "2025-05-01",
+     "prism:doi": "10.1016/j.media.2025.103567",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Improving Fairness in Machine Learning Software via Counterfactual Fairness Thinking",
+     "dc:creator": "Yin Z.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-23",
+     "prism:doi": "10.1145/3639478.3643531",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Discovering Likely Program Invariants for Persistent Memory",
+     "dc:creator": "Huang Z.",
+     "prism:publicationName": "Proceedings 2024 39th ACM IEEE International Conference on Automated Software Engineering Ase 2024",
+     "prism:coverDate": "2024-10-27",
+     "prism:doi": "10.1145/3691620.3695544",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Counterfactual Explanations for Visual Recommender Systems",
+     "dc:creator": "Jain N.",
+     "prism:publicationName": "Www 2024 Companion Companion Proceedings of the ACM Web Conference",
+     "prism:coverDate": "2024-05-13",
+     "prism:doi": "10.1145/3589335.3651484",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Counterfactual Sentence Generation with Plug-and-Play Perturbation",
+     "dc:creator": "Madaan N.",
+     "prism:publicationName": "Proceedings 2023 IEEE Conference on Secure and Trustworthy Machine Learning Satml 2023",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/SaTML54575.2023.00028",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Calico: Automated Knowledge Calibration and Diagnosis for Elevating AI Mastery in Code Tasks",
+     "dc:creator": "Qiu Y.",
+     "prism:publicationName": "Issta 2024 Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis",
+     "prism:coverDate": "2024-09-11",
+     "prism:doi": "10.1145/3650212.3680399",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "PRIMO: Practical Learning-Augmented Systems with Interpretable Models",
+     "dc:creator": "Hu Q.",
+     "prism:publicationName": "Proceedings of the 2022 Usenix Annual Technical Conference Atc 2022",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": null,
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "Explainable Software Fault Localization Model: From Blackbox to Whitebox",
+     "dc:creator": "Alhumam A.",
+     "prism:publicationName": "Computers Materials and Continua",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.32604/cmc.2022.029473",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "CERTEM: Explaining and Debugging Black-box Entity Resolution Systems with CERTA",
+     "dc:creator": "Teofili T.",
+     "prism:publicationName": "Proceedings of the VLDB Endowment",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.14778/3554821.3554864",
+     "citedby-count": "3"
+    }
+   ]
+  },
+  "Q8 agent PR review": {
+   "query": "TITLE-ABS-KEY((\"pull request*\" OR \"code review\") AND (\"AI-generated\" OR \"agent-generated\" OR \"coding agent*\" OR \"agentic\")) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 137,
+   "top25_by_citations": [
+    {
+     "dc:title": "A Quantitative Analysis of Quality and Consistency in AI-generated Code",
+     "dc:creator": "Clark A.",
+     "prism:publicationName": "Proceedings 2024 7th International Conference on Software and System Engineering Icosse 2024",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.1109/ICoSSE62619.2024.00014",
+     "citedby-count": "14"
+    },
+    {
+     "dc:title": "Beyond Snippet Assistance: A Workflow-Centric Framework for End-to-End AI-Driven Code Generation",
+     "dc:creator": "Sonkin V.",
+     "prism:publicationName": "Computers",
+     "prism:coverDate": "2025-03-01",
+     "prism:doi": "10.3390/computers14030094",
+     "citedby-count": "10"
+    },
+    {
+     "dc:title": "Support, Not Automation: Towards AI-supported Code Review for Code Quality and Beyond",
+     "dc:creator": "Heander L.",
+     "prism:publicationName": "Proceedings of the ACM SIGSOFT Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2025-07-28",
+     "prism:doi": "10.1145/3696630.3728505",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "AIDev: Studying AI Coding Agents on GitHub",
+     "dc:creator": "Li H.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3797249",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench",
+     "dc:creator": "Yu B.",
+     "prism:publicationName": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.18653/v1/2025.acl-long.189",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development",
+     "dc:creator": "Agarwal S.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793589",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Human-Agent versus Human Pull Requests: A Testing-Focused Characterization and Comparison",
+     "dc:creator": "Milanese R.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793617",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers' Use of Coding Agents",
+     "dc:creator": "Cynthia S.T.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793377",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "PatchTrack: A comprehensive analysis of ChatGPT\u2019s influence on pull request outcomes",
+     "dc:creator": "Ogenrwot D.",
+     "prism:publicationName": "Empirical Software Engineering",
+     "prism:coverDate": "2026-09-01",
+     "prism:doi": "10.1007/s10664-026-10869-5",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Chain-of-Thought Enhanced Content Detection in Large Language Models",
+     "dc:creator": "Zou C.",
+     "prism:publicationName": "2024 3rd International Conference on Cloud Computing Big Data Application and Software Engineering Cbase 2024",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.1109/CBASE64041.2024.10824407",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Code Change Characteristics and Description Alignment: A Comparative Study of Agentic versus Human Pull Requests",
+     "dc:creator": "Pham D.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793565",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Let's Make Every Pull Request Meaningful: An Empirical Analysis of Developer and Agentic Pull Requests",
+     "dc:creator": "Yoshioka H.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793567",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub",
+     "dc:creator": "Ehsani R.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793579",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "On Autopilot? An Empirical Study of Human-AI Teaming and Review Practices in Open Source",
+     "dc:creator": "Gao H.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793573",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Premature Trust: How Student Overreliance on GenAI is Seeding Tomorrow's Security Gaps",
+     "dc:creator": "Jeswani S.",
+     "prism:publicationName": "ACM Sigcite 2025 Proceedings of the 26th ACM Annual Conference on Cybersecurity and Information Technology Education",
+     "prism:coverDate": "2025-12-27",
+     "prism:doi": "10.1145/3769694.3771124",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests",
+     "dc:creator": "Hindi M.",
+     "prism:publicationName": "IEEE Access",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1109/ACCESS.2026.3696573",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "From Junior to Senior: Allocating Agency and Navigating Professional Growth in Agentic AI-Mediated Software Engineering",
+     "dc:creator": "Feng D.",
+     "prism:publicationName": "Conference on Human Factors in Computing Systems Proceedings",
+     "prism:coverDate": "2026-04-13",
+     "prism:doi": "10.1145/3772318.3791642",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Psycholinguistic analyses in software engineering text: A systematic mapping study",
+     "dc:creator": "Sajadi A.",
+     "prism:publicationName": "Information and Software Technology",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1016/j.infsof.2025.107913",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "From Industry Claims to Empirical Reality: An Empirical Study of Code Review Agents in Pull Requests",
+     "dc:creator": "Chowdhury K.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793614",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Why and When Agentic Pull Requests are (not) Accepted: An Exploratory Study",
+     "dc:creator": "Strauss M.C.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793571",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Understanding the Rejection of Fixes Generated by Agentic Pull Requests - Insights from the AIDev Dataset",
+     "dc:creator": "Abujadallah M.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793592",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Pioneering agentic retrieval-augmented generation in software quality: a novel framework for code smell detection via dynamic retrieval",
+     "dc:creator": "Aljohani B.",
+     "prism:publicationName": "Peerj Computer Science",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.7717/peerj-cs.3642",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs",
+     "dc:creator": "Branco R.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793621",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "How AI Coding Agents Modify Code: A Large-Scale Study of GitHub Pull Requests",
+     "dc:creator": "Ogenrwot D.",
+     "prism:publicationName": "Proceedings 2026 IEEE ACM 23rd International Conference on Mining Software Repositories MSR 2026",
+     "prism:coverDate": "2026-07-31",
+     "prism:doi": "10.1145/3793302.3793603",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "AutoCodeRover: Agentic Program Repair for SonarQube Issues",
+     "dc:creator": "Mirchev M.",
+     "prism:publicationName": "Fse Companion 2026 Proceedings of the 34th ACM International Conference on the Foundations of Software Engineering",
+     "prism:coverDate": "2026-07-17",
+     "prism:doi": "10.1145/3803437.3805209",
+     "citedby-count": "1"
+    }
+   ]
+  },
+  "Q9 regression APR": {
+   "query": "TITLE-ABS-KEY(\"program repair\" AND (regression* OR \"behavio* preservation\" OR \"test adequacy\" OR \"test suite overfitting\")) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 53,
+   "top25_by_citations": [
+    {
+     "dc:title": "DirectFix: Looking for simple program repairs",
+     "dc:creator": "Mechtaev S.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2015-08-12",
+     "prism:doi": "10.1109/ICSE.2015.63",
+     "citedby-count": "253"
+    },
+    {
+     "dc:title": "Evaluating Representation Learning of Code Changes for Predicting Patch Correctness in Program Repair",
+     "dc:creator": "Tian H.",
+     "prism:publicationName": "Proceedings 2020 35th IEEE ACM International Conference on Automated Software Engineering Ase 2020",
+     "prism:coverDate": "2020-09-01",
+     "prism:doi": "10.1145/3324884.3416532",
+     "citedby-count": "115"
+    },
+    {
+     "dc:title": "IFixR: Bug report driven program repair",
+     "dc:creator": "Koyuncu A.",
+     "prism:publicationName": "Esec Fse 2019 Proceedings of the 2019 27th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2019-08-12",
+     "prism:doi": "10.1145/3338906.3338935",
+     "citedby-count": "98"
+    },
+    {
+     "dc:title": "Efficient automated program repair through fault-recorded testing prioritization",
+     "dc:creator": "Qi Y.",
+     "prism:publicationName": "IEEE International Conference on Software Maintenance Icsm",
+     "prism:coverDate": "2013-12-01",
+     "prism:doi": "10.1109/ICSM.2013.29",
+     "citedby-count": "81"
+    },
+    {
+     "dc:title": "Semantic program repair using a reference implementation",
+     "dc:creator": "Mechtaev S.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2018-08-28",
+     "prism:doi": "10.1145/3180155.3180247",
+     "citedby-count": "81"
+    },
+    {
+     "dc:title": "Alleviating patch overfitting with automatic test generation: a study of feasibility and effectiveness for the Nopol repair system",
+     "dc:creator": "Yu Z.",
+     "prism:publicationName": "Empirical Software Engineering",
+     "prism:coverDate": "2019-02-15",
+     "prism:doi": "10.1007/s10664-018-9619-4",
+     "citedby-count": "55"
+    },
+    {
+     "dc:title": "Automatic Generation of Test Cases based on Bug Reports: A Feasibility Study with Large Language Models",
+     "dc:creator": "Plein L.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-23",
+     "prism:doi": "10.1145/3639478.3643119",
+     "citedby-count": "37"
+    },
+    {
+     "dc:title": "Fault localization for automated program repair: effectiveness, performance, repair correctness",
+     "dc:creator": "Assiri F.Y.",
+     "prism:publicationName": "Software Quality Journal",
+     "prism:coverDate": "2017-03-01",
+     "prism:doi": "10.1007/s11219-016-9312-z",
+     "citedby-count": "37"
+    },
+    {
+     "dc:title": "Speeding up Mutation Testing via Regression Test Selection: An Extensive Study",
+     "dc:creator": "Chen L.",
+     "prism:publicationName": "Proceedings 2018 IEEE 11th International Conference on Software Testing Verification and Validation Icst 2018",
+     "prism:coverDate": "2018-05-25",
+     "prism:doi": "10.1109/ICST.2018.00016",
+     "citedby-count": "36"
+    },
+    {
+     "dc:title": "NeuRecover: Regression-Controlled Repair of Deep Neural Networks with Training History",
+     "dc:creator": "Tokui S.",
+     "prism:publicationName": "Proceedings 2022 IEEE International Conference on Software Analysis Evolution and Reengineering Saner 2022",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.1109/SANER53432.2022.00128",
+     "citedby-count": "32"
+    },
+    {
+     "dc:title": "A correlation study between automated program repair and test-suite metrics",
+     "dc:creator": "Yi J.",
+     "prism:publicationName": "Empirical Software Engineering",
+     "prism:coverDate": "2018-10-01",
+     "prism:doi": "10.1007/s10664-017-9552-y",
+     "citedby-count": "28"
+    },
+    {
+     "dc:title": "Repairing COTS router firmware without access to source code or test suites: A case study in evolutionary software repair",
+     "dc:creator": "Schulte E.",
+     "prism:publicationName": "Gecco 2015 Companion Publication of the 2015 Genetic and Evolutionary Computation Conference",
+     "prism:coverDate": "2015-07-11",
+     "prism:doi": "10.1145/2739482.2768427",
+     "citedby-count": "22"
+    },
+    {
+     "dc:title": "CGenProg: Adaptation of cartesian genetic programming with migration and opposite guesses for automatic repair of software regression faults",
+     "dc:creator": "Khalilian A.",
+     "prism:publicationName": "Expert Systems with Applications",
+     "prism:coverDate": "2021-05-01",
+     "prism:doi": "10.1016/j.eswa.2020.114503",
+     "citedby-count": "15"
+    },
+    {
+     "dc:title": "HeteroGen: Transpiling C to Heterogeneous HLS Code with Automated Test Generation and Program Repair",
+     "dc:creator": "Zhang Q.",
+     "prism:publicationName": "International Conference on Architectural Support for Programming Languages and Operating Systems ASPLOS",
+     "prism:coverDate": "2022-02-22",
+     "prism:doi": "10.1145/3503222.3507748",
+     "citedby-count": "15"
+    },
+    {
+     "dc:title": "Regression-free synthesis for concurrency",
+     "dc:creator": "\u010cern\u00fd P.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2014-01-01",
+     "prism:doi": "10.1007/978-3-319-08867-9_38",
+     "citedby-count": "14"
+    },
+    {
+     "dc:title": "RegMiner: Towards constructing a large regression dataset from code evolution history",
+     "dc:creator": "Song X.",
+     "prism:publicationName": "Issta 2022 Proceedings of the 31st ACM SIGSOFT International Symposium on Software Testing and Analysis",
+     "prism:coverDate": "2022-07-18",
+     "prism:doi": "10.1145/3533767.3534224",
+     "citedby-count": "13"
+    },
+    {
+     "dc:title": "The Future Can't Help Fix the Past: Assessing Program Repair in the Wild",
+     "dc:creator": "Kabadi V.",
+     "prism:publicationName": "Proceedings 2023 IEEE International Conference on Software Maintenance and Evolution Icsme 2023",
+     "prism:coverDate": "2023-01-01",
+     "prism:doi": "10.1109/ICSME58846.2023.00017",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "TrickyBugs: A Dataset of Corner-case Bugs in Plausible Programs",
+     "dc:creator": "Liu K.",
+     "prism:publicationName": "Proceedings 2024 IEEE ACM 21st International Conference on Mining Software Repositories MSR 2024",
+     "prism:coverDate": "2024-07-02",
+     "prism:doi": "10.1145/3643991.3644870",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Rust-lancet: Automated Ownership-Rule-Violation Fixing with Behavior Preservation",
+     "dc:creator": "Yang W.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-20",
+     "prism:doi": "10.1145/3597503.3639103",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Toward Speeding up Mutation Analysis by Memoizing Expensive Methods",
+     "dc:creator": "Ghanbari A.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2021-12-17",
+     "prism:doi": "10.1109/ICSE-NIER52604.2021.00023",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "SYNFIX: Dependency-Aware Program Repair via RelationGraph Analysis",
+     "dc:creator": "Tang X.",
+     "prism:publicationName": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.18653/v1/2025.findings-acl.252",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Doctor Code: A machine learning-based approach to program repair",
+     "dc:creator": "Moosavi S.",
+     "prism:publicationName": "Scientia Iranica",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.24200/sci.2023.54718.3884",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "ReFixar: Multi-version Reasoning for Automated Repair of Regression Errors",
+     "dc:creator": "Le X.B.D.",
+     "prism:publicationName": "Proceedings International Symposium on Software Reliability Engineering ISSRE",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": "10.1109/ISSRE52982.2021.00028",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "The impact of search algorithms in automated program repair",
+     "dc:creator": "Assiri F.Y.",
+     "prism:publicationName": "Procedia Computer Science",
+     "prism:coverDate": "2015-01-01",
+     "prism:doi": "10.1016/j.procs.2015.08.411",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "Improving the efficiency of search-based auto program repair by adequate modification point",
+     "dc:creator": "Jang Y.",
+     "prism:publicationName": "Advances in Intelligent Systems and Computing",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": "10.1007/978-3-030-19063-7_56",
+     "citedby-count": "3"
+    }
+   ]
+  },
+  "Q10 machine vs human": {
+   "query": "TITLE-ABS-KEY((\"machine-generated\" OR \"APR-generated\" OR \"LLM-generated\" OR \"agent-generated\") AND developer* AND patch* AND (compar* OR differ* OR maintainab*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 8,
+   "top25_by_citations": [
+    {
+     "dc:title": "How Different Is It between Machine-Generated and Developer-Provided Patches? : An Empirical Study on the Correct Patches Generated by Automated Program Repair Techniques",
+     "dc:creator": "Wang S.",
+     "prism:publicationName": "International Symposium on Empirical Software Engineering and Measurement",
+     "prism:coverDate": "2019-09-01",
+     "prism:doi": "10.1109/ESEM.2019.8870172",
+     "citedby-count": "31"
+    },
+    {
+     "dc:title": "Evaluating Software Development Agents: Patch Patterns, Code Quality, and Issue Complexity in Real-World GitHub Scenarios",
+     "dc:creator": "Chen Z.",
+     "prism:publicationName": "Proceedings 2025 IEEE International Conference on Software Analysis Evolution and Reengineering Saner 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/SANER64311.2025.00068",
+     "citedby-count": "15"
+    },
+    {
+     "dc:title": "Automated Program Repair, What Is It Good For? Not Absolutely Nothing!",
+     "dc:creator": "Eladawy H.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-20",
+     "prism:doi": "10.1145/3597503.3639095",
+     "citedby-count": "11"
+    },
+    {
+     "dc:title": "Exploring the Relationship Between Code Metrics and the Ability of Large Language Models to Solve Code Issues",
+     "dc:creator": "Ramirez O.",
+     "prism:publicationName": "2025 IEEE 16th International Conference on Cognitive Infocommunications Coginfocom 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/CogInfoCom66819.2025.11200869",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Coding Agents in the Wild: Failure Modes and Rejection Patterns of AI-Generated Pull Requests",
+     "dc:creator": "Hindi M.",
+     "prism:publicationName": "IEEE Access",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1109/ACCESS.2026.3696573",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Beyond Bypass: Measuring Vulnerability Regression in LLM-Generated Security Patches",
+     "dc:creator": "Rawajfih Y.",
+     "prism:publicationName": "Proceedings 2026 IEEE International Conference on Artificial Intelligence Testing Aitest 2026",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1109/AITest70988.2026.00029",
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "ExplainBench: Evaluating Code Explanations from Agents",
+     "dc:creator": "Pan Z.",
+     "prism:publicationName": "Proceedings 2026 Proceedings of the 41st IEEE ACM International Conference on Automated Software Engineering Ase 2026",
+     "prism:coverDate": "2026-10-07",
+     "prism:doi": "10.1145/3832783.3834395",
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "DafnyFix: Single-Transformation Automated Repair in Dafny",
+     "dc:creator": "Amaral I.",
+     "prism:publicationName": "APR 2026 Proceedings of the 7th International Workshop on Automated Program Repair Co Located with Ase 2026",
+     "prism:coverDate": "2026-10-08",
+     "prism:doi": "10.1145/3843776.3844676",
+     "citedby-count": "0"
+    }
+   ]
+  },
+  "Q11 intent contracts": {
+   "query": "TITLE-ABS-KEY((postcondition* OR \"intent formaliz*\" OR \"behavio* contract*\" OR \"design by contract\") AND (LLM* OR \"large language model*\" OR agent*) AND (code OR program*)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 35,
+   "top25_by_citations": [
+    {
+     "dc:title": "Tell me when and why to do it!: Run-time planner model updates via natural language instruction",
+     "dc:creator": "Cantrell R.",
+     "prism:publicationName": "Hri 12 Proceedings of the 7th Annual ACM IEEE International Conference on Human Robot Interaction",
+     "prism:coverDate": "2012-01-01",
+     "prism:doi": "10.1145/2157689.2157840",
+     "citedby-count": "62"
+    },
+    {
+     "dc:title": "Agent planning programs",
+     "dc:creator": "De Giacomo G.",
+     "prism:publicationName": "Artificial Intelligence",
+     "prism:coverDate": "2016-02-01",
+     "prism:doi": "10.1016/j.artint.2015.10.001",
+     "citedby-count": "27"
+    },
+    {
+     "dc:title": "Exploring the Effectiveness of LLM based Test-driven Interactive Code Generation: User Study and Empirical Evaluation",
+     "dc:creator": "Fakhoury S.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2024-05-23",
+     "prism:doi": "10.1145/3639478.3643525",
+     "citedby-count": "13"
+    },
+    {
+     "dc:title": "Coordinating flexible human-robot teams by local world state observation",
+     "dc:creator": "Riedelbauch D.",
+     "prism:publicationName": "Ro Man 2017 26th IEEE International Symposium on Robot and Human Interactive Communication",
+     "prism:coverDate": "2017-12-08",
+     "prism:doi": "10.1109/ROMAN.2017.8172425",
+     "citedby-count": "11"
+    },
+    {
+     "dc:title": "Automated Generation of Code Contracts: Generative AI to the Rescue?",
+     "dc:creator": "Greiner S.",
+     "prism:publicationName": "Gpce 2024 Proceedings of the 23rd ACM SIGPLAN International Conference on Generative Programming Concepts and Experiences Co Located with Splash 2024",
+     "prism:coverDate": "2024-10-21",
+     "prism:doi": "10.1145/3689484.3690738",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Reasoning about function objects",
+     "dc:creator": "Nordio M.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2010-07-23",
+     "prism:doi": "10.1007/978-3-642-13953-6_5",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages",
+     "dc:creator": "Lahirie S.K.",
+     "prism:publicationName": "Formal Methods in Computer Aided Design Fmcad",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.34727/2024/isbn.978-3-85448-065-5_19",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Extracting Formal Smart-Contract Specifications from\u00a0Natural Language with\u00a0LLMs",
+     "dc:creator": "Leite G.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2024-01-01",
+     "prism:doi": "10.1007/978-3-031-71261-6_7",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Agents, actions and goals in dynamic environments",
+     "dc:creator": "Nov\u00e1k P.",
+     "prism:publicationName": "Ijcai International Joint Conference on Artificial Intelligence",
+     "prism:coverDate": "2011-12-01",
+     "prism:doi": "10.5591/978-1-57735-516-8/IJCAI11-062",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Algebra, proof theory and applications for an intuitionistic logic of propositions, actions and adjoint modal operators",
+     "dc:creator": "Dyckhoff R.",
+     "prism:publicationName": "ACM Transactions on Computational Logic",
+     "prism:coverDate": "2013-11-01",
+     "prism:doi": "10.1145/2536740.2536742",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Algebra, proof theory and applications for a logic of propositions, actions and adjoint modal operators",
+     "dc:creator": "Dyckhoff R.",
+     "prism:publicationName": "Electronic Notes in Theoretical Computer Science",
+     "prism:coverDate": "2012-09-24",
+     "prism:doi": "10.1016/j.entcs.2012.08.011",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "FormalSpecCpp: A Dataset of C++ Formal Specifications created using LLMs",
+     "dc:creator": "Chakraborty M.",
+     "prism:publicationName": "Proceedings 2025 IEEE ACM 22nd International Conference on Mining Software Repositories MSR 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/MSR66628.2025.00113",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "ClassInvGen: Class Invariant Synthesis Using Large Language Models",
+     "dc:creator": "Sun C.",
+     "prism:publicationName": "Lecture Notes in Computer Science",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1007/978-3-031-99991-8_4",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Analysis of existing approaches to automated refactoring of object-oriented software systems",
+     "dc:creator": "Hodovychenko M.A.",
+     "prism:publicationName": "Herald of Advanced Information Technology",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.15276/hait.08.2025.11",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Preconditions and Postconditions as Design Constraints for LLM Code Generation",
+     "dc:creator": "Newcomb L.",
+     "prism:publicationName": "IEEE Access",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/ACCESS.2025.3625819",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "LLM-based Generation of Weakest Preconditions and Precise Array Invariants",
+     "dc:creator": "King D.",
+     "prism:publicationName": "Proceedings 2025 IEEE ACM 13th International Conference on Formal Methods in Software Engineering Formalise 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/FORMALISE66629.2025.00016",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "LLMs and fuzzing in tandem: a new approach to automatically generating weakest preconditions",
+     "dc:creator": "King D.",
+     "prism:publicationName": "International Journal on Software Tools for Technology Transfer",
+     "prism:coverDate": "2026-06-01",
+     "prism:doi": "10.1007/s10009-026-00844-2",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Improving Dynamic Specification Inference with LLM-Generated Counterexamples",
+     "dc:creator": "Balestra A.",
+     "prism:publicationName": "Proceedings 2026 IEEE International Conference on Software Testing Verification and Validation Icst 2026",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": "10.1109/ICST69053.2026.00059",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "POSTCONDBENCH: Benchmarking Correctness and Completeness in Formal Postcondition Inference",
+     "dc:creator": "Zhang G.",
+     "prism:publicationName": "Proceedings of the Annual Meeting of the Association for Computational Linguistics",
+     "prism:coverDate": "2026-01-01",
+     "prism:doi": null,
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "On realizing planning programs in domains with dead-end states",
+     "dc:creator": "Falcone F.",
+     "prism:publicationName": "Proceedings of the 10th Annual Symposium on Combinatorial Search Socs 2017",
+     "prism:coverDate": "2017-01-01",
+     "prism:doi": null,
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Who is in charge? Coordination and governance in agentic software engineering",
+     "dc:creator": "Ciancarini P.",
+     "prism:publicationName": "Journal of Logical and Algebraic Methods in Programming",
+     "prism:coverDate": "2027-01-01",
+     "prism:doi": "10.1016/j.jlamp.2026.101192",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "Towards Engineering Multi-Agent LLMs: A Protocol-Driven Approach",
+     "dc:creator": "Mao Z.",
+     "prism:publicationName": "Proceedings Asia Pacific Software Engineering Conference APSEC",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/APSEC66846.2025.00100",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "LLM-Based Program Synthesis in\u00a0Correctness-by-Construction Engineering",
+     "dc:creator": "Kodetzki M.",
+     "prism:publicationName": "Lecture Notes in Computer Science",
+     "prism:coverDate": "2027-01-01",
+     "prism:doi": "10.1007/978-3-032-40121-2_14",
+     "citedby-count": "1"
+    },
+    {
+     "dc:title": "ESEC/FSE 2023 - Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "dc:creator": null,
+     "prism:publicationName": "Esec Fse 2023 Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2023-11-30",
+     "prism:doi": null,
+     "citedby-count": "0"
+    },
+    {
+     "dc:title": "Combining Reasoning Optimized LLMs and SMT Solvers for Automated Loop Invariant Synthesis",
+     "dc:creator": "Bharti V.",
+     "prism:publicationName": "Proceedings 2025 2nd IEEE ACM International Conference on AI Powered Software Aiware 2025",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/AIware69974.2025.00028",
+     "citedby-count": "0"
+    }
+   ]
+  },
+  "Q12 test reduction": {
+   "query": "TITLE-ABS-KEY((\"test case reduction\" OR \"program reduction\" OR \"test-case minimization\") AND (syntax OR dependenc* OR hierarchical OR probabilistic)) AND PUBYEAR > 2008 AND SUBJAREA(COMP)",
+   "total": 37,
+   "top25_by_citations": [
+    {
+     "dc:title": "Perses: Syntax-Guided Program Reduction",
+     "dc:creator": "Sun C.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2018-01-01",
+     "prism:doi": "10.1145/3180155.3180236",
+     "citedby-count": "120"
+    },
+    {
+     "dc:title": "Software Verification of\u00a0Hyperproperties Beyond k-Safety",
+     "dc:creator": "Beutner R.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.1007/978-3-031-13185-1_17",
+     "citedby-count": "39"
+    },
+    {
+     "dc:title": "Coarse Hierarchical delta debugging",
+     "dc:creator": "Hodov\u00e1n R.",
+     "prism:publicationName": "Proceedings 2017 IEEE International Conference on Software Maintenance and Evolution Icsme 2017",
+     "prism:coverDate": "2017-11-02",
+     "prism:doi": "10.1109/ICSME.2017.26",
+     "citedby-count": "36"
+    },
+    {
+     "dc:title": "Modernizing hierarchical delta debugging",
+     "dc:creator": "Hodov\u00e1n R.",
+     "prism:publicationName": "A Test 2016 Proceedings of the 7th International Workshop on Automating Test Case Design Selection and Evaluation Co Located with Fse 2016",
+     "prism:coverDate": "2016-11-18",
+     "prism:doi": "10.1145/2994291.2994296",
+     "citedby-count": "36"
+    },
+    {
+     "dc:title": "Storm: Program reduction for testing and debugging probabilistic programming systems",
+     "dc:creator": "Dutta S.",
+     "prism:publicationName": "Esec Fse 2019 Proceedings of the 2019 27th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2019-08-12",
+     "prism:doi": "10.1145/3338906.3338972",
+     "citedby-count": "27"
+    },
+    {
+     "dc:title": "HDDR: A recursive variant of the hierarchical delta debugging algorithm",
+     "dc:creator": "Kiss \u00c1.",
+     "prism:publicationName": "A Test 2018 Proceedings of the 9th ACM SIGSOFT International Workshop on Automating Test Case Design Selection and Evaluation Co Located with Fse 2018",
+     "prism:coverDate": "2018-11-05",
+     "prism:doi": "10.1145/3278186.3278189",
+     "citedby-count": "25"
+    },
+    {
+     "dc:title": "ATM: Black-box Test Case Minimization based on Test Code Similarity and Evolutionary Search",
+     "dc:creator": "Pan R.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2023-07-26",
+     "prism:doi": "10.1109/ICSE48619.2023.00146",
+     "citedby-count": "22"
+    },
+    {
+     "dc:title": "Pushing the Limit of 1-Minimality of Language-Agnostic Program Reduction",
+     "dc:creator": "Xu Z.",
+     "prism:publicationName": "Proceedings of the ACM on Programming Languages",
+     "prism:coverDate": "2023-04-06",
+     "prism:doi": "10.1145/3586049",
+     "citedby-count": "16"
+    },
+    {
+     "dc:title": "Tree preprocessing and test outcome caching for efficient hierarchical delta debugging",
+     "dc:creator": "Hodovan R.",
+     "prism:publicationName": "Proceedings 2017 IEEE ACM 12th International Workshop on Automation of Software Testing Ast 2017",
+     "prism:coverDate": "2017-06-29",
+     "prism:doi": "10.1109/AST.2017.4",
+     "citedby-count": "16"
+    },
+    {
+     "dc:title": "PARDIS: Priority aware test case reduction",
+     "dc:creator": "Gharachorlu G.",
+     "prism:publicationName": "Lecture Notes in Computer Science Including Subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics",
+     "prism:coverDate": "2019-01-01",
+     "prism:doi": "10.1007/978-3-030-16722-6_24",
+     "citedby-count": "14"
+    },
+    {
+     "dc:title": "SimplyDroid: Efficient event sequence simplification for android application",
+     "dc:creator": "Jiang B.",
+     "prism:publicationName": "Ase 2017 Proceedings of the 32nd IEEE ACM International Conference on Automated Software Engineering",
+     "prism:coverDate": "2017-11-20",
+     "prism:doi": "10.1109/ASE.2017.8115643",
+     "citedby-count": "12"
+    },
+    {
+     "dc:title": "Extending Hierarchical Delta Debugging with Hoisting",
+     "dc:creator": "Vince D.",
+     "prism:publicationName": "Proceedings 2021 IEEE ACM International Conference on Automation of Software Test Ast 2021",
+     "prism:coverDate": "2021-05-01",
+     "prism:doi": "10.1109/AST52587.2021.00015",
+     "citedby-count": "9"
+    },
+    {
+     "dc:title": "The effect of hoisting on variants of Hierarchical Delta Debugging",
+     "dc:creator": "Vince D.",
+     "prism:publicationName": "Journal of Software Evolution and Process",
+     "prism:coverDate": "2022-11-01",
+     "prism:doi": "10.1002/smr.2483",
+     "citedby-count": "8"
+    },
+    {
+     "dc:title": "Toward a Better Understanding of Probabilistic Delta Debugging",
+     "dc:creator": "Zhang M.",
+     "prism:publicationName": "Proceedings International Conference on Software Engineering",
+     "prism:coverDate": "2025-01-01",
+     "prism:doi": "10.1109/ICSE55347.2025.00117",
+     "citedby-count": "7"
+    },
+    {
+     "dc:title": "Ad Hoc Syntax-Guided Program Reduction",
+     "dc:creator": "Tian J.L.",
+     "prism:publicationName": "Esec Fse 2023 Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
+     "prism:coverDate": "2023-11-30",
+     "prism:doi": "10.1145/3611643.3613101",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "T-Rec: Fine-Grained Language-Agnostic Program Reduction Guided by Lexical Syntax",
+     "dc:creator": "Xu Z.",
+     "prism:publicationName": "ACM Transactions on Software Engineering and Methodology",
+     "prism:coverDate": "2025-01-24",
+     "prism:doi": "10.1145/3690631",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Applying change impact analysis test to migration test case extraction based on IDAU and graph analysis techniques",
+     "dc:creator": "Takeda T.",
+     "prism:publicationName": "Proceedings 2019 IEEE 12th International Conference on Software Testing Verification and Validation Workshops Icstw 2019",
+     "prism:coverDate": "2019-04-01",
+     "prism:doi": "10.1109/ICSTW.2019.00041",
+     "citedby-count": "6"
+    },
+    {
+     "dc:title": "Automatic fault localization approach combining test case reduction and joint dependency probabilistic model",
+     "dc:creator": "Su X.H.",
+     "prism:publicationName": "Ruan Jian Xue Bao Journal of Software",
+     "prism:coverDate": "2014-01-01",
+     "prism:doi": "10.13328/j.cnki.jos.004518",
+     "citedby-count": "5"
+    },
+    {
+     "dc:title": "Test case minimization and prioritization using CMIMX technique",
+     "dc:creator": "Srivastava P.R.",
+     "prism:publicationName": "Communications in Computer and Information Science",
+     "prism:coverDate": "2009-12-01",
+     "prism:doi": "10.1007/978-3-642-10619-4_4",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "Towards test focus selection for integration testing using method level software metrics",
+     "dc:creator": "Banitaan S.",
+     "prism:publicationName": "Proceedings of the 2013 10th International Conference on Information Technology New Generations Itng 2013",
+     "prism:coverDate": "2013-11-04",
+     "prism:doi": "10.1109/ITNG.2013.55",
+     "citedby-count": "4"
+    },
+    {
+     "dc:title": "An automated framework for detecting change in the source code and test case change recommendation",
+     "dc:creator": "Dey N.S.",
+     "prism:publicationName": "International Journal of Advanced Computer Science and Applications",
+     "prism:coverDate": "2020-01-01",
+     "prism:doi": "10.14569/IJACSA.2020.0110835",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Reducing test cases with attention mechanism of neural networks",
+     "dc:creator": "Zhang X.",
+     "prism:publicationName": "Proceedings of the 30th Usenix Security Symposium",
+     "prism:coverDate": "2021-01-01",
+     "prism:doi": null,
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Activities and trends in testing graphical user interfaces automatically",
+     "dc:creator": "Alsmadi I.",
+     "prism:publicationName": "Journal of Software Engineering",
+     "prism:coverDate": "2011-08-02",
+     "prism:doi": "10.3923/jse.2011.1.19",
+     "citedby-count": "3"
+    },
+    {
+     "dc:title": "Automatic Test-Case Reduction in Proof Assistants: A Case Study in Coq",
+     "dc:creator": "Gross J.",
+     "prism:publicationName": "Leibniz International Proceedings in Informatics Lipics",
+     "prism:coverDate": "2022-08-01",
+     "prism:doi": "10.4230/LIPIcs.ITP.2022.18",
+     "citedby-count": "2"
+    },
+    {
+     "dc:title": "Cache Optimizations for Test Case Reduction",
+     "dc:creator": "Vince D.",
+     "prism:publicationName": "IEEE International Conference on Software Quality Reliability and Security Qrs",
+     "prism:coverDate": "2022-01-01",
+     "prism:doi": "10.1109/QRS57517.2022.00052",
+     "citedby-count": "2"
+    }
+   ]
+  }
+ }
+}

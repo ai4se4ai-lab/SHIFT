@@ -1,0 +1,15 @@
+{
+ "resolved_pairs": 13283,
+ "systems": 46,
+ "total_churn_ratio_of_sums_excess_pct": 2201.2614786723916,
+ "src_churn_ratio_of_sums_excess_pct": 516.3988576270654,
+ "aux_share_agent_churn": 0.7325125789311331,
+ "aux_share_ref_churn": 0.0013633371987338272,
+ "top1pct_share_agent_src_churn": 0.4921406523468576,
+ "src_ratio_of_sums_excess_without_top1pct": 215.9582335960301,
+ "median_pair_total_ratio_excess_pct": 39.99999999999999,
+ "median_pair_src_ratio_excess_pct": 0.0,
+ "share_pairs_src_larger": 0.390950839418806,
+ "share_pairs_src_smaller": 0.3495445306030264,
+ "share_pairs_src_equal": 0.2595046299781676
+}

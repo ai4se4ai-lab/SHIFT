@@ -281,12 +281,34 @@ print(len(t), t.trim_runs.sum(), t[t.n_units >= 17].trim_runs.sum(), t.trim_inva
 
 ---
 
+## 8a. Manuscript v4 additions (`docs/JSS/v4/main.tex`)
+
+The v4 revision adds a formal model (Lemma 1, Theorems 1–3, Corollary 1, Propositions 1–3 in Section 3.7) and post hoc analyses computed from the existing records without new executions. [analysis/revision/v4_analysis.py](../analysis/revision/v4_analysis.py) produces every new number and figure; `--inline` writes the `fig_v4_*` blocks into `docs/JSS/v4/main.tex`. Outputs go to [results/processed/revision/v4/](../results/processed/revision/v4/) (`v4_stats.json` and CSVs) and `results/processed/revision/figures_v4/`.
+
+| Paper element | Source in `v4_stats.json` / CSV |
+|---|---|
+| Table 2 (guarantees), Table 9 (monotonicity audit): 116,611 pairs, 283 violations, 43 patches = 43 C patches | `monotonicity`; per patch `monotonicity_audit.csv` |
+| Theorem 3 checks: 5/5 exhaustively checked J patches with ≥2 minima; 50/1,603 with ≥2 minima | `monotonicity.J_patches_exhaustive_multi_minima`, `exhaustive_multi_minima` |
+| 746/797 leave-one-out retained size = witness size | `v2_ablation.csv` (`loo_retained`, `shift_witness`) |
+| Table 5 (roles by system) | `roles_by_system`; matched columns from `revision/rq2_agent_vs_reference_matched.csv` |
+| Figure 4, size-adjusted difference +6.5 [1.2, 13.8], GEE OR 1.23 / 2.07 | `removable_by_size`, `size_adjusted` |
+| Figure 5 (per-patch violins) | `patch_violin` |
+| Figure 6 (precision–recall plane) | `pr_points` (from `rq234/rq2_proxies.csv`, `revision/local_judges.csv`) |
+| Table 7 (injection with Wilson intervals) | `injection`; `injection_by_operator.csv` |
+| Figure 8 (cost violins), Figure 9 (reduction work by size) | `cost_violin`, `reduction_work`; `reduction_work_by_size.csv` |
+| Figure 2, Table 4 (RQ1 violins and summary) | `rq1_violin` (from `rq1/rq1_paired.csv`) |
+| Table 6, Figure 6 (blinded coding of removable edits) | `manual_coding/summary.json` (weighted shares, Fisher tests) |
+
+Figures 3 and 7 (`fig_rq2_matched`, `fig_rq3_ops`) are copied unchanged from v3.
+
+---
+
 ## 9. Known gaps and caveats for reviewers
 
 - **Raw HPC judge responses are not in the repository.** Only the parsed per-unit predictions are committed (`results/processed/llm/full_*.csv`, `informed_*.csv`). Main-panel judge metrics can be recomputed from these files, but the responses cannot be re-parsed.
 - **No committed script produces the repeated-configuration count** (3,746 / 2). The snippet in section 7 reproduces it from the records.
 - **Hard-coded paths in the generators point at earlier manuscript versions.** `figures.py --inline` writes into `docs/JSS/v1/main.tex` and `analysis/make_tex.py` targets `docs/JSS/main.tex`. The v3 manuscript's numbers and figure blocks were transferred from the processed files listed above. The tables in sections 3–7 are the authoritative check.
 - **`README.md` describes the v1 state** (121 tests, v1 manuscript path). The current test count is 137.
-- **The manual coding sample** ([manual_coding_sample.csv](../results/processed/revision/manual_coding_sample.csv), 152 units, seed 2026) has been drawn but not yet coded. The paper reports no results from it.
+- **The manual coding sample** ([manual_coding_sample.csv](../results/processed/revision/manual_coding_sample.csv), 152 units, seed 2026) has been coded by an AI coder (Claude Code) under the codebook [manual-coding-codebook.md](protocol/manual-coding-codebook.md), blinded to authorship, role and rule category, with one adjudication amendment (A1). Codes and rationales: [codes.tsv](../results/processed/revision/manual_coding/codes.tsv); summary: `manual_coding/summary.json` (`analysis/revision/manual_coding_analysis.py --inline` also writes Figure 6). **The author has not yet verified the codes**, and there is no second coder or agreement statistic; the paper states both.
 - **C5 (review report and loop) and Studies A–C are not implemented.** The paper labels them as proposed or planned.
 - **No immutable archival release** (DOI) has been made yet.

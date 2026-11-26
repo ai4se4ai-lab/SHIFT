@@ -66,3 +66,40 @@ Running / open
 - 2026-11-21: devstral:24b complete (parse 99.8%): coverage 98.5%, precision .96, recall .27, F1 .42,
   MCC .43 [.35,.50]. Highest single-row MCC but below mistral-small on the same seed (F1 .50, MCC .46);
   best judge F1 still .44 (mistral-small, 3 seeds) -> H3 unchanged. All three A16 judges in v3 Table 3.
+
+## 2026-11-25 (v4 manuscript)
+Done
+- `docs/JSS/v4/` (main.tex, references.bib; duplicate `gazzola2019survey` entry removed, Davey & Priestley added).
+- Approach rewritten around a formal model: closed configurations as order ideals (Lemma 1), contract
+  antitonicity (Prop. 1), envelope observations as contract refinements (Prop. 2), withdrawal minimality
+  (Thm 1), inclusion minimality and role semantics under monotonicity (Thms 2-3), C roles certify
+  interference (Cor. 1), guarantees table.
+- Post hoc analyses from existing records (`analysis/revision/v4_analysis.py`, no new executions):
+  monotonicity audit (283/116,611 violating pairs, all in the 43 C patches); size-adjusted
+  removability (+6.5 pp [1.2, 13.8]; GEE OR agent 1.23, per size doubling 2.07); roles by system;
+  violin and dotted-line figures. Whole paper edited for flow. 34 pages, 0 LaTeX errors.
+Open
+- Size-adjusted difference is post hoc and near the significance boundary; confirm on new data.
+- Leave-one-out-first strategy (Thm 3(iv)) proposed for Study B, not measured.
+
+## 2026-11-25 (v4: manual coding sample)
+Done
+- Codebook fixed before coding (`docs/protocol/manual-coding-codebook.md`); blinded packet
+  (`analysis/revision/manual_coding_packet.py`); all 152 units coded by an AI coder (Claude Code) with
+  one-line rationales (`results/processed/revision/manual_coding/codes.tsv`); amendment A1 re-checked
+  30 PLAUSIBLE codes from truncated issues against full text (4 -> NEEDED).
+- Results (post-stratified): redundant 8.2%, leftover 0.8%, cosmetic 26.8%, generalize 45.8%;
+  value none 13.7%, readability 22.0%, plausible 33.5%, required by issue 29.2%. Agent removable edits
+  carry behavioral value more often (69/100 vs 21/52, Fisher p<0.001). Integrated into v4 RQ2,
+  discussion, threats, abstract.
+Open
+- Author verification of the codes; second human coder and Cohen's kappa.
+
+## 2026-11-25 (v4: related work and evaluation strengthening)
+- Related work rebuilt into seven families, each ending with an explicit comparison to SHIFT; 44 verified
+  references added (ledger: docs/ledgers/citation-verification.md). Systematic Scopus search logged.
+- New RQ1 analysis (`v4_analysis.py::rq1_reconcile`): replicating the ratio-of-sums size construct shows
+  +2,201% total / +516% source churn for agents, driven by auxiliary files (73.3% of agent churn) and a heavy
+  tail (top 1% = 49.2% of agent source churn); paired source churn larger in 39.1%, smaller in 35.0%,
+  equal in 26.0% of pairs. Reconciles RQ1 with TRIM/RECAP reports of larger agent patches.
+- Added Implications subsection (researchers / tool builders / maintainers). Paper: 40 pages.

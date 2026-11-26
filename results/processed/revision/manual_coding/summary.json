@@ -1,0 +1,770 @@
+{
+ "population_units": 1421,
+ "all": {
+  "n": 152,
+  "code_mechanism": {
+   "REDUNDANT": {
+    "count": 12,
+    "share": 0.07894736842105263,
+    "wilson": [
+     0.04573583577813437,
+     0.13291661704895807
+    ]
+   },
+   "GENERALIZE": {
+    "count": 67,
+    "share": 0.4407894736842105,
+    "wilson": [
+     0.3642864596123342,
+     0.5202115415664758
+    ]
+   },
+   "DEFENSIVE": {
+    "count": 3,
+    "share": 0.019736842105263157,
+    "wilson": [
+     0.0067346518346529,
+     0.05641580217124942
+    ]
+   },
+   "MESSAGE": {
+    "count": 2,
+    "share": 0.013157894736842105,
+    "wilson": [
+     0.003615817154945432,
+     0.04670108142638021
+    ]
+   },
+   "COSMETIC": {
+    "count": 47,
+    "share": 0.3092105263157895,
+    "wilson": [
+     0.24119964605140187,
+     0.38662724663587456
+    ]
+   },
+   "LEFTOVER": {
+    "count": 1,
+    "share": 0.006578947368421052,
+    "wilson": [
+     0.001162291307510336,
+     0.03632105184923862
+    ]
+   },
+   "OTHER": {
+    "count": 20,
+    "share": 0.13157894736842105,
+    "wilson": [
+     0.08681711495512517,
+     0.1945037812685807
+    ]
+   }
+  },
+  "code_mechanism_weighted": {
+   "REDUNDANT": 0.08154309024997931,
+   "GENERALIZE": 0.45752348238146223,
+   "DEFENSIVE": 0.023105722655087178,
+   "MESSAGE": 0.014878857947119734,
+   "COSMETIC": 0.267811857234152,
+   "LEFTOVER": 0.007714471605167766,
+   "OTHER": 0.1474225179270318
+  },
+  "code_value_beyond_tests": {
+   "NONE": {
+    "count": 21,
+    "share": 0.13815789473684212,
+    "wilson": [
+     0.09217174465950287,
+     0.2019827069887797
+    ]
+   },
+   "READABILITY": {
+    "count": 39,
+    "share": 0.2565789473684211,
+    "wilson": [
+     0.19374713583774106,
+     0.33141131345292185
+    ]
+   },
+   "PLAUSIBLE": {
+    "count": 50,
+    "share": 0.32894736842105265,
+    "wilson": [
+     0.259278754964518,
+     0.40704880399648846
+    ]
+   },
+   "NEEDED": {
+    "count": 40,
+    "share": 0.2631578947368421,
+    "wilson": [
+     0.19961429919333454,
+     0.33837770552190505
+    ]
+   },
+   "UNCLEAR": {
+    "count": 2,
+    "share": 0.013157894736842105,
+    "wilson": [
+     0.003615817154945432,
+     0.04670108142638021
+    ]
+   }
+  },
+  "code_value_beyond_tests_weighted": {
+   "NONE": 0.1370846302231579,
+   "READABILITY": 0.21998478886614117,
+   "PLAUSIBLE": 0.3353173492497423,
+   "NEEDED": 0.292184288450623,
+   "UNCLEAR": 0.015428943210335532
+  },
+  "no_behavioral_value": {
+   "count": 60,
+   "share": 0.39473684210526316,
+   "wilson": [
+    0.32054580509659913,
+    0.47411730811017405
+   ],
+   "weighted": 0.35706941908929907
+  }
+ },
+ "agent": {
+  "n": 100,
+  "code_mechanism": {
+   "REDUNDANT": {
+    "count": 9,
+    "share": 0.09,
+    "wilson": [
+     0.04807253976868698,
+     0.16226212922188998
+    ]
+   },
+   "GENERALIZE": {
+    "count": 48,
+    "share": 0.48,
+    "wilson": [
+     0.3846455168617764,
+     0.5768342230889836
+    ]
+   },
+   "DEFENSIVE": {
+    "count": 3,
+    "share": 0.03,
+    "wilson": [
+     0.010254523944281516,
+     0.08451936489857499
+    ]
+   },
+   "MESSAGE": {
+    "count": 2,
+    "share": 0.02,
+    "wilson": [
+     0.0055019675006616475,
+     0.07001179131757478
+    ]
+   },
+   "COSMETIC": {
+    "count": 19,
+    "share": 0.19,
+    "wilson": [
+     0.12514751467908536,
+     0.27778845455769235
+    ]
+   },
+   "LEFTOVER": {
+    "count": 1,
+    "share": 0.01,
+    "wilson": [
+     0.0017674320446096452,
+     0.05448619674900669
+    ]
+   },
+   "OTHER": {
+    "count": 18,
+    "share": 0.18,
+    "wilson": [
+     0.11700225458662546,
+     0.2666735846255322
+    ]
+   }
+  },
+  "code_mechanism_weighted": {
+   "REDUNDANT": 0.08938082714156761,
+   "GENERALIZE": 0.4807163035188554,
+   "DEFENSIVE": 0.03003955342440885,
+   "MESSAGE": 0.019343876617435626,
+   "COSMETIC": 0.19074448861190021,
+   "LEFTOVER": 0.010029518893818293,
+   "OTHER": 0.1797454317920138
+  },
+  "code_value_beyond_tests": {
+   "NONE": {
+    "count": 14,
+    "share": 0.14,
+    "wilson": [
+     0.08526343626497376,
+     0.2213718828487036
+    ]
+   },
+   "READABILITY": {
+    "count": 15,
+    "share": 0.15,
+    "wilson": [
+     0.09305985248417561,
+     0.23283559665412182
+    ]
+   },
+   "PLAUSIBLE": {
+    "count": 34,
+    "share": 0.34,
+    "wilson": [
+     0.25461520736693877,
+     0.4372227122391401
+    ]
+   },
+   "NEEDED": {
+    "count": 35,
+    "share": 0.35,
+    "wilson": [
+     0.2636424818146032,
+     0.4474555678160957
+    ]
+   },
+   "UNCLEAR": {
+    "count": 2,
+    "share": 0.02,
+    "wilson": [
+     0.0055019675006616475,
+     0.07001179131757478
+    ]
+   }
+  },
+  "code_value_beyond_tests_weighted": {
+   "NONE": 0.14146182284320233,
+   "READABILITY": 0.1486930118040838,
+   "PLAUSIBLE": 0.33971314373686795,
+   "NEEDED": 0.35007298382820917,
+   "UNCLEAR": 0.020059037787636586
+  },
+  "no_behavioral_value": {
+   "count": 29,
+   "share": 0.29,
+   "wilson": [
+    0.21014835693844297,
+    0.3853889125445355
+   ],
+   "weighted": 0.29015483464728614
+  }
+ },
+ "reference": {
+  "n": 52,
+  "code_mechanism": {
+   "REDUNDANT": {
+    "count": 3,
+    "share": 0.057692307692307696,
+    "wilson": [
+     0.019814171957984003,
+     0.1564251147378795
+    ]
+   },
+   "GENERALIZE": {
+    "count": 19,
+    "share": 0.36538461538461536,
+    "wilson": [
+     0.2480069979390128,
+     0.5012832197510325
+    ]
+   },
+   "DEFENSIVE": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.06879223713445441
+    ]
+   },
+   "MESSAGE": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.06879223713445441
+    ]
+   },
+   "COSMETIC": {
+    "count": 28,
+    "share": 0.5384615384615384,
+    "wilson": [
+     0.40503611226970826,
+     0.6665952541045644
+    ]
+   },
+   "LEFTOVER": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.06879223713445441
+    ]
+   },
+   "OTHER": {
+    "count": 2,
+    "share": 0.038461538461538464,
+    "wilson": [
+     0.010611710905727038,
+     0.12981189260300013
+    ]
+   }
+  },
+  "code_mechanism_weighted": {
+   "REDUNDANT": 0.05542526579111947,
+   "GENERALIZE": 0.3802376485303316,
+   "DEFENSIVE": 0.0,
+   "MESSAGE": 0.0,
+   "COSMETIC": 0.5246247654784244,
+   "LEFTOVER": 0.0,
+   "OTHER": 0.03971232020012509
+  },
+  "code_value_beyond_tests": {
+   "NONE": {
+    "count": 7,
+    "share": 0.1346153846153846,
+    "wilson": [
+     0.06676881669032911,
+     0.25273320275407984
+    ]
+   },
+   "READABILITY": {
+    "count": 24,
+    "share": 0.46153846153846156,
+    "wilson": [
+     0.33340474589543556,
+     0.5949638877302917
+    ]
+   },
+   "PLAUSIBLE": {
+    "count": 16,
+    "share": 0.3076923076923077,
+    "wilson": [
+     0.199147278782216,
+     0.4426958893464204
+    ]
+   },
+   "NEEDED": {
+    "count": 5,
+    "share": 0.09615384615384616,
+    "wilson": [
+     0.041774350788203046,
+     0.2060963022819332
+    ]
+   },
+   "UNCLEAR": {
+    "count": 0,
+    "share": 0.0,
+    "wilson": [
+     0.0,
+     0.06879223713445441
+    ]
+   }
+  },
+  "code_value_beyond_tests_weighted": {
+   "NONE": 0.12249843652282681,
+   "READABILITY": 0.4575515947467169,
+   "PLAUSIBLE": 0.32066916823014396,
+   "NEEDED": 0.09928080050031272,
+   "UNCLEAR": 0.0
+  },
+  "no_behavioral_value": {
+   "count": 31,
+   "share": 0.5961538461538461,
+   "wilson": [
+    0.4606757538024148,
+    0.7184026621332669
+   ],
+   "weighted": 0.5800500312695437
+  }
+ },
+ "by_role": {
+  "C": {
+   "n": 10,
+   "code_mechanism": {
+    "REDUNDANT": {
+     "count": 2,
+     "share": 0.2,
+     "wilson": [
+      0.05668215093776685,
+      0.5098375308778678
+     ]
+    },
+    "GENERALIZE": {
+     "count": 3,
+     "share": 0.3,
+     "wilson": [
+      0.10779126655639398,
+      0.6032218546540291
+     ]
+    },
+    "DEFENSIVE": {
+     "count": 1,
+     "share": 0.1,
+     "wilson": [
+      0.017876212896073995,
+      0.4041500295247722
+     ]
+    },
+    "MESSAGE": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.2775328030260577
+     ]
+    },
+    "COSMETIC": {
+     "count": 1,
+     "share": 0.1,
+     "wilson": [
+      0.017876212896073995,
+      0.4041500295247722
+     ]
+    },
+    "LEFTOVER": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.2775328030260577
+     ]
+    },
+    "OTHER": {
+     "count": 3,
+     "share": 0.3,
+     "wilson": [
+      0.10779126655639398,
+      0.6032218546540291
+     ]
+    }
+   },
+   "code_mechanism_weighted": {
+    "REDUNDANT": 0.2190516751845542,
+    "GENERALIZE": 0.24659284497444633,
+    "DEFENSIVE": 0.16496308915388982,
+    "MESSAGE": 0.0,
+    "COSMETIC": 0.054088586030664396,
+    "LEFTOVER": 0.0,
+    "OTHER": 0.3153038046564452
+   },
+   "code_value_beyond_tests": {
+    "NONE": {
+     "count": 2,
+     "share": 0.2,
+     "wilson": [
+      0.05668215093776685,
+      0.5098375308778678
+     ]
+    },
+    "READABILITY": {
+     "count": 1,
+     "share": 0.1,
+     "wilson": [
+      0.017876212896073995,
+      0.4041500295247722
+     ]
+    },
+    "PLAUSIBLE": {
+     "count": 4,
+     "share": 0.4,
+     "wilson": [
+      0.1681803285264069,
+      0.6873262320788047
+     ]
+    },
+    "NEEDED": {
+     "count": 3,
+     "share": 0.3,
+     "wilson": [
+      0.10779126655639398,
+      0.6032218546540291
+     ]
+    },
+    "UNCLEAR": {
+     "count": 0,
+     "share": 0.0,
+     "wilson": [
+      0.0,
+      0.2775328030260577
+     ]
+    }
+   },
+   "code_value_beyond_tests_weighted": {
+    "NONE": 0.2190516751845542,
+    "READABILITY": 0.054088586030664396,
+    "PLAUSIBLE": 0.480266893810335,
+    "NEEDED": 0.24659284497444633,
+    "UNCLEAR": 0.0
+   },
+   "no_behavioral_value": {
+    "count": 3,
+    "share": 0.3,
+    "wilson": [
+     0.10779126655639398,
+     0.6032218546540291
+    ],
+    "weighted": 0.2731402612152186
+   }
+  },
+  "U": {
+   "n": 142,
+   "code_mechanism": {
+    "REDUNDANT": {
+     "count": 10,
+     "share": 0.07042253521126761,
+     "wilson": [
+      0.03869889974492499,
+      0.12477628120962894
+     ]
+    },
+    "GENERALIZE": {
+     "count": 64,
+     "share": 0.4507042253521127,
+     "wilson": [
+      0.3712396313980077,
+      0.5327657172361214
+     ]
+    },
+    "DEFENSIVE": {
+     "count": 2,
+     "share": 0.014084507042253521,
+     "wilson": [
+      0.003871016187956707,
+      0.049895991777030524
+     ]
+    },
+    "MESSAGE": {
+     "count": 2,
+     "share": 0.014084507042253521,
+     "wilson": [
+      0.003871016187956707,
+      0.049895991777030524
+     ]
+    },
+    "COSMETIC": {
+     "count": 46,
+     "share": 0.323943661971831,
+     "wilson": [
+      0.2524884917895393,
+      0.40467346761806483
+     ]
+    },
+    "LEFTOVER": {
+     "count": 1,
+     "share": 0.007042253521126761,
+     "wilson": [
+      0.0012442142128018113,
+      0.038809272128489586
+     ]
+    },
+    "OTHER": {
+     "count": 17,
+     "share": 0.11971830985915492,
+     "wilson": [
+      0.07610477903986092,
+      0.1833650532805639
+     ]
+    }
+   },
+   "code_mechanism_weighted": {
+    "REDUNDANT": 0.07264468348915921,
+    "GENERALIZE": 0.4710988237659596,
+    "DEFENSIVE": 0.017040313662410777,
+    "MESSAGE": 0.014878857947119734,
+    "COSMETIC": 0.27847190107570124,
+    "LEFTOVER": 0.008177339901477832,
+    "OTHER": 0.13768808015817163
+   },
+   "code_value_beyond_tests": {
+    "NONE": {
+     "count": 19,
+     "share": 0.13380281690140844,
+     "wilson": [
+      0.08736073872966428,
+      0.19953613683815213
+     ]
+    },
+    "READABILITY": {
+     "count": 38,
+     "share": 0.2676056338028169,
+     "wilson": [
+      0.20161645848501983,
+      0.34583732793301747
+     ]
+    },
+    "PLAUSIBLE": {
+     "count": 46,
+     "share": 0.323943661971831,
+     "wilson": [
+      0.2524884917895393,
+      0.40467346761806483
+     ]
+    },
+    "NEEDED": {
+     "count": 37,
+     "share": 0.2605633802816901,
+     "wilson": [
+      0.19535300931665925,
+      0.3383872554776822
+     ]
+    },
+    "UNCLEAR": {
+     "count": 2,
+     "share": 0.014084507042253521,
+     "wilson": [
+      0.003871016187956707,
+      0.049895991777030524
+     ]
+    }
+   },
+   "code_value_beyond_tests_weighted": {
+    "NONE": 0.12911196005495792,
+    "READABILITY": 0.23018196441138034,
+    "PLAUSIBLE": 0.33280419556985347,
+    "NEEDED": 0.29154720016085245,
+    "UNCLEAR": 0.016354679802955664
+   },
+   "no_behavioral_value": {
+    "count": 57,
+    "share": 0.4014084507042254,
+    "wilson": [
+     0.3244082201181769,
+     0.4836024771500815
+    ],
+    "weighted": 0.35929392446633823
+   }
+  }
+ },
+ "latent_failures": 1,
+ "rule_vs_code": {
+  "COSMETIC": {
+   "adds_branch_or_exception": 3,
+   "comment_or_docstring": 6,
+   "import": 4,
+   "other_code": 28,
+   "whitespace": 6
+  },
+  "DEFENSIVE": {
+   "adds_branch_or_exception": 2,
+   "comment_or_docstring": 0,
+   "import": 0,
+   "other_code": 1,
+   "whitespace": 0
+  },
+  "GENERALIZE": {
+   "adds_branch_or_exception": 16,
+   "comment_or_docstring": 1,
+   "import": 0,
+   "other_code": 50,
+   "whitespace": 0
+  },
+  "LEFTOVER": {
+   "adds_branch_or_exception": 0,
+   "comment_or_docstring": 0,
+   "import": 0,
+   "other_code": 1,
+   "whitespace": 0
+  },
+  "MESSAGE": {
+   "adds_branch_or_exception": 0,
+   "comment_or_docstring": 2,
+   "import": 0,
+   "other_code": 0,
+   "whitespace": 0
+  },
+  "OTHER": {
+   "adds_branch_or_exception": 10,
+   "comment_or_docstring": 0,
+   "import": 2,
+   "other_code": 8,
+   "whitespace": 0
+  },
+  "REDUNDANT": {
+   "adds_branch_or_exception": 4,
+   "comment_or_docstring": 1,
+   "import": 3,
+   "other_code": 4,
+   "whitespace": 0
+  }
+ },
+ "mech_by_value": {
+  "NEEDED": {
+   "COSMETIC": 0,
+   "DEFENSIVE": 0,
+   "GENERALIZE": 37,
+   "LEFTOVER": 0,
+   "MESSAGE": 2,
+   "OTHER": 1,
+   "REDUNDANT": 0
+  },
+  "NONE": {
+   "COSMETIC": 8,
+   "DEFENSIVE": 0,
+   "GENERALIZE": 0,
+   "LEFTOVER": 1,
+   "MESSAGE": 0,
+   "OTHER": 0,
+   "REDUNDANT": 12
+  },
+  "PLAUSIBLE": {
+   "COSMETIC": 0,
+   "DEFENSIVE": 3,
+   "GENERALIZE": 30,
+   "LEFTOVER": 0,
+   "MESSAGE": 0,
+   "OTHER": 17,
+   "REDUNDANT": 0
+  },
+  "READABILITY": {
+   "COSMETIC": 39,
+   "DEFENSIVE": 0,
+   "GENERALIZE": 0,
+   "LEFTOVER": 0,
+   "MESSAGE": 0,
+   "OTHER": 0,
+   "REDUNDANT": 0
+  },
+  "UNCLEAR": {
+   "COSMETIC": 0,
+   "DEFENSIVE": 0,
+   "GENERALIZE": 0,
+   "LEFTOVER": 0,
+   "MESSAGE": 0,
+   "OTHER": 2,
+   "REDUNDANT": 0
+  }
+ },
+ "agent_vs_reference_behavioral_value": {
+  "table": [
+   [
+    69,
+    31
+   ],
+   [
+    21,
+    31
+   ]
+  ],
+  "p_fisher": 0.0009081481430229466
+ },
+ "agent_vs_reference_redundant_or_leftover": {
+  "table": [
+   [
+    10,
+    90
+   ],
+   [
+    3,
+    49
+   ]
+  ],
+  "p_fisher": 0.5440185788211478
+ }
+}

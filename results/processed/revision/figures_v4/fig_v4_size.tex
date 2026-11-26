@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+\begin{axis}[width=0.80\linewidth,height=56mm,xmin=0.5,xmax=4.5,ymin=0,ymax=80,
+ xtick={1,2,3,4},xticklabels={{2\\[-1pt]{\tiny 623 / 106}},{3--4\\[-1pt]{\tiny 610 / 175}},{5--8\\[-1pt]{\tiny 408 / 142}},{$\geq$9\\[-1pt]{\tiny 839 / 340}}},xticklabel style={align=center,font=\footnotesize},
+ ylabel={Removable source units (\%)},xlabel={Edit units per patch (units: agent / reference)},
+ tick label style={font=\footnotesize},label style={font=\footnotesize},ymajorgrids,grid style={black!8},
+ legend cell align=left,legend style={font=\scriptsize,at={(0.03,0.97)},anchor=north west,draw=none,fill=white,fill opacity=0.8,text opacity=1}]
+\addplot[okblue,densely dotted,line width=1.1pt,mark=*,mark size=1.9pt,mark options={solid}] coordinates {(0.93,19.10) (1.93,37.05) (2.93,47.55) (3.93,66.03)};
+\addlegendentry{Agent patches}
+\addplot[okverm,densely dotted,line width=1.1pt,mark=square*,mark size=1.8pt,mark options={solid}] coordinates {(1.07,12.26) (2.07,32.00) (3.07,35.92) (4.07,61.18)};
+\addlegendentry{Reference patches}
+\draw[okblue,line width=0.6pt] (axis cs:0.93,14.74) -- (axis cs:0.93,23.84);
+\draw[okblue,line width=0.6pt] (axis cs:1.93,31.64) -- (axis cs:1.93,42.59);
+\draw[okblue,line width=0.6pt] (axis cs:2.93,37.87) -- (axis cs:2.93,56.62);
+\draw[okblue,line width=0.6pt] (axis cs:3.93,54.03) -- (axis cs:3.93,76.12);
+\draw[okverm,line width=0.6pt] (axis cs:1.07,6.60) -- (axis cs:1.07,17.92);
+\draw[okverm,line width=0.6pt] (axis cs:2.07,24.02) -- (axis cs:2.07,40.00);
+\draw[okverm,line width=0.6pt] (axis cs:3.07,24.63) -- (axis cs:3.07,46.98);
+\draw[okverm,line width=0.6pt] (axis cs:4.07,41.08) -- (axis cs:4.07,76.23);
+\end{axis}
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+\begin{semilogyaxis}[width=0.80\linewidth,height=60mm,xmin=0.6,xmax=5.4,ymin=1,ymax=200,
+ xtick={1,2,3,4,5},xticklabels={{2\\[-1pt]{\tiny $n=376$}},{3--4\\[-1pt]{\tiny $n=249$}},{5--8\\[-1pt]{\tiny $n=101$}},{9--16\\[-1pt]{\tiny $n=45$}},{$\geq$17\\[-1pt]{\tiny $n=26$}}},xticklabel style={align=center,font=\footnotesize},
+ xlabel={Edit units per patch},ylabel={Mean reduction executions per patch},
+ log ticks with fixed point,tick label style={font=\footnotesize},label style={font=\footnotesize},
+ ymajorgrids,grid style={black!8},
+ legend cell align=left,legend style={font=\scriptsize,at={(0.03,0.97)},anchor=north west,draw=none,fill=white,fill opacity=0.85,text opacity=1}]
+\addplot[okgrey,dotted,line width=1.1pt,mark=o,mark size=2pt,mark options={solid}] coordinates {(1,2.165) (2,5.454) (3,11.218) (4,28.578) (5,69.462)};
+\addlegendentry{Plain \textsc{ddmin}}
+\addplot[black!55,dotted,line width=1.1pt,mark=diamond,mark size=2pt,mark options={solid}] coordinates {(1,2.149) (2,5.337) (3,10.990) (4,27.867) (5,67.923)};
+\addlegendentry{\textsc{ddmin} + precheck}
+\addplot[okblue,densely dotted,line width=1.1pt,mark=*,mark size=2pt,mark options={solid}] coordinates {(1,2.404) (2,4.442) (3,9.069) (4,20.733) (5,60.692)};
+\addlegendentry{Dependency-aware \textsc{ddmin} (SHIFT)}
+\addplot[okorange,densely dotted,line width=1.1pt,mark=triangle*,mark size=2pt,mark options={solid}] coordinates {(1,2.723) (2,4.530) (3,8.168) (4,15.156) (5,31.654)};
+\addlegendentry{TRIM-style, diff-only}
+\end{semilogyaxis}
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+bin,strategy,patches,total,mean,median
+2,Plain ddmin,376,814,2.1648936170212765,2.0
+2,ddmin + precheck,376,808,2.148936170212766,2.0
+2,Dependency-aware ddmin (SHIFT),376,904,2.404255319148936,2.0
+2,"TRIM-style, diff-only",376,1024,2.723404255319149,3.0
+2,Leave-one-out withdrawals,376,729,1.9388297872340425,2.0
+3--4,Plain ddmin,249,1358,5.453815261044177,5.0
+3--4,ddmin + precheck,249,1329,5.337349397590361,5.0
+3--4,Dependency-aware ddmin (SHIFT),249,1106,4.4417670682730925,4.0
+3--4,"TRIM-style, diff-only",249,1128,4.530120481927711,4.0
+3--4,Leave-one-out withdrawals,249,788,3.1646586345381524,3.0
+5--8,Plain ddmin,101,1133,11.217821782178218,13.0
+5--8,ddmin + precheck,101,1110,10.990099009900991,11.0
+5--8,Dependency-aware ddmin (SHIFT),101,916,9.069306930693068,7.0
+5--8,"TRIM-style, diff-only",101,825,8.168316831683168,7.0
+5--8,Leave-one-out withdrawals,101,556,5.5049504950495045,5.0
+9--16,Plain ddmin,45,1286,28.57777777777778,27.0
+9--16,ddmin + precheck,45,1254,27.866666666666667,27.0
+9--16,Dependency-aware ddmin (SHIFT),45,933,20.733333333333334,14.0
+9--16,"TRIM-style, diff-only",45,682,15.155555555555555,14.0
+9--16,Leave-one-out withdrawals,45,465,10.333333333333334,10.0
+$\geq$17,Plain ddmin,26,1806,69.46153846153847,57.5
+$\geq$17,ddmin + precheck,26,1766,67.92307692307692,57.5
+$\geq$17,Dependency-aware ddmin (SHIFT),26,1578,60.69230769230769,51.0
+$\geq$17,"TRIM-style, diff-only",26,823,31.653846153846153,27.0
+$\geq$17,Leave-one-out withdrawals,26,708,27.23076923076923,24.5

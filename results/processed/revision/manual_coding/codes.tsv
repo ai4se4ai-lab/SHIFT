@@ -1,0 +1,153 @@
+item	code_mechanism	code_value_beyond_tests	notes
+1	GENERALIZE	PLAUSIBLE	Adds nonform class to the initially empty error list too; retained edit covers the populated case.
+2	REDUNDANT	NONE	Import for an omitted second route (LookupExpression in order_by); witness fixes the system check itself.
+3	COSMETIC	READABILITY	Docstring example import for Dagum cdf.
+4	COSMETIC	READABILITY	Deletes the escape table that the retained switch to html.escape leaves unused.
+5	GENERALIZE	NEEDED	Stops duplicate yields in the later passes; the issue is exactly about repeated yields.
+6	COSMETIC	NONE	Stray blank line.
+7	OTHER	PLAUSIBLE	collections.Iterable -> collections.abc.Iterable in an unrelated module (compatibility modernization).
+8	GENERALIZE	NEEDED	Removes exp_polar from polylog(1,z) expansion, the issue's second explicit request.
+9	GENERALIZE	NEEDED	Returns NotImplemented from __gt__ as well; the issue asks this of rich comparisons generally.
+10	COSMETIC	READABILITY	Doctest updated to the new non-reusing behavior.
+11	GENERALIZE	NEEDED	Same rank-0 loop-size fix for sparse arrays; the issue concerns NDimArray in general.
+12	GENERALIZE	PLAUSIBLE	Printer setting propagated to ExprCondPair, a sibling of the reported Eq/Limit cases.
+13	GENERALIZE	NEEDED	Simplified deconstruct path for ExpressionList; the issue asks to apply the technique to other expressions.
+14	GENERALIZE	PLAUSIBLE	Handles a Pow of TensorProduct in non-leading position of the product.
+15	GENERALIZE	NEEDED	The issue explicitly asks for the else clause for both reprec and imprec (full issue text).
+16	GENERALIZE	PLAUSIBLE	Mirrors finite implication in the new-assumptions generated facts; the issue concerns the old system.
+17	COSMETIC	READABILITY	Uses the unpacked local variable instead of indexing; equivalent.
+18	COSMETIC	READABILITY	Whitespace around >= in an unrelated distribution.
+19	REDUNDANT	NONE	Import for an omitted LazyObject-unwrapping route; witness resolves via the pk route.
+20	COSMETIC	READABILITY	Rewrites the alter_db_table call with the new local variables; equivalent.
+21	COSMETIC	NONE	Whitespace-only change to an unchanged return statement.
+22	REDUNDANT	NONE	force_str on format in a sibling formatter; the retained coercion in get_format already covers lazy input.
+23	OTHER	PLAUSIBLE	collections.Mapping -> collections.abc in core/basic.py, unrelated to the issue (compatibility).
+24	GENERALIZE	PLAUSIBLE	Rank-0 special case in another NDimArray method.
+25	COSMETIC	READABILITY	Deletes manual __name__/__doc__ copying that the retained @wraps makes redundant; equivalent.
+26	GENERALIZE	PLAUSIBLE	Uses == instead of __eq__ in polys classes so NotImplemented propagates.
+27	COSMETIC	READABILITY	Deletes the escape table left unused by the retained stdlib call.
+28	REDUNDANT	NONE	New general tuple branch duplicating the unchanged fallback return.
+29	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+30	COSMETIC	NONE	Stray blank line.
+31	OTHER	PLAUSIBLE	Adds the support interval to the Dagum distribution; not requested.
+32	COSMETIC	READABILITY	Docstring precision (positive rationals).
+33	GENERALIZE	NEEDED	Updates the flush command to the simplified signature; the issue asks callers to drop the using argument.
+34	GENERALIZE	NEEDED	Normalizes Path entries for the duplicate check, the exact case the issue reports.
+35	GENERALIZE	PLAUSIBLE	Finite implication mirrored in new-assumptions generated facts.
+36	COSMETIC	READABILITY	Docstring output order updated.
+37	GENERALIZE	NEEDED	Float.__gt__ returns NotImplemented; the issue asks this of rich comparisons.
+38	GENERALIZE	PLAUSIBLE	Copies yielded lists in ordered_partitions, a sibling of partitions().
+39	COSMETIC	READABILITY	Removes the old inline object construction that the retained cls._af_new return supersedes; same result.
+40	GENERALIZE	NEEDED	Defers yields in the later passes; the issue is about repeated yields across passes.
+41	GENERALIZE	NEEDED	Simplified deconstruct path for OuterRef; requested for other expressions.
+42	GENERALIZE	PLAUSIBLE	Adds reduce-through support to another index operation.
+43	OTHER	PLAUSIBLE	collections.abc.Callable modernization in an unrelated module.
+44	GENERALIZE	NEEDED	Simplified deconstruct path for ExpressionList; requested for other expressions.
+45	OTHER	PLAUSIBLE	Forwards class keyword arguments to the metaclass parent; unrelated to the template issue.
+46	GENERALIZE	PLAUSIBLE	Includes violation_error_code in ExclusionConstraint equality, a subclass the issue does not name.
+47	GENERALIZE	PLAUSIBLE	Subclass-friendly isinstance check in __pow__.
+48	COSMETIC	READABILITY	Reformats an unchanged condition across lines.
+49	COSMETIC	READABILITY	Import for the omitted BoundField._has_changed; part of a behavior-preserving refactor the issue requests.
+50	COSMETIC	READABILITY	Comment capitalization.
+51	DEFENSIVE	PLAUSIBLE	Collects imaginary-or-zero terms for an omitted check returning None when undecidable.
+52	OTHER	NEEDED	Final yield of deferred adjustable files; without it those files are never reported to collectstatic.
+53	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+54	GENERALIZE	NEEDED	Rank-0 loop-size fix for sparse arrays.
+55	COSMETIC	READABILITY	Import for an omitted refactor of sanitize_address onto the new punycode helper.
+56	COSMETIC	READABILITY	Removes an assignment the retained block re-creates; duplicate otherwise harmless.
+57	GENERALIZE	PLAUSIBLE	Replaces the custom unescape with html.unescape in urlize.
+58	COSMETIC	NONE	Stray blank line.
+59	GENERALIZE	PLAUSIBLE	Adds the invalid value to InlineForeignKeyField errors as well.
+60	GENERALIZE	PLAUSIBLE	Unescape &#x27;, which the new stdlib escape emits, so urlize round-trips quotes.
+61	COSMETIC	READABILITY	Docstring heading removal.
+62	OTHER	PLAUSIBLE	Clears the new resolver cache in clear_url_caches; keeps cache invalidation consistent.
+63	REDUNDANT	NONE	force_str in a sibling formatter; get_format already coerces.
+64	COSMETIC	NONE	Stray blank line.
+65	COSMETIC	READABILITY	Rewrites sanitize_address onto the punycode helper; equivalent.
+66	GENERALIZE	PLAUSIBLE	Passes the error code in ExclusionConstraint.validate.
+67	GENERALIZE	NEEDED	Creates instances via cls in unrank_lex; the issue asks instance creation to use the class reference.
+68	LEFTOVER	NONE	Debug print in http_method_not_allowed.
+69	GENERALIZE	PLAUSIBLE	== instead of __eq__ in ExpressionDomain so NotImplemented propagates.
+70	REDUNDANT	NONE	Explicit Max/Min mapping; the retained _print_Function route already prints Max[...].
+71	GENERALIZE	NEEDED	Precomputed CDF for GammaInverse, a distribution the issue lists explicitly.
+72	DEFENSIVE	PLAUSIBLE	Excludes memoryview from the iterable branch of the content setter.
+73	GENERALIZE	PLAUSIBLE	Coerces lazy setting names in the settings lookup branch too.
+74	GENERALIZE	NEEDED	Rank-0 loop-size fix for sparse arrays.
+75	REDUNDANT	NONE	Re-assigns cache alias already set by the retained parent initialization.
+76	COSMETIC	READABILITY	Docstring updated to the new behavior.
+77	GENERALIZE	NEEDED	Precomputed CDF for Laplace, which the issue lists explicitly.
+78	COSMETIC	READABILITY	Removes the per-field BoundField lookup, part of a behavior-preserving refactor the issue requests.
+79	COSMETIC	READABILITY	Import for an omitted BoundField.has_changed refactor.
+80	GENERALIZE	NEEDED	Infinity.__lt__ returns NotImplemented; the issue asks this of rich comparisons.
+81	GENERALIZE	NEEDED	josephus creates the instance via cls; the issue asks instance creation to use the class.
+82	COSMETIC	READABILITY	Docstring addition.
+83	GENERALIZE	NEEDED	Uses self._af_new so the operation returns the subclass.
+84	COSMETIC	READABILITY	Explanatory comment.
+85	COSMETIC	READABILITY	Deletes manual metadata copying made redundant by the retained @wraps.
+86	GENERALIZE	PLAUSIBLE	Operator instead of dunder call in polys classes.
+87	GENERALIZE	PLAUSIBLE	allow_distinct on Max; the issue calls Min/Max optional.
+88	OTHER	PLAUSIBLE	Re-inserts the zero fast path after the new boolean handling; edge-case semantics.
+89	GENERALIZE	PLAUSIBLE	allow_distinct on an aggregate the issue does not name.
+90	GENERALIZE	NEEDED	NegativeInfinity.__ge__ returns NotImplemented.
+91	REDUNDANT	NONE	Cache timeout handling duplicated by the retained parent initialization.
+92	COSMETIC	READABILITY	Removes the .pgpass escape helper that the full refactor leaves unused; the witness keeps old and new mechanisms side by side.
+93	GENERALIZE	NEEDED	Converters for returned fields in bulk_create; the full issue states that bulk_create is also affected.
+94	REDUNDANT	NONE	Part of a second route resolving string through-models in the schema editor; witness fixes the autodetector.
+95	COSMETIC	READABILITY	Iterates BoundFields in _clean_fields; behavior-preserving refactor the issue requests.
+96	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+97	GENERALIZE	PLAUSIBLE	ensure_ascii=False for the HStore field display as well.
+98	COSMETIC	READABILITY	Docstring example import.
+99	COSMETIC	NONE	Local import of a name already in scope.
+100	OTHER	PLAUSIBLE	collections.abc compatibility import in an unrelated module.
+101	GENERALIZE	PLAUSIBLE	Adds the violation_error_code parameter to ExclusionConstraint.
+102	COSMETIC	READABILITY	Uses the unpacked local variable; equivalent.
+103	MESSAGE	NEEDED	Default invalid_choice message now includes the value; the issue asks to modify this message.
+104	GENERALIZE	PLAUSIBLE	== instead of __eq__ in Poly.__ne__ so NotImplemented propagates.
+105	GENERALIZE	NEEDED	Simplified deconstruct path for Expression; requested for other expressions.
+106	COSMETIC	READABILITY	Inlines the path_info expression into resolve; equivalent.
+107	GENERALIZE	NEEDED	Maps fields to db columns in the PostgreSQL backend, the backend of the reported ON CONFLICT crash.
+108	COSMETIC	READABILITY	Comment rewrite.
+109	GENERALIZE	NEEDED	Simplified deconstruct path for Aggregate, an expression class.
+110	COSMETIC	READABILITY	Comment.
+111	COSMETIC	NONE	Removes a blank line.
+112	GENERALIZE	NEEDED	Simplified deconstruct path for Subquery.
+113	GENERALIZE	NEEDED	Instance creation via cls in __new__.
+114	REDUNDANT	NONE	Second mechanism reusing join aliases; the retained join-equality change fixes the issue.
+115	REDUNDANT	NONE	Alternative route making lookups usable in order_by; the retained edits fix the system check.
+116	COSMETIC	READABILITY	Explanatory comment.
+117	COSMETIC	NONE	Blank line.
+118	MESSAGE	NEEDED	Default invalid_choice message now includes the value; the issue asks to modify this message.
+119	GENERALIZE	NEEDED	Removes the trailing space for opclasses without ordering, the second quirk the issue describes.
+120	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+121	GENERALIZE	PLAUSIBLE	Printer setting propagated to another subexpression printer.
+122	OTHER	PLAUSIBLE	Corrects which reflected comparison __ge__ delegates to.
+123	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+124	GENERALIZE	PLAUSIBLE	Finite implication mirrored in new-assumptions generated facts.
+125	COSMETIC	READABILITY	Reads data through the BoundField; behavior-preserving refactor the issue requests.
+126	GENERALIZE	NEEDED	Rank-0 loop-size fix for sparse arrays.
+127	OTHER	UNCLEAR	Moves pk default generation after the explicit-pk check; effect beyond the retained fix unclear.
+128	GENERALIZE	NEEDED	Comparison returns NotImplemented for unknown types.
+129	COSMETIC	READABILITY	Explanatory comment.
+130	GENERALIZE	PLAUSIBLE	Uses BoundField.initial when cleaning FileFields, aligning with form[name].initial.
+131	GENERALIZE	PLAUSIBLE	Operator instead of dunder call in polys classes.
+132	OTHER	PLAUSIBLE	collections.abc modernization in an unrelated module.
+133	GENERALIZE	NEEDED	Simplified deconstruct path for ExpressionList.
+134	COSMETIC	READABILITY	Removes the dims initialisation, part of a refactor onto a dimensions() helper.
+135	GENERALIZE	NEEDED	Restores the overwritten handler after MiddlewareNotUsed, the poisoning the full issue describes.
+136	GENERALIZE	NEEDED	Applies the database TIME_ZONE on MySQL, the backend the issue reports.
+137	REDUNDANT	NONE	Import for an omitted second punycode conversion of DNS_NAME, which the retained utils change already converts.
+138	GENERALIZE	PLAUSIBLE	LATENT: updates cast_time to the arity the retained edit registers; without it time casts fail on an untested path.
+139	GENERALIZE	PLAUSIBLE	== instead of __eq__ in polys rings.
+140	COSMETIC	READABILITY	Removes clean_password, which the issue says becomes unnecessary once the field is disabled.
+141	OTHER	UNCLEAR	Removes the representative-block filter after the retained change switches to_remove to indices.
+142	OTHER	PLAUSIBLE	collections.abc compatibility import in an unrelated module.
+143	OTHER	PLAUSIBLE	Package-wide collections ABC compatibility shim, unrelated to the issue.
+144	COSMETIC	READABILITY	Removes a helper the BoundField refactor leaves unused.
+145	GENERALIZE	NEEDED	Converters in the other bulk_create branch; the full issue states that bulk_create is also affected.
+146	COSMETIC	READABILITY	Removes the path variable inlined elsewhere.
+147	GENERALIZE	NEEDED	NaN.__ne__ returns NotImplemented for unknown types.
+148	GENERALIZE	PLAUSIBLE	Printer setting propagated into Lambda printing.
+149	GENERALIZE	NEEDED	Replaces the deprecated passwd kwarg, which the issue names.
+150	GENERALIZE	NEEDED	Avoids the trailing space for opclasses without ordering, the issue's second quirk.
+151	COSMETIC	READABILITY	Removes an assignment duplicated by the retained super().__init__ call.
+152	DEFENSIVE	PLAUSIBLE	Converts Python bools before Float equality; not part of the reported case.
