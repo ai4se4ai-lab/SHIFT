@@ -1,0 +1,2 @@
+study_id,field,action,value,rule,basis
+S:R62f2667b91,mechanism,remove,Counterfactual execution,M1,"Abstract: executes candidate and gold patches to find tests that accept wrong patches; no withdrawal of parts"

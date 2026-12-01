@@ -1,0 +1,21 @@
+{
+ "hist_new": 1572,
+ "hist_dup": 924,
+ "hist_no_title": 6,
+ "hist_records_rebuilt": 1572,
+ "hist_records_stored": 1572,
+ "hist_ids_identical": 1,
+ "amendment_search_known_historical": 30,
+ "amendment_search_new_record": 275,
+ "amendment_search_duplicate_within_amendment": 41,
+ "amendment_snowball_new_record": 224,
+ "amendment_snowball_known_historical": 42,
+ "amendment_snowball_duplicate_within_amendment": 21,
+ "amendment_citation_new_record": 7,
+ "dl_search_known_earlier": 331,
+ "dl_search_new_record": 75,
+ "dl_search_duplicate_within_dl": 64,
+ "hits_total": 3612,
+ "records_total": 2153,
+ "new_records_amendment": 581
+}

@@ -1,0 +1,203 @@
+{
+ "records": 1776,
+ "status": {
+  "ok": 1770,
+  "base_valid": 4,
+  "flaky": 1,
+  "not_valid": 1
+ },
+ "agent_patches_ok": 1770,
+ "systems": {
+  "20260217_mini-v2.0.0_gemini-3-flash-high": 232,
+  "20260217_mini-v2.0.0_minimax-2-5-high": 232,
+  "20260217_mini-v2.0.0_claude-4-5-opus-high": 229,
+  "20260219_mini-v2.0.0_gpt-5-2-codex": 225,
+  "20260217_mini-v2.0.0_glm-5-high": 223,
+  "20260217_mini-v2.0.0_claude-4-5-sonnet-high": 214,
+  "20260226_mini-v2.0.0_gemini-3-pro-high": 211,
+  "20260217_mini-v2.0.0_claude-4-5-haiku-high": 204
+ },
+ "pooled": {
+  "agent": {
+   "units": 3956,
+   "removable": 1152,
+   "share": 0.29120323559150657,
+   "lo": 0.2354924628011567,
+   "hi": 0.34566366465149356
+  },
+  "reference": {
+   "units": 914,
+   "removable": 328,
+   "share": 0.3588621444201313,
+   "lo": 0.25514263698343304,
+   "hi": 0.45517664110151573
+  }
+ },
+ "by_size": [
+  {
+   "bin": "1",
+   "agent": true,
+   "units": 970,
+   "instances": 184,
+   "share": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  {
+   "bin": "1",
+   "agent": false,
+   "units": 151,
+   "instances": 151,
+   "share": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  {
+   "bin": "2",
+   "agent": true,
+   "units": 791,
+   "instances": 125,
+   "share": 0.19089759797724398,
+   "lo": 0.1451177081766853,
+   "hi": 0.24206945982983105
+  },
+  {
+   "bin": "2",
+   "agent": false,
+   "units": 106,
+   "instances": 53,
+   "share": 0.12264150943396226,
+   "lo": 0.0660377358490566,
+   "hi": 0.1792452830188679
+  },
+  {
+   "bin": "3--4",
+   "agent": true,
+   "units": 799,
+   "instances": 94,
+   "share": 0.3566958698372966,
+   "lo": 0.30012112012926356,
+   "hi": 0.4149076054740857
+  },
+  {
+   "bin": "3--4",
+   "agent": false,
+   "units": 175,
+   "instances": 51,
+   "share": 0.32,
+   "lo": 0.24,
+   "hi": 0.4011627906976744
+  },
+  {
+   "bin": "5--8",
+   "agent": true,
+   "units": 639,
+   "instances": 46,
+   "share": 0.41784037558685444,
+   "lo": 0.30961987559973353,
+   "hi": 0.5194411342933893
+  },
+  {
+   "bin": "5--8",
+   "agent": false,
+   "units": 142,
+   "instances": 24,
+   "share": 0.3591549295774648,
+   "lo": 0.24112828078894238,
+   "hi": 0.46853146853146854
+  },
+  {
+   "bin": "$\\geq$9",
+   "agent": true,
+   "units": 757,
+   "instances": 19,
+   "share": 0.5931307793923382,
+   "lo": 0.4564504043245144,
+   "hi": 0.7087013242750948
+  },
+  {
+   "bin": "$\\geq$9",
+   "agent": false,
+   "units": 340,
+   "instances": 16,
+   "share": 0.611764705882353,
+   "lo": 0.4175824175824176,
+   "hi": 0.7621070728396924
+  }
+ ],
+ "size_adjusted": {
+  "standardized_diff": 0.03263787799910313,
+  "ci": [
+   -0.023342490654169976,
+   0.0993847057404617
+  ],
+  "weights": [
+   0.2392638036809816,
+   0.2598026140304081,
+   0.20832221925846892,
+   0.29261136303014135
+  ],
+  "p_boot": 0.2492,
+  "units": 3749,
+  "instances": 212,
+  "gee": {
+   "agent": {
+    "or": 1.0996827787164465,
+    "lo": 0.9201150212277662,
+    "hi": 1.3142946108975362,
+    "p": 0.2961828404088439
+   },
+   "log2_units": {
+    "or": 1.9860563206710808,
+    "lo": 1.68051996729888,
+    "hi": 2.3471424235544576,
+    "p": 8.240084138315903e-16
+   }
+  }
+ },
+ "roles_agent": {
+  "N": 2792,
+  "U": 1130,
+  "C": 63,
+  "J": 12,
+  "X": 7
+ },
+ "median_units_agent": 1.0,
+ "median_units_reference": 1.0,
+ "monotonicity": {
+  "patches": 1770,
+  "closed_conclusive_cfgs": 10971,
+  "comparable_pairs": 95846,
+  "violating_pairs": 201,
+  "violating_pair_rate": 0.0020971141205684118,
+  "patches_with_violation": 33,
+  "patches_with_C": 34,
+  "C_patches_with_violation": 32,
+  "violation_patches_without_C": 1,
+  "violation_patches_reference": 0,
+  "multi_unit_patches": 800,
+  "multi_unit_monotone_share": 0.95875,
+  "monotone_share_all": 0.9813559322033898,
+  "violation_patch_units_median": 6.0,
+  "multi_unit_units_median": 3.0,
+  "violating_pairs_top_patch": 43,
+  "exhaustive_patches": 1725,
+  "exhaustive_multi_minima": 10,
+  "J_patches": 11,
+  "J_patches_exhaustive": 9,
+  "J_patches_exhaustive_multi_minima": 5,
+  "violation_rate_with_requires": 0.04132231404958678,
+  "violation_rate_without_requires": 0.041189931350114416
+ },
+ "exhaustive": {
+  "patches": 1725,
+  "minimum_cardinality": 1724
+ },
+ "decisions": {
+  "R1_size_standardized_diff_above_0": false,
+  "R1b_gee_agent_or_above_1": false,
+  "R2_gee_size_or_above_1": true,
+  "R3_monotonicity": false,
+  "R4_minimum_cardinality": true
+ }
+}

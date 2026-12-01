@@ -1,0 +1,197 @@
+[
+ {
+  "utc": "2026-12-01T04:27:58.590380+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q1",
+  "querytext": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 40,
+  "retrieved": 40,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:00.965507+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q2",
+  "querytext": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 19,
+  "retrieved": 19,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:07.245165+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q3",
+  "querytext": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 12,
+  "retrieved": 12,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:13.725633+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q4",
+  "querytext": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 9,
+  "retrieved": 9,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:15.302845+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q5",
+  "querytext": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 27,
+  "retrieved": 27,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:17.552069+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q6",
+  "querytext": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 50,
+  "retrieved": 50,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:21.063753+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q7",
+  "querytext": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 116,
+  "retrieved": 116,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:22.981078+00:00",
+  "source": "ieee_xplore",
+  "query_id": "Q8",
+  "querytext": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 16,
+  "retrieved": 16,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:25.233711+00:00",
+  "source": "ieee_xplore",
+  "query_id": "N1",
+  "querytext": "(\"over-editing\" OR \"over-edit\" OR \"unneeded edits\" OR \"unnecessary code\" OR \"patch verbosity\" OR \"verbose patches\") AND (patch OR patches OR agent OR agents)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 3,
+  "retrieved": 3,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:26.276065+00:00",
+  "source": "ieee_xplore",
+  "query_id": "N2",
+  "querytext": "(\"failure-inducing changes\" OR \"failure inducing changes\") AND (isolation OR minimization OR \"delta debugging\")",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 6,
+  "retrieved": 6,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:27.182155+00:00",
+  "source": "ieee_xplore",
+  "query_id": "N3",
+  "querytext": "(\"behavioral contract\" OR \"executable specification\" OR \"edit boundary\" OR \"boundary contracts\") AND (\"coding agent\" OR \"coding agents\" OR \"program repair\")",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 0,
+  "retrieved": 0,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:28.154370+00:00",
+  "source": "ieee_xplore",
+  "query_id": "N4",
+  "querytext": "(hunk OR hunks OR \"change elements\") AND (necessary OR relevant OR irrelevant OR essential) AND (tests OR execution) AND (patch OR commit)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 2,
+  "retrieved": 2,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ },
+ {
+  "utc": "2026-12-01T04:28:29.339111+00:00",
+  "source": "ieee_xplore",
+  "query_id": "N5",
+  "querytext": "(\"patch explanation\" OR \"explaining patches\" OR \"agentic pull requests\" OR \"agent-generated pull requests\") AND (review OR acceptance)",
+  "params": {
+   "start_year": 2009,
+   "end_year": 2026
+  },
+  "total": 1,
+  "retrieved": 1,
+  "cap": 400,
+  "truncated": false,
+  "credential": "apikey query parameter (redacted)"
+ }
+]

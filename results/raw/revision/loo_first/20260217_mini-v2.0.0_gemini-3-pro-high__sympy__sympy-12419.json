@@ -1,0 +1,1 @@
+{"record": "20260217_mini-v2.0.0_gemini-3-pro-high__sympy__sympy-12419", "executed": [{"cfg": ["u03", "u04", "u05"], "outcome": "valid", "sec": 1.61}, {"cfg": ["u04", "u05"], "outcome": "goal_fail", "sec": 1.41}, {"cfg": ["u03", "u05"], "outcome": "goal_fail", "sec": 1.64}]}

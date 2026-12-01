@@ -1,0 +1,120 @@
+{
+  "created": "2026-11-26T09:42:46",
+  "gates": {
+    "results_ready": null
+  },
+  "phases": [
+    {
+      "id": "intake",
+      "title": "Collect inputs: template, guidelines, venue, page limit, authors/anonymity, clusters",
+      "status": "done",
+      "updated": "2026-11-26T15:46:53",
+      "note": ""
+    },
+    {
+      "id": "codebase",
+      "title": "Read README and core code; draft paper/raw_materials/idea.md",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "slr",
+      "title": "Systematic literature review: protocol, search (Scopus/OpenAlex/arXiv), screening, gaps, alignment",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "hpc_setup",
+      "title": "Fill hpc/config, user connects (MFA), doctor + probe all clusters",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "experiment_design",
+      "title": "Write and get approval for hpc/experiments/PLAN.md and job specs",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "smoke",
+      "title": "Smoke-test every spec on every cluster you plan to use; debug; right-size",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "full_runs",
+      "title": "Run the full matrix; watch, retry failures, fetch everything locally",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "results_audit",
+      "title": "Analyse results; readiness review; USER APPROVES moving to the paper",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "paper_materials",
+      "title": "Write experimental_log.md (with provenance) and finalize idea.md",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "outline",
+      "title": "outline.json: plotting plan, literature plan, section plan",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "literature",
+      "title": "Search + verify papers; references.bib, citation_map.json; Intro + Related Work",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "figures",
+      "title": "Data plots from hpc/results + conceptual diagrams; critic loop",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "sections",
+      "title": "Write remaining sections into the template",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "compile",
+      "title": "Build PDF; fix LaTeX errors; check_paper.py clean",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "review_refine",
+      "title": "Reviewer -> refiner loop with accept/revert rule",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    },
+    {
+      "id": "final_checks",
+      "title": "Page limit, anonymity, provenance, citations; deliver paper/final/",
+      "status": "pending",
+      "updated": null,
+      "note": ""
+    }
+  ]
+}

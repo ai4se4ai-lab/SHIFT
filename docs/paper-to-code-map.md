@@ -303,6 +303,23 @@ Figures 3 and 7 (`fig_rq2_matched`, `fig_rq3_ops`) are copied unchanged from v3.
 
 ---
 
+## 8b. v5 additions (docs/JSS/v5/main.tex)
+
+| Paper element | Source |
+|---|---|
+| Section 4.8 and Table "Preregistered decisions of the replication" (R1-R4) | `results/processed/revision/v5/replication_stats.json`, `replication_monotonicity.csv`; produced by `analysis/revision/v5_replication.py` from `results/raw/shift/replication/records` (jobs: `experiments/build_replication_jobs.py`; decision rules: amendment A18 in `docs/protocol/evaluation-plan.md`) |
+| Pooled exploratory estimate (+4.8 pp, OR 1.13) | `results/processed/revision/v5/pooled_size_adjusted.json` |
+| Reliability of the coding (kappa, ranges) | `results/processed/revision/v5/coding_agreement.json` from `analysis/revision/coding_agreement.py`; coder B codes in `results/processed/revision/manual_coding/codes_coderB.tsv` (amendment A20) |
+| Leave-one-out first (RQ4 paragraph, Table) | `results/processed/revision/v5/loo_first_main.{csv,json}`, `loo_first_replication.{csv,json}`; `experiments/loo_first.py`, `tests/test_loo_first.py` (amendment A19) |
+| Closure-free single revert (RQ4 paragraph, Table) | `results/processed/revision/v5/single_revert.{csv,json}`, `single_revert_units.csv`; `experiments/single_revert_baseline.py`, `tests/test_single_revert.py` (amendment A21) |
+| Section 5 (systematic review), PRISMA figure, taxonomy and closest-studies tables, Appendix "Systematic review protocol" | `paper/literature/slr/` (`protocol.json`, `search_log.json`, `screen/decisions_*.jsonl`, `extraction.jsonl`, `prisma.json`, `agreement_*.json`, `slr_counts.json`, `taxonomy_table.json`, `gap_analysis.md`); bibliography `paper/literature/slr/new_refs.bib` |
+| Provenance of every new number | `paper/raw_materials/experimental_log.md` (checked with `check_paper.py`) |
+| Independent reviews | `paper/reviews/round0_v4.{json,md}`, `round1_v5.{json,md}` |
+
+Caveats specific to v5: the second coder and both screeners are language-model sessions, 119 of 245 full texts could not be read, snowballing was not performed (OpenAlex quota), and Scopus raw records are not redistributed.
+
+---
+
 ## 9. Known gaps and caveats for reviewers
 
 - **Raw HPC judge responses are not in the repository.** Only the parsed per-unit predictions are committed (`results/processed/llm/full_*.csv`, `informed_*.csv`). Main-panel judge metrics can be recomputed from these files, but the responses cannot be re-parsed.

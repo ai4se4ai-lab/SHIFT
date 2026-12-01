@@ -1,0 +1,29 @@
+{
+  "stage": "title_abstract",
+  "screeners": [
+    "A",
+    "B"
+  ],
+  "double_screened": 369,
+  "agreement": 0.957,
+  "cohen_kappa": 0.798,
+  "disagreements": [
+    "R01653a5505",
+    "Ra0441e8bea",
+    "Ra3aa957835",
+    "R25f8b18863",
+    "R40deb00488",
+    "Ra35cd518fa",
+    "R9ccaadb1b6",
+    "Rd0ebd510c9",
+    "R9b18871121",
+    "Rb9a60fc6ae",
+    "R3582119ff3",
+    "Rf80a20e719",
+    "R1f03663f10",
+    "R6aa14ea748",
+    "Rc4c1cc0bfd",
+    "Rece6de8ab8"
+  ],
+  "interpretation": "substantial"
+}

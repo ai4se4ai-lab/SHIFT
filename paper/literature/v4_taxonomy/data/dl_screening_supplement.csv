@@ -1,0 +1,2 @@
+key,title,decision,criterion,reason,screener
+10.1145/2429384.2429455,ICCAD-2012 CAD contest in finding the minimal logic difference for functional ECO and benchmark suite: CAD contest,exclude,E1,"Logic-circuit ECO for hardware design, not code changes; new to the unified register because the IEEE check had matched it to a stand-alone Scopus run outside the register","Claude Code (claude-opus-5-5), title and abstract"

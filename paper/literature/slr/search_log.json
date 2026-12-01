@@ -1,0 +1,674 @@
+[
+ {
+  "utc": "2026-11-26T16:46:12Z",
+  "query_id": "Q1",
+  "source": "openalex",
+  "query": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 323,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:12Z",
+  "query_id": "Q1",
+  "source": "arxiv",
+  "query": "abs:\"delta debugging\" AND (abs:patch OR abs:change OR abs:commit OR abs:regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 5,
+  "retrieved": 5
+ },
+ {
+  "utc": "2026-11-26T16:46:13Z",
+  "query_id": "Q2",
+  "source": "openalex",
+  "query": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 248,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:15Z",
+  "query_id": "Q2",
+  "source": "arxiv",
+  "query": "(abs:tangled OR abs:untangling OR abs:\"composite commit\" OR abs:\"atomic commit\") AND (abs:commit OR abs:commits OR abs:changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 47,
+  "retrieved": 47
+ },
+ {
+  "utc": "2026-11-26T16:46:16Z",
+  "query_id": "Q3",
+  "source": "openalex",
+  "query": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 32,
+  "retrieved": 32
+ },
+ {
+  "utc": "2026-11-26T16:46:18Z",
+  "query_id": "Q3",
+  "source": "arxiv",
+  "query": "abs:\"history slicing\" OR abs:\"semantic slicing\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 12,
+  "retrieved": 12
+ },
+ {
+  "utc": "2026-11-26T16:46:20Z",
+  "query_id": "Q4",
+  "source": "openalex",
+  "query": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 281,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:22Z",
+  "query_id": "Q4",
+  "source": "arxiv",
+  "query": "(abs:\"coding agent\" OR abs:\"coding agents\" OR abs:\"software engineering agents\" OR abs:agentic) AND (abs:\"SWE-bench\" OR abs:\"issue resolution\") AND (abs:patch OR abs:patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 152,
+  "retrieved": 152
+ },
+ {
+  "utc": "2026-11-26T16:46:23Z",
+  "query_id": "Q5",
+  "source": "openalex",
+  "query": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 131,
+  "retrieved": 131
+ },
+ {
+  "utc": "2026-11-26T16:46:24Z",
+  "query_id": "Q5",
+  "source": "arxiv",
+  "query": "(abs:\"minimal patch\" OR abs:\"unnecessary changes\" OR abs:\"unnecessary edits\" OR abs:\"irrelevant changes\" OR abs:\"patch minimization\" OR abs:\"code slop\") AND (abs:repair OR abs:patch OR abs:bug)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 19,
+  "retrieved": 19
+ },
+ {
+  "utc": "2026-11-26T16:46:26Z",
+  "query_id": "Q6",
+  "source": "openalex",
+  "query": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 146,
+  "retrieved": 146
+ },
+ {
+  "utc": "2026-11-26T16:46:27Z",
+  "query_id": "Q6",
+  "source": "arxiv",
+  "query": "(abs:\"patch correctness\" OR abs:\"overfitting patches\" OR abs:\"plausible patches\") AND abs:repair",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 58,
+  "retrieved": 58
+ },
+ {
+  "utc": "2026-11-26T16:46:29Z",
+  "query_id": "Q7",
+  "source": "openalex",
+  "query": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 288,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:31Z",
+  "query_id": "Q7",
+  "source": "arxiv",
+  "query": "abs:\"change impact analysis\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 33,
+  "retrieved": 33
+ },
+ {
+  "utc": "2026-11-26T16:46:32Z",
+  "query_id": "Q8",
+  "source": "openalex",
+  "query": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 176,
+  "retrieved": 176
+ },
+ {
+  "utc": "2026-11-26T16:46:34Z",
+  "query_id": "Q8",
+  "source": "arxiv",
+  "query": "abs:\"SWE-bench\" AND (abs:patch OR abs:patches) AND (abs:quality OR abs:correctness OR abs:empirical)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 81,
+  "retrieved": 81
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q1",
+  "source": "openalex",
+  "query": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 323,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q1",
+  "source": "arxiv",
+  "query": "abs:\"delta debugging\" AND (abs:patch OR abs:change OR abs:commit OR abs:regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 5,
+  "retrieved": 5
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q2",
+  "source": "openalex",
+  "query": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 248,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q2",
+  "source": "arxiv",
+  "query": "(abs:tangled OR abs:untangling OR abs:\"composite commit\" OR abs:\"atomic commit\") AND (abs:commit OR abs:commits OR abs:changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 47,
+  "retrieved": 47
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q3",
+  "source": "openalex",
+  "query": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 32,
+  "retrieved": 32
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q3",
+  "source": "arxiv",
+  "query": "abs:\"history slicing\" OR abs:\"semantic slicing\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 12,
+  "retrieved": 12
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q4",
+  "source": "openalex",
+  "query": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 281,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q4",
+  "source": "arxiv",
+  "query": "(abs:\"coding agent\" OR abs:\"coding agents\" OR abs:\"software engineering agents\" OR abs:agentic) AND (abs:\"SWE-bench\" OR abs:\"issue resolution\") AND (abs:patch OR abs:patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 152,
+  "retrieved": 152
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q5",
+  "source": "openalex",
+  "query": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 131,
+  "retrieved": 131
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q5",
+  "source": "arxiv",
+  "query": "(abs:\"minimal patch\" OR abs:\"unnecessary changes\" OR abs:\"unnecessary edits\" OR abs:\"irrelevant changes\" OR abs:\"patch minimization\" OR abs:\"code slop\") AND (abs:repair OR abs:patch OR abs:bug)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 19,
+  "retrieved": 19
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q6",
+  "source": "openalex",
+  "query": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 146,
+  "retrieved": 146
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q6",
+  "source": "arxiv",
+  "query": "(abs:\"patch correctness\" OR abs:\"overfitting patches\" OR abs:\"plausible patches\") AND abs:repair",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 58,
+  "retrieved": 58
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q7",
+  "source": "openalex",
+  "query": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 288,
+  "retrieved": 200
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q7",
+  "source": "arxiv",
+  "query": "abs:\"change impact analysis\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 33,
+  "retrieved": 33
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q8",
+  "source": "openalex",
+  "query": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 176,
+  "retrieved": 176
+ },
+ {
+  "utc": "2026-11-26T16:46:49Z",
+  "query_id": "Q8",
+  "source": "arxiv",
+  "query": "abs:\"SWE-bench\" AND (abs:patch OR abs:patches) AND (abs:quality OR abs:correctness OR abs:empirical)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 81,
+  "retrieved": 81
+ },
+ {
+  "utc": "2026-11-26T16:47:19Z",
+  "query_id": "Q1",
+  "source": "openalex",
+  "query": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 323,
+  "retrieved": 323
+ },
+ {
+  "utc": "2026-11-26T16:47:19Z",
+  "query_id": "Q1",
+  "source": "arxiv",
+  "query": "abs:\"delta debugging\" AND (abs:patch OR abs:change OR abs:commit OR abs:regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 5,
+  "retrieved": 5
+ },
+ {
+  "utc": "2026-11-26T16:47:20Z",
+  "query_id": "Q2",
+  "source": "openalex",
+  "query": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 248,
+  "retrieved": 248
+ },
+ {
+  "utc": "2026-11-26T16:47:20Z",
+  "query_id": "Q2",
+  "source": "arxiv",
+  "query": "(abs:tangled OR abs:untangling OR abs:\"composite commit\" OR abs:\"atomic commit\") AND (abs:commit OR abs:commits OR abs:changeset)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 47,
+  "retrieved": 47
+ },
+ {
+  "utc": "2026-11-26T16:47:23Z",
+  "query_id": "Q3",
+  "source": "openalex",
+  "query": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 32,
+  "retrieved": 32
+ },
+ {
+  "utc": "2026-11-26T16:47:23Z",
+  "query_id": "Q3",
+  "source": "arxiv",
+  "query": "abs:\"history slicing\" OR abs:\"semantic slicing\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 12,
+  "retrieved": 12
+ },
+ {
+  "utc": "2026-11-26T16:47:26Z",
+  "query_id": "Q4",
+  "source": "openalex",
+  "query": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 281,
+  "retrieved": 281
+ },
+ {
+  "utc": "2026-11-26T16:47:26Z",
+  "query_id": "Q4",
+  "source": "arxiv",
+  "query": "(abs:\"coding agent\" OR abs:\"coding agents\" OR abs:\"software engineering agents\" OR abs:agentic) AND (abs:\"SWE-bench\" OR abs:\"issue resolution\") AND (abs:patch OR abs:patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 152,
+  "retrieved": 152
+ },
+ {
+  "utc": "2026-11-26T16:47:29Z",
+  "query_id": "Q5",
+  "source": "openalex",
+  "query": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 131,
+  "retrieved": 131
+ },
+ {
+  "utc": "2026-11-26T16:47:29Z",
+  "query_id": "Q5",
+  "source": "arxiv",
+  "query": "(abs:\"minimal patch\" OR abs:\"unnecessary changes\" OR abs:\"unnecessary edits\" OR abs:\"irrelevant changes\" OR abs:\"patch minimization\" OR abs:\"code slop\") AND (abs:repair OR abs:patch OR abs:bug)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 19,
+  "retrieved": 19
+ },
+ {
+  "utc": "2026-11-26T16:47:30Z",
+  "query_id": "Q6",
+  "source": "openalex",
+  "query": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 146,
+  "retrieved": 146
+ },
+ {
+  "utc": "2026-11-26T16:47:30Z",
+  "query_id": "Q6",
+  "source": "arxiv",
+  "query": "(abs:\"patch correctness\" OR abs:\"overfitting patches\" OR abs:\"plausible patches\") AND abs:repair",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 58,
+  "retrieved": 58
+ },
+ {
+  "utc": "2026-11-26T16:47:32Z",
+  "query_id": "Q7",
+  "source": "openalex",
+  "query": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 288,
+  "retrieved": 288
+ },
+ {
+  "utc": "2026-11-26T16:47:32Z",
+  "query_id": "Q7",
+  "source": "arxiv",
+  "query": "abs:\"change impact analysis\"",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 33,
+  "retrieved": 33
+ },
+ {
+  "utc": "2026-11-26T16:47:33Z",
+  "query_id": "Q8",
+  "source": "openalex",
+  "query": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 176,
+  "retrieved": 176
+ },
+ {
+  "utc": "2026-11-26T16:47:33Z",
+  "query_id": "Q8",
+  "source": "arxiv",
+  "query": "abs:\"SWE-bench\" AND (abs:patch OR abs:patches) AND (abs:quality OR abs:correctness OR abs:empirical)",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 81,
+  "retrieved": 81
+ },
+ {
+  "utc": "2026-11-26T16:49:25Z",
+  "query_id": "Q1",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 72,
+  "retrieved": 72
+ },
+ {
+  "utc": "2026-11-26T16:49:26Z",
+  "query_id": "Q2",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 41,
+  "retrieved": 41
+ },
+ {
+  "utc": "2026-11-26T16:49:27Z",
+  "query_id": "Q3",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 14,
+  "retrieved": 14
+ },
+ {
+  "utc": "2026-11-26T16:49:28Z",
+  "query_id": "Q4",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 36,
+  "retrieved": 36
+ },
+ {
+  "utc": "2026-11-26T16:49:30Z",
+  "query_id": "Q5",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 34,
+  "retrieved": 34
+ },
+ {
+  "utc": "2026-11-26T16:49:34Z",
+  "query_id": "Q6",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 102,
+  "retrieved": 102
+ },
+ {
+  "utc": "2026-11-26T16:49:38Z",
+  "query_id": "Q7",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 130,
+  "retrieved": 130
+ },
+ {
+  "utc": "2026-11-26T16:49:39Z",
+  "query_id": "Q8",
+  "source": "scopus",
+  "query": "TITLE-ABS-KEY((\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+  "window": {
+   "from": "2009-01",
+   "to": "2026-11"
+  },
+  "total_hits": 41,
+  "retrieved": 41
+ }
+]

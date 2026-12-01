@@ -1,0 +1,1 @@
+{"record": "20250803_mini-v1.0.0_qwen2-5-coder-32b-instruct__sympy__sympy-22914", "executed": [{"cfg": ["u02", "u03"], "outcome": "valid", "sec": 1.15}, {"cfg": ["u01", "u03"], "outcome": "goal_fail", "sec": 1.15}]}

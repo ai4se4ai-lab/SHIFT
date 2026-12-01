@@ -1,0 +1,15 @@
+{
+  "stage": "full_text",
+  "screeners": [
+    "A",
+    "B"
+  ],
+  "double_screened": 49,
+  "agreement": 0.959,
+  "cohen_kappa": 0.89,
+  "disagreements": [
+    "Ra93914da3d",
+    "Rc8215e76de"
+  ],
+  "interpretation": "almost perfect"
+}

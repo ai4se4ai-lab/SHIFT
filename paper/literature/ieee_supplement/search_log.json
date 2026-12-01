@@ -1,0 +1,106 @@
+[
+ {
+  "utc": "2026-11-30T03:04:31.263390+00:00",
+  "query_id": "Q1",
+  "query": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+  "publisher": "P4310319808",
+  "total": 29,
+  "retrieved": 29
+ },
+ {
+  "utc": "2026-11-30T03:04:33.317151+00:00",
+  "query_id": "Q2",
+  "query": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+  "publisher": "P4310319808",
+  "total": 37,
+  "retrieved": 37
+ },
+ {
+  "utc": "2026-11-30T03:04:35.186861+00:00",
+  "query_id": "Q3",
+  "query": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+  "publisher": "P4310319808",
+  "total": 6,
+  "retrieved": 6
+ },
+ {
+  "utc": "2026-11-30T03:04:37.091996+00:00",
+  "query_id": "Q4",
+  "query": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+  "publisher": "P4310319808",
+  "total": 15,
+  "retrieved": 15
+ },
+ {
+  "utc": "2026-11-30T03:04:39.073217+00:00",
+  "query_id": "Q5",
+  "query": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+  "publisher": "P4310319808",
+  "total": 22,
+  "retrieved": 22
+ },
+ {
+  "utc": "2026-11-30T03:04:41.080931+00:00",
+  "query_id": "Q6",
+  "query": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+  "publisher": "P4310319808",
+  "total": 39,
+  "retrieved": 39
+ },
+ {
+  "utc": "2026-11-30T03:04:43.385355+00:00",
+  "query_id": "Q7",
+  "query": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+  "publisher": "P4310319808",
+  "total": 54,
+  "retrieved": 54
+ },
+ {
+  "utc": "2026-11-30T03:04:45.318844+00:00",
+  "query_id": "Q8",
+  "query": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+  "publisher": "P4310319808",
+  "total": 11,
+  "retrieved": 11
+ },
+ {
+  "utc": "2026-11-30T03:04:47.115789+00:00",
+  "query_id": "N1",
+  "query": "(\"over-editing\" OR \"over-edit\" OR \"unneeded edits\" OR \"unnecessary code\" OR \"patch verbosity\" OR \"verbose patches\") AND (patch OR patches OR agent OR agents)",
+  "publisher": "P4310319808",
+  "total": 2,
+  "retrieved": 2
+ },
+ {
+  "utc": "2026-11-30T03:04:48.972512+00:00",
+  "query_id": "N2",
+  "query": "(\"failure-inducing changes\" OR \"failure inducing changes\") AND (isolation OR minimization OR \"delta debugging\")",
+  "publisher": "P4310319808",
+  "total": 4,
+  "retrieved": 4
+ },
+ {
+  "utc": "2026-11-30T03:04:50.779149+00:00",
+  "query_id": "N3",
+  "query": "(\"behavioral contract\" OR \"executable specification\" OR \"edit boundary\" OR \"boundary contracts\") AND (\"coding agent\" OR \"coding agents\" OR \"program repair\")",
+  "publisher": "P4310319808",
+  "total": 0,
+  "retrieved": 0
+ },
+ {
+  "utc": "2026-11-30T03:04:52.567647+00:00",
+  "query_id": "N4",
+  "query": "(hunk OR hunks OR \"change elements\") AND (necessary OR relevant OR irrelevant OR essential) AND (tests OR execution) AND (patch OR commit)",
+  "publisher": "P4310319808",
+  "total": 1,
+  "retrieved": 1
+ },
+ {
+  "utc": "2026-11-30T03:04:54.399848+00:00",
+  "query_id": "N5",
+  "query": "(\"patch explanation\" OR \"explaining patches\" OR \"agentic pull requests\" OR \"agent-generated pull requests\") AND (review OR acceptance)",
+  "publisher": "P4310319808",
+  "total": 3,
+  "retrieved": 3
+ }
+]

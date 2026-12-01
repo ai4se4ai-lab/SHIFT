@@ -103,3 +103,13 @@ Open
   tail (top 1% = 49.2% of agent source churn); paired source churn larger in 39.1%, smaller in 35.0%,
   equal in 26.0% of pairs. Reconciles RQ1 with TRIM/RECAP reports of larger agent patches.
 - Added Implications subsection (researchers / tool builders / maintainers). Paper: 40 pages.
+
+## 2026-11-26 (v5 manuscript: replication, systematic review, rewrite)
+Done
+- Confirmatory replication A18 (8 new systems, 1,776 patches): agent excess at equal size NOT confirmed (+3.3 pp [-2.3, 9.9]); size effect confirmed (OR 1.99); monotonicity 98.1% of patches, one violating patch without a C role, two C roles from syntax-precheck rejections; min cardinality 1,724/1,725.
+- A19 leave-one-out first (both campaigns): same witness in all theorem-set patches, 28% fewer executions on multi-unit patches. A20 second AI coder: kappa 0.80 (mechanism), 0.70 (value). A21 closure-free single revert: aggregate removable share unchanged (31.9% vs 31.7%), per-unit labels differ on 238 of 8,076.
+- Systematic review (OpenAlex, arXiv, Scopus): 2,502 records, 167 included, kappa 0.80 / 0.89; gap analysis; 51 verified new references; snowballing not done (OpenAlex quota).
+- Manuscript `docs/JSS/v5/` (51 pages incl. appendices), independent reviews in `paper/reviews/`.
+Open
+- Human verification of both coders' codes and of screening decisions; snowballing after the OpenAlex quota resets; archival DOI; independent preservation checks; user study of the contract language.
+

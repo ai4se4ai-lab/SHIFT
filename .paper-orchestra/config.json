@@ -1,0 +1,15 @@
+{
+  "po_home": "/home/majid/.cache/paper-orchestra-hpc",
+  "venue": "Journal of Systems and Software (JSS)",
+  "template_dir": "docs/JSS/v4",
+  "guidelines": "Journal of Systems and Software (Elsevier, cas-sc template); docs/JSS/writing-skills",
+  "page_limit_main": null,
+  "anonymous": false,
+  "authors": [
+    "Majid Babaei"
+  ],
+  "research_cutoff": "2026-11",
+  "paper_dir": "paper",
+  "max_refinement_rounds": 3,
+  "notes": "Fill during intake. null/empty = not yet asked."
+}

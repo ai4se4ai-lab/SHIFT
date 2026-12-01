@@ -1,0 +1,433 @@
+{
+ "cutoff": "2026-11-28",
+ "flow": {
+  "historical": {
+   "hits": 2502,
+   "hits_by_source": {
+    "arxiv": 407,
+    "openalex": 1625,
+    "scopus": 470
+   },
+   "hits_no_title": 6,
+   "hits_duplicate": 924,
+   "hits_known_from_historical": 0,
+   "records": 1572,
+   "screened_ta": 1572,
+   "excluded_ta": 1327,
+   "excluded_ta_primary": {
+    "E3": 106,
+    "I1": 269,
+    "E1": 629,
+    "E2": 179,
+    "E4": 22,
+    "I3": 114,
+    "I2": 7,
+    "E5": 1
+   },
+   "sought_ft": 245,
+   "not_retrieved_undetermined": 0,
+   "decided_on_abstract": 119,
+   "assessed_full_text": 126,
+   "excluded_ft": 77,
+   "excluded_ft_primary": {
+    "I1": 50,
+    "E3": 9,
+    "E5": 7,
+    "E2": 11
+   },
+   "excluded_ft_on_abstract": 32,
+   "included_reports": 168,
+   "included_on_abstract": 87,
+   "conflicts": 0,
+   "corrections_ft_exclude_to_include": 1,
+   "included_reports_as_historically_decided": 167,
+   "excluded_ft_as_historically_decided": 78,
+   "snowball_hits": 0,
+   "search_hits": 0,
+   "citation_hits": 0,
+   "snowball_backward_hits": 0,
+   "snowball_forward_hits": 0,
+   "database_hits_by_source": {
+    "arxiv": 407,
+    "openalex": 1625,
+    "scopus": 470
+   },
+   "database_hits": 2502,
+   "hits_removed_all_duplicates": 924
+  },
+  "amendment": {
+   "hits": 640,
+   "hits_by_source": {
+    "arxiv": 198,
+    "openalex": 397,
+    "scopus": 45
+   },
+   "hits_no_title": 0,
+   "hits_duplicate": 62,
+   "hits_known_from_historical": 72,
+   "records": 506,
+   "screened_ta": 506,
+   "excluded_ta": 482,
+   "excluded_ta_primary": {
+    "W": 55,
+    "E1": 196,
+    "I1": 106,
+    "E3": 25,
+    "E2": 96,
+    "I2": 4
+   },
+   "sought_ft": 24,
+   "not_retrieved_undetermined": 4,
+   "decided_on_abstract": 7,
+   "assessed_full_text": 13,
+   "excluded_ft": 0,
+   "excluded_ft_primary": {},
+   "excluded_ft_on_abstract": 0,
+   "included_reports": 20,
+   "included_on_abstract": 7,
+   "conflicts": 0,
+   "corrections_ft_exclude_to_include": 0,
+   "included_reports_as_historically_decided": 20,
+   "excluded_ft_as_historically_decided": 0,
+   "snowball_hits": 287,
+   "search_hits": 346,
+   "citation_hits": 7,
+   "snowball_backward_hits": 226,
+   "snowball_forward_hits": 61,
+   "database_hits_by_source": {
+    "arxiv": 198,
+    "openalex": 103,
+    "scopus": 45
+   },
+   "database_hits": 346,
+   "hits_removed_all_duplicates": 134
+  },
+  "digital_library": {
+   "hits": 470,
+   "hits_by_source": {
+    "ieee_xplore": 301,
+    "acm_dl": 169
+   },
+   "hits_no_title": 0,
+   "hits_duplicate": 64,
+   "hits_known_from_historical": 331,
+   "records": 75,
+   "screened_ta": 75,
+   "excluded_ta": 73,
+   "excluded_ta_primary": {
+    "I1": 37,
+    "E1": 22,
+    "W": 8,
+    "E3": 5,
+    "E2": 1
+   },
+   "sought_ft": 2,
+   "not_retrieved_undetermined": 0,
+   "decided_on_abstract": 2,
+   "assessed_full_text": 0,
+   "excluded_ft": 0,
+   "excluded_ft_primary": {},
+   "excluded_ft_on_abstract": 0,
+   "included_reports": 2,
+   "included_on_abstract": 2,
+   "conflicts": 0,
+   "corrections_ft_exclude_to_include": 0,
+   "included_reports_as_historically_decided": 2,
+   "excluded_ft_as_historically_decided": 0,
+   "snowball_hits": 0,
+   "search_hits": 0,
+   "citation_hits": 0,
+   "snowball_backward_hits": 0,
+   "snowball_forward_hits": 0,
+   "database_hits_by_source": {
+    "ieee_xplore": 301,
+    "acm_dl": 169
+   },
+   "database_hits": 470,
+   "hits_removed_all_duplicates": 395
+  },
+  "all": {
+   "hits": 3612,
+   "hits_by_source": {
+    "arxiv": 605,
+    "openalex": 2022,
+    "scopus": 515,
+    "ieee_xplore": 301,
+    "acm_dl": 169
+   },
+   "hits_no_title": 6,
+   "hits_duplicate": 1050,
+   "hits_known_from_historical": 403,
+   "records": 2153,
+   "screened_ta": 2153,
+   "excluded_ta": 1882,
+   "excluded_ta_primary": {
+    "E3": 136,
+    "I1": 412,
+    "E1": 847,
+    "E2": 276,
+    "E4": 22,
+    "I3": 114,
+    "I2": 11,
+    "E5": 1,
+    "W": 63
+   },
+   "sought_ft": 271,
+   "not_retrieved_undetermined": 4,
+   "decided_on_abstract": 128,
+   "assessed_full_text": 139,
+   "excluded_ft": 77,
+   "excluded_ft_primary": {
+    "I1": 50,
+    "E3": 9,
+    "E5": 7,
+    "E2": 11
+   },
+   "excluded_ft_on_abstract": 32,
+   "included_reports": 190,
+   "included_on_abstract": 96,
+   "conflicts": 0,
+   "corrections_ft_exclude_to_include": 1,
+   "included_reports_as_historically_decided": 189,
+   "excluded_ft_as_historically_decided": 78,
+   "snowball_hits": 287,
+   "search_hits": 346,
+   "citation_hits": 7,
+   "snowball_backward_hits": 226,
+   "snowball_forward_hits": 61,
+   "database_hits_by_source": {
+    "arxiv": 605,
+    "openalex": 1728,
+    "scopus": 515,
+    "ieee_xplore": 301,
+    "acm_dl": 169
+   },
+   "database_hits": 3318,
+   "hits_removed_all_duplicates": 1453
+  }
+ },
+ "dedup_audit": {
+  "hist_new": 1572,
+  "hist_dup": 924,
+  "hist_no_title": 6,
+  "hist_records_rebuilt": 1572,
+  "hist_records_stored": 1572,
+  "hist_ids_identical": 1,
+  "amendment_search_known_historical": 30,
+  "amendment_search_new_record": 275,
+  "amendment_search_duplicate_within_amendment": 41,
+  "amendment_snowball_new_record": 224,
+  "amendment_snowball_known_historical": 42,
+  "amendment_snowball_duplicate_within_amendment": 21,
+  "amendment_citation_new_record": 7,
+  "dl_search_known_earlier": 331,
+  "dl_search_new_record": 75,
+  "dl_search_duplicate_within_dl": 64,
+  "hits_total": 3612,
+  "records_total": 2153,
+  "new_records_amendment": 581
+ },
+ "studies": 184,
+ "studies_by_stream": {
+  "historical": 162,
+  "dl_search": 2,
+  "amendment_search": 5,
+  "amendment_snowball": 8,
+  "amendment_citation": 7
+ },
+ "reports_included": 190,
+ "version_families": 5,
+ "evidence_tier": {
+  "historical-full-text": 66,
+  "abstract-only": 68,
+  "FT-verified": 50
+ },
+ "facets": {
+  "decision_supported": {
+   "Whole-patch correctness assessment": 61,
+   "Characterization of generated patches": 49,
+   "Decomposition by concern": 35,
+   "Impact estimation and fault attribution": 15,
+   "Change reduction and isolation": 15,
+   "Test and oracle strengthening": 9,
+   "Concise patch generation or refinement": 8,
+   "Functional history slicing": 7,
+   "Review support and governance of edits": 4
+  },
+  "subject": {
+   "Human patches": 80,
+   "APR-tool patches": 64,
+   "Coding-agent patches": 48,
+   "LLM patches": 16
+  },
+  "granularity": {
+   "Whole patch": 99,
+   "Change element or AST node": 53,
+   "Line or statement": 25,
+   "File or method": 12,
+   "Hunk or block": 10,
+   "Trajectory": 8,
+   "Commit or changeset": 8
+  },
+  "mechanism": {
+   "Whole-variant test execution": 71,
+   "Similarity or metrics": 51,
+   "Static dependency analysis": 50,
+   "Learned model": 43,
+   "Human annotation": 29,
+   "LLM judgment": 28,
+   "Dynamic dependency or coverage": 24,
+   "Counterfactual execution": 14,
+   "Formal reasoning": 7
+  },
+  "oracle": {
+   "Human labels": 81,
+   "Project tests": 65,
+   "Reference patch": 39,
+   "Generated or augmented tests": 26,
+   "No oracle": 21,
+   "Specification or contract": 9
+  },
+  "output": {
+   "Measurement": 72,
+   "Patch verdict": 63,
+   "Partition": 29,
+   "Per-part label": 21,
+   "Ranking": 16,
+   "Affected set": 14,
+   "Reduced change": 12,
+   "Refined patch": 10,
+   "Slice": 8
+  },
+  "dependency_treatment": {
+   "absent (historical full-text extraction)": 70,
+   "not reported": 55,
+   "partial": 29,
+   "present": 26,
+   "absent (verified)": 4
+  },
+  "goal_preservation_separation": {
+   "absent (historical full-text extraction)": 80,
+   "not reported": 65,
+   "absent (verified)": 22,
+   "present": 15,
+   "partial": 2
+  },
+  "per_part_output": {
+   "absent (historical full-text extraction)": 78,
+   "not reported": 78,
+   "present": 28
+  },
+  "guarantee": {
+   "none stated": 86,
+   "not reported": 66,
+   "none stated (verified)": 20,
+   "conditional": 5,
+   "Soundness or safety": 3,
+   "1-minimality": 2,
+   "Minimality under an assumption [abstract-level, unverified]": 1,
+   "Soundness or safety [abstract-level, unverified]": 1
+  }
+ },
+ "multi_label_studies": {
+  "decision_supported": 19,
+  "granularity": 31,
+  "mechanism": 114,
+  "oracle": 49,
+  "output": 59,
+  "subject": 22
+ },
+ "cells": {
+  "agent_or_llm": 55,
+  "sub_patch": 98,
+  "agent_sub_patch": 27,
+  "counterfactual": 14,
+  "counterfactual_agent_sub_patch": 2,
+  "counterfactual_agent_sub_patch_ids": [
+   "R30b9dd2267",
+   "R731f1c46c1"
+  ],
+  "counterfactual_with_separation": 1,
+  "counterfactual_with_dependency_present": 6,
+  "counterfactual_with_dependency_present_agent": 0,
+  "guarantee_stated": 12,
+  "guarantee_stated_agent": 3,
+  "separation_present": 15,
+  "per_part_present": 28,
+  "contract_artifact": 10
+ },
+ "years": {
+  "2009": 2,
+  "2010": 1,
+  "2011": 4,
+  "2012": 4,
+  "2013": 5,
+  "2014": 1,
+  "2015": 9,
+  "2016": 4,
+  "2017": 7,
+  "2018": 9,
+  "2019": 6,
+  "2020": 9,
+  "2021": 9,
+  "2022": 15,
+  "2023": 4,
+  "2024": 12,
+  "2025": 24,
+  "2026": 58,
+  "2027": 1
+ },
+ "verification_corrections": 55,
+ "verification_changed_values": 17,
+ "verification_filled_values": 38,
+ "verified_studies": 50,
+ "corrected_studies": 31,
+ "second_pass": {
+  "decision_supported (any match)": {
+   "n": 30,
+   "agreement": 0.967,
+   "kappa": null,
+   "agreement_wilson95": [
+    0.833,
+    0.994
+   ]
+  },
+  "counterfactual execution": {
+   "n": 30,
+   "agreement": 0.967,
+   "kappa": 0.783,
+   "agreement_wilson95": [
+    0.833,
+    0.994
+   ]
+  },
+  "per-part output": {
+   "n": 30,
+   "agreement": 0.8,
+   "kappa": 0.444,
+   "agreement_wilson95": [
+    0.627,
+    0.905
+   ]
+  },
+  "agent or LLM subject": {
+   "n": 30,
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "agreement_wilson95": [
+    0.886,
+    1.0
+   ]
+  },
+  "dependency (present vs other)": {
+   "n": 30,
+   "agreement": 0.933,
+   "kappa": 0.76,
+   "agreement_wilson95": [
+    0.787,
+    0.982
+   ]
+  }
+ },
+ "checks_failed": []
+}

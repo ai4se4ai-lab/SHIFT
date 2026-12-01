@@ -1,0 +1,10 @@
+{
+  "raw_hits_databases": 2496,
+  "duplicates_removed": 924,
+  "snowball_candidates": 0,
+  "snowball_already_known": 0,
+  "unique_records": 1572,
+  "by_origin": {
+    "database": 1572
+  }
+}

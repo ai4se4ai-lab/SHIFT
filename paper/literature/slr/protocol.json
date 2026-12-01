@@ -1,0 +1,165 @@
+{
+ "title": "Systematic review: assessing the contribution of individual edits in code changes and (agent-generated) patches",
+ "goal": "Identify and classify approaches that decide which parts of a code change or patch are needed, relevant, removable, or risky with respect to a behavior, how they are evaluated, which guarantees they state, and whether they address agent-generated patches, to position SHIFT and derive a taxonomy.",
+ "research_questions": [
+  "SRQ1: Which approaches determine the contribution, relevance, or necessity of parts of a code change or patch, and how can they be classified (unit of analysis, evidence source, oracle, output)?",
+  "SRQ2: How are these approaches evaluated (benchmarks, ground truth, metrics, baselines)?",
+  "SRQ3: Which formal guarantees (e.g., minimality, safety) do they state, and under which assumptions?",
+  "SRQ4: To what extent do they address patches produced by LLMs or coding agents, and what do empirical studies report about such patches at the edit level?",
+  "SRQ5: Which limitations and open problems do the studies report?"
+ ],
+ "time_window": {
+  "from": "2009-01",
+  "to": "2026-11"
+ },
+ "sources": [
+  "scopus",
+  "openalex",
+  "arxiv"
+ ],
+ "source_note": "Scopus searched with the author's Elsevier API key on 2026-11-26 (records merged after the first screening round and screened the same way); OpenAlex (title and abstract matching) and arXiv keyless.",
+ "max_per_query": 400,
+ "queries": [
+  {
+   "id": "Q1",
+   "theme": "reduction",
+   "openalex": "(\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)",
+   "arxiv": "abs:\"delta debugging\" AND (abs:patch OR abs:change OR abs:commit OR abs:regression)",
+   "scopus": "TITLE-ABS-KEY((\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q2",
+   "theme": "untangling",
+   "openalex": "(\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)",
+   "arxiv": "(abs:tangled OR abs:untangling OR abs:\"composite commit\" OR abs:\"atomic commit\") AND (abs:commit OR abs:commits OR abs:changeset)",
+   "scopus": "TITLE-ABS-KEY((\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q3",
+   "theme": "history slicing",
+   "openalex": "(\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)",
+   "arxiv": "abs:\"history slicing\" OR abs:\"semantic slicing\"",
+   "scopus": "TITLE-ABS-KEY((\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q4",
+   "theme": "agent patches",
+   "openalex": "(\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)",
+   "arxiv": "(abs:\"coding agent\" OR abs:\"coding agents\" OR abs:\"software engineering agents\" OR abs:agentic) AND (abs:\"SWE-bench\" OR abs:\"issue resolution\") AND (abs:patch OR abs:patches)",
+   "scopus": "TITLE-ABS-KEY((\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q5",
+   "theme": "minimal and unnecessary edits",
+   "openalex": "(\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)",
+   "arxiv": "(abs:\"minimal patch\" OR abs:\"unnecessary changes\" OR abs:\"unnecessary edits\" OR abs:\"irrelevant changes\" OR abs:\"patch minimization\" OR abs:\"code slop\") AND (abs:repair OR abs:patch OR abs:bug)",
+   "scopus": "TITLE-ABS-KEY((\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q6",
+   "theme": "patch correctness",
+   "openalex": "(\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")",
+   "arxiv": "(abs:\"patch correctness\" OR abs:\"overfitting patches\" OR abs:\"plausible patches\") AND abs:repair",
+   "scopus": "TITLE-ABS-KEY((\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q7",
+   "theme": "impact analysis",
+   "openalex": "(\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)",
+   "arxiv": "abs:\"change impact analysis\"",
+   "scopus": "TITLE-ABS-KEY((\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  },
+  {
+   "id": "Q8",
+   "theme": "SWE-bench patch studies",
+   "openalex": "(\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)",
+   "arxiv": "abs:\"SWE-bench\" AND (abs:patch OR abs:patches) AND (abs:quality OR abs:correctness OR abs:empirical)",
+   "scopus": "TITLE-ABS-KEY((\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))"
+  }
+ ],
+ "inclusion": [
+  {
+   "id": "I1",
+   "text": "Proposes, formalizes, or empirically evaluates a technique that decides which parts (edits, hunks, statements, change elements, commits) of a code change or patch are needed, relevant, removable, attributable to a concern, or affect behavior; OR empirically characterizes patches produced by program-repair tools, LLMs, or coding agents at the level of their content (size, edits, correctness beyond tests, unnecessary or residual changes)."
+  },
+  {
+   "id": "I2",
+   "text": "Software engineering context with source code changes (patches, diffs, commits, changesets)."
+  },
+  {
+   "id": "I3",
+   "text": "Peer-reviewed venue, or an arXiv preprint from 2024 or later (the agentic literature is largely preprints)."
+  }
+ ],
+ "exclusion": [
+  {
+   "id": "E1",
+   "text": "Off-topic: not about code changes/patches (e.g., input reduction for compilers only, hardware, biology, physics, natural-language editing)."
+  },
+  {
+   "id": "E2",
+   "text": "Only proposes a repair or code-generation technique and reports benchmark resolution rates, without analyzing patch content or edit contribution."
+  },
+  {
+   "id": "E3",
+   "text": "Not a primary study with method or evaluation (editorial, keynote, abstract-only, thesis summary under 4 pages)."
+  },
+  {
+   "id": "E4",
+   "text": "Not in English."
+  },
+  {
+   "id": "E5",
+   "text": "Duplicate or superseded version of an included study."
+  }
+ ],
+ "quality_criteria": [
+  "QC1 clear method description",
+  "QC2 empirical evaluation on real software with stated ground truth or oracle",
+  "QC3 baselines or comparison",
+  "QC4 replication material available",
+  "QC5 limitations or threats discussed"
+ ],
+ "extraction_fields": [
+  "theme",
+  "approach",
+  "unit_of_analysis",
+  "evidence_source",
+  "oracle",
+  "output",
+  "guarantee",
+  "agent_or_llm_patches",
+  "evaluation",
+  "datasets",
+  "metrics",
+  "baselines",
+  "key_results",
+  "limitations",
+  "relation_to_our_work",
+  "quality_score"
+ ],
+ "snowballing": {
+  "backward": true,
+  "forward": true,
+  "max_forward_per_paper": 50
+ },
+ "key_papers_for_validation": [
+  "TRIM / CodeSlop (Mathai et al. 2026)",
+  "Zeller & Hildebrandt 2002 ddmin",
+  "Li et al. CSlicer semantic history slicing (TSE)",
+  "Herzig & Zeller tangled changes (MSR 2013)",
+  "Kalhauge & Palsberg binary reduction of dependency graphs (FSE 2019)",
+  "Hashimoto et al. automated patch extraction (FSE 2018)",
+  "Song et al. C2D2 (ISSTA 2024)",
+  "Yang et al. dataset purification DEPTEST (SANER 2021)",
+  "Chen & Jiang patch patterns SWE-bench (SANER 2025)",
+  "Wang et al. are solved issues really solved (PatchDiff)"
+ ],
+ "amendments": [
+  {
+   "id": "C1",
+   "date": "2026-11-26",
+   "text": "Clarification of I3 after title/abstract round 1 (raised independently by both screeners): a record that is a preprint but whose peer-reviewed version exists (found by OpenAlex title match >= 0.9 with a non-repository venue) satisfies I3 and is screened as that version. Applied to the 81 records excluded only under I3; 34 reinstated. Screener conflicts (11) resolved to include at title/abstract by the conservative rule."
+  }
+ ]
+}

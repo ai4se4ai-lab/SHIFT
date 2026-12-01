@@ -1,0 +1,16 @@
+analysis_id,rq,requirements,artefact,script,n,result,status,criterion_type
+A01,RQ1,R9,results/processed/rq1/rq1_summary.json,analysis/revision/v4_analysis.py,"22,048 pairs, 46 systems",no metric meets the 31-system directional criterion,"observed, prespecified",prespecified decision rule
+A02,RQ2,R2; R4; R9,results/processed/revision/v4/v4_stats.json,analysis/revision/v4_analysis.py,"4,308 conclusive units",34.1% (agent) vs 35.9% (reference) removable source units,observed,descriptive
+A03,RQ2,R9,results/processed/revision/v5/replication_stats.json,analysis/revision/v5_replication.py,"1,770 patches, 8 systems","size-standardized agent excess +3.3 pp [-2.3, 9.9], not confirmed; size OR 1.99 confirmed",confirmatory (fixed before execution),prespecified decision rule
+A04,RQ2,R7,results/processed/revision/v5/coding_agreement.json,analysis/revision/coding_agreement.py,"152 units, two AI coders","kappa mechanism 0.80, value 0.70, behavioural value yes/no 0.83","observed, AI-AI agreement",descriptive
+A05,RQ3,R6,results/processed/revision/revision_stats.json,analysis/revision/revision_stats.py,249 semantic and 249 neutral probes,31.3% to 41.4% detection; 0 neutral signals,"observed, prespecified test",comparative effect (McNemar)
+A06,RQ4,R1; R8,results/processed/revision/v4/v4_stats.json,analysis/revision/v4_analysis.py,797 multi-unit patches,closure saves 15% of ddmin executions and prevents 33 unclosed results,observed (ablation),descriptive
+A07,RQ4,R3,results/processed/revision/v4/v4_stats.json; v5/replication_stats.json,v4_analysis.py; v5_replication.py,"116,611 and 95,846 comparable pairs",violations 0.24% and 0.21% of pairs; 1 replication patch violates without a coupled role,"post hoc (main), confirmatory (replication)",formal obligation audit
+A08,RQ4,R2,results/processed/revision/exhaustive_audit.json; v5/replication_stats.json,exhaustive_audit.py; v5_replication.py,"1,603 and 1,725 patches","minimum cardinality 1,602/1,603 and 1,724/1,725","post hoc (main), confirmatory (replication)",precision target (>= 99%)
+A09,RQ4,R8,results/processed/revision/v5/loo_first_main.json; loo_first_replication.json,experiments/loo_first.py,797 and 800 multi-unit patches,"same witness for every theorem-set patch; core executions 6,465 vs 9,006 (main), 5,885 vs 8,160 (replication)","theory-derived, replay",formal prediction
+A10,RQ4,R1,results/processed/revision/v5/single_revert.json,experiments/single_revert_baseline.py,"1,305 conclusive source units with dependents",125 of 217 removable units relabelled needed; 113 retained units relabelled removable; aggregate shares unchanged,"post hoc, fixed before execution",descriptive
+A11,RQ4,R8,results/processed/revision/v4/v4_stats.json,experiments/trim_baseline.py,797 multi-unit patches,"TRIM-style search 4,482 vs 5,437 search executions; same witness in 94.4%",post hoc,"comparative, matched oracle"
+A12,contracts,R5,results/processed/contracts/,experiments/compile_contracts.py,"295 contracts, 2,342 seeded errors",295/295 fidelity; all seeded errors rejected; 9 contracts flagged,observed,formal obligation
+OV1,planned,R10; R6,-,-,-,-,planned (outstanding_validation.md),comparative effect
+OV2,planned,R11; R7,-,-,-,-,planned (outstanding_validation.md),precision target
+OV3,planned,R12,-,-,-,-,planned (outstanding_validation.md),minimum practically useful effect

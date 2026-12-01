@@ -1,0 +1,98 @@
+[
+  {
+    "utc": "2026-11-26T16:49:25Z",
+    "query_id": "Q1",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"delta debugging\" OR \"program reduction\" OR \"change reduction\" OR \"test case reduction\" OR \"cause reduction\") AND (patch OR \"code change\" OR \"code changes\" OR commit OR \"bug fix\" OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 72,
+    "retrieved": 72
+  },
+  {
+    "utc": "2026-11-26T16:49:26Z",
+    "query_id": "Q2",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"tangled change\" OR \"tangled changes\" OR \"tangled commit\" OR \"tangled commits\" OR \"untangling\" OR \"composite commit\" OR \"composite commits\" OR \"atomic commits\") AND (commit OR commits OR \"code review\" OR \"version control\" OR changeset)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 41,
+    "retrieved": 41
+  },
+  {
+    "utc": "2026-11-26T16:49:27Z",
+    "query_id": "Q3",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"history slicing\" OR \"semantic slicing\" OR \"change slicing\" OR \"semantic history\") AND (commit OR commits OR \"version history\" OR \"code changes\" OR tests)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 14,
+    "retrieved": 14
+  },
+  {
+    "utc": "2026-11-26T16:49:28Z",
+    "query_id": "Q4",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"coding agent\" OR \"coding agents\" OR \"software engineering agent\" OR \"software engineering agents\" OR \"SWE-agent\" OR agentic OR \"LLM-based agent\" OR \"LLM-based agents\") AND (\"SWE-bench\" OR \"issue resolution\" OR \"GitHub issues\" OR \"repository-level\") AND (patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 36,
+    "retrieved": 36
+  },
+  {
+    "utc": "2026-11-26T16:49:30Z",
+    "query_id": "Q5",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"patch minimization\" OR \"minimal patch\" OR \"minimal patches\" OR \"concise patch\" OR \"unnecessary changes\" OR \"unnecessary edits\" OR \"irrelevant changes\" OR \"patch simplification\" OR \"dataset purification\" OR \"bloated patch\" OR \"code slop\") AND (repair OR bug OR fix OR patch OR patches)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 34,
+    "retrieved": 34
+  },
+  {
+    "utc": "2026-11-26T16:49:34Z",
+    "query_id": "Q6",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"overfitting patch\" OR \"overfitting patches\" OR \"patch correctness\" OR \"plausible patch\" OR \"plausible patches\") AND (\"program repair\")) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 102,
+    "retrieved": 102
+  },
+  {
+    "utc": "2026-11-26T16:49:38Z",
+    "query_id": "Q7",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"change impact analysis\" OR \"atomic changes\") AND (test OR tests OR regression)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 130,
+    "retrieved": 130
+  },
+  {
+    "utc": "2026-11-26T16:49:39Z",
+    "query_id": "Q8",
+    "source": "scopus",
+    "query": "TITLE-ABS-KEY((\"SWE-bench\") AND (patch OR patches) AND (quality OR correctness OR empirical OR study OR analysis)) AND PUBYEAR > 2008 AND LANGUAGE(english) AND SUBJAREA(COMP) AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))",
+    "window": {
+      "from": "2009-01",
+      "to": "2026-11"
+    },
+    "total_hits": 41,
+    "retrieved": 41
+  }
+]

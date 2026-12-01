@@ -1,0 +1,16 @@
+requirement_id,derived_from,component,evaluation,validation,status,remaining_limitation
+R1,G1; F2; F5,C2,RQ4 reduction ablation; single-revert baseline,observed,addressed under conditions,closure is over the computed name-based relation; module scope over-approximates it in at least 26 of 797 multi-unit patches
+R1,G1; F2; F5,C3,RQ4 reduction ablation; single-revert baseline,observed,addressed under conditions,closure is over the computed name-based relation; module scope over-approximates it in at least 26 of 797 multi-unit patches
+R2,G1; F5,C3,RQ4 reduction quality; replication,observed,addressed under conditions,exhaustive checks cover patches with at most eight units only
+R3,G3; F4,C3 (formal guarantees),RQ4 monotonicity audit; replication,observed,partially addressed,the audit sees only executed pairs; the converse of the certificate is empirical and failed once
+R4,G3; F5,C3,RQ2 role distribution; RQ4 audit,observed,partially addressed,usefulness of the roles to reviewers is unevaluated
+R5,G2; G5; F3; F9,C1,contract frontend check,observed,partially addressed,no evaluation with contract authors; whether the split changes review decisions is untested
+R6,G4; F6,C4,RQ3,observed,partially addressed,58.6% of semantic probes remain undetected; the reference filter uses privileged information; no independent held-out oracle
+R7,G8; F6; F10,C5 (report),RQ2 coded sample,observed,partially addressed,no human coder; the interpretation as test gaps is not validated by writing the missing tests
+R7,G8; F6; F10,evaluation,RQ2 coded sample,observed,partially addressed,no human coder; the interpretation as test gaps is not validated by writing the missing tests
+R8,F11; P3,C3,RQ4 cost; leave-one-out-first replay,observed,addressed under conditions,replayed on recorded outcomes; wall time under equal work not measured
+R9,P2; F10,evaluation design,RQ1; RQ2; replication,observed,addressed under conditions,two repositories and one scaffold family
+R10,G7; F8; P4,C1,planned Study B,planned,unsupported by current evidence,outstanding protocol OV1
+R10,G7; F8; P4,C4,planned Study B,planned,unsupported by current evidence,outstanding protocol OV1
+R11,G6; F7,evaluation,planned OV2,planned,unsupported by current evidence,outstanding protocol OV2
+R12,G8; R7,C5,planned Study B review arm,planned,unsupported by current evidence,outstanding protocol OV3

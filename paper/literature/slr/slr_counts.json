@@ -1,0 +1,112 @@
+{
+ "included": 167,
+ "by_year": {
+  "2009": 2,
+  "2010": 1,
+  "2011": 3,
+  "2012": 3,
+  "2013": 3,
+  "2014": 1,
+  "2015": 6,
+  "2016": 3,
+  "2017": 7,
+  "2018": 8,
+  "2019": 6,
+  "2020": 7,
+  "2021": 10,
+  "2022": 18,
+  "2023": 5,
+  "2024": 12,
+  "2025": 22,
+  "2026": 50
+ },
+ "theme": {
+  "apr-patch-study": 12,
+  "untangling": 34,
+  "patch-correctness": 60,
+  "impact-analysis": 14,
+  "history-slicing": 9,
+  "reduction": 11,
+  "minimal-repair": 4,
+  "test-adequacy": 9,
+  "other": 4,
+  "agent-patch-study": 30
+ },
+ "unit_of_analysis": {
+  "whole-patch": 91,
+  "change-element": 42,
+  "line-or-statement": 20,
+  "commit": 10,
+  "ast-node": 6,
+  "hunk": 8,
+  "method-or-file": 11,
+  "trajectory": 7,
+  "changeset": 1
+ },
+ "evidence_source": {
+  "test-execution": 62,
+  "similarity-or-metrics": 45,
+  "learned-model": 40,
+  "dynamic-dependency": 22,
+  "static-dependency": 47,
+  "llm-judgment": 26,
+  "counterfactual-execution": 19,
+  "formal-reasoning": 6,
+  "human-annotation": 25
+ },
+ "oracle": {
+  "project-tests": 58,
+  "human-labels": 73,
+  "generated-tests": 25,
+  "specification": 7,
+  "developer-patch": 35,
+  "none": 17
+ },
+ "output": {
+  "measurement": 57,
+  "partition": 28,
+  "patch-verdict": 61,
+  "affected-set": 13,
+  "ranking": 16,
+  "slice": 10,
+  "reduced-change": 12,
+  "per-part-label": 17,
+  "refined-patch": 7
+ },
+ "guarantee": {
+  "none": 100,
+  "soundness-or-safety": 4,
+  "1-minimality": 4,
+  "minimality-under-assumption": 2,
+  "none (empirical only)": 57
+ },
+ "patch_source": {
+  "apr-tool": 61,
+  "human": 75,
+  "coding-agent": 39,
+  "llm": 12
+ },
+ "handles_dependencies": {
+  "no": 111,
+  "partial": 27,
+  "yes": 29
+ },
+ "separates_goal_and_preservation": {
+  "yes": 13,
+  "no": 154
+ },
+ "per_part_explanation": {
+  "no": 145,
+  "yes": 22
+ },
+ "agent_or_llm_studies": 43,
+ "agent_or_llm_subpatch": 12,
+ "agent_or_llm_subpatch_counterfactual": [
+  "TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization",
+  "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches"
+ ],
+ "counterfactual_studies": 19,
+ "quality_score_mean": 3.344311377245509,
+ "full_text_unavailable_A": 119,
+ "full_text_assessed": 245
+}

@@ -1,0 +1,194 @@
+@inbook{10.1145/3793302.3793575,
+author = {Peralta, Sien Reeve Ordonez and Hoshi, Fumika and Washizaki, Hironori and Ubayashi, Naoyasu and Kondo, Inase and Higo, Yoshiki and Mukai, Hiroki and Yoshida, Norihiro and Kusama, Kazuki and Tanaka, Hidetake and Fan, Youmei},
+title = {Why Are Agentic Pull Requests Merged or Rejected? An Empirical Study},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793575},
+abstract = {AI coding agents increasingly submit pull requests (Agentic-PRs) to open-source repositories, yet their performance is commonly assessed using merge and rejection outcomes alone. We hypothesized that these outcome labels do not reliably reflect agent capability without considering review interactions. To test this, we conducted a decision-oriented analysis of 11,048 closed Agentic Pull Requests, refined to 9,799 human-reviewed PRs, and manually inspected 717 representative cases to recover decision rationale from interaction artifacts. We found that rejection outcomes substantially overstate agent error: only 35.7\% of rejected PRs reflected clear agentic failures, while 31.2\% were driven by workflow constraints and 33.1\% lacked observable decision rationale. Among merged PRs, 15.4\% required explicit reviewer involvement through feedback or direct commits, and 5.5\% showed no visible interaction trace. We further observed systematic differences across agents, with Copilot and Devin more often embedded in reviewer-mediated workflows, while Codex and Cursor PRs were typically merged with minimal interaction. These results reject the assumption that PR outcomes alone capture agent performance and demonstrate the need for interaction-aware evaluation grounded in review behavior.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {787–791},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793604,
+author = {Haque, Sabrina and Ingale, Sarvesh and Csallner, Christoph},
+title = {An Empirical Study of Tests in Agentic Pull Requests},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793604},
+abstract = {Testing is a critical practice for ensuring software correctness and long-term maintainability. As agentic coding tools increasingly submit pull requests (PRs), it becomes essential to understand how testing appears in these agent-driven workflows. Using the AIDev dataset, we present an empirical study of test inclusion in agentic pull requests. We examine how often tests are included, when they are introduced during the PR lifecycle and how test-containing PRs differ from non-test PRs in terms of size, turnaround time, and merge outcomes. Across agents, test-containing PRs are more common over time and tend to be larger and take longer to complete, while merge rates remain largely similar. We also observe variation across agents in both test adoption and the balance between test and production code within test PRs. Our findings provide a descriptive view of testing behavior in agentic pull requests and offer empirical grounding for future studies of autonomous software development.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {929–933},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793571,
+author = {Strauss, Marius Christoph and Schulze, Sandro},
+title = {Why and When Agentic Pull Requests are (not) Accepted: An Exploratory Study},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793571},
+abstract = {Recently, Coding Agents gained considerable impact on software engineering processes such as on reviews, tests, documentation, code generation, but also pull requests. Those Agentic Pull Requests flood repositories, and thus, cause considerable effort for integrators that must review these pull requests. However, so far it is unclear which factors influence the acceptance of Agentic Pull Requests. Providing insights would help to improve Coding Agents, support integrators, and provide guidelines for users creating Agentic Pull Requests. In this paper, we propose an exploratory study, using targeted association rule mining, to uncover underlying patterns and the factors that lead to an acceptance of an Agentic Pull Request. Our results indicate that Agentic Pull Requests are more likely to be accepted when response times of integrators are short and the pull requests itself is rather small (e.g., considering number of commits \&amp; changed files). Moreover, patterns previously discovered in Human Pull Requests only partly apply but in a considerably less patient way.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {767–771},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793599,
+author = {Kaneez Fatima, Syeda and Abrar, Yousuf and Rehman, Abdul and Nawaz, Amelia and Abid, Shamsa and Bangash, Abdul Ali},
+title = {On the Footprints of Reviewer Bots' Feedback on Agentic Pull Requests in OSS GitHub Repositories},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793599},
+abstract = {Autonomous coding agents are reshaping software development by creating pull requests (PRs) on GitHub, referred to as agentic PRs. In parallel, the review process is also becoming autonomous, thereby making reviewer bots key actors in the assessment of these agentic PRs. However, their influence on PR acceptance and resolution remains unclear. This study empirically investigates the relationship between reviewer-bot feedback and PR outcomes by analyzing how Reviewer Bot Feedback Quality (relevance, clarity, conciseness) and Reviewer Bot Activity Volume (comment count) are associated with PR acceptance and resolution time. We analyze 7,416 reviewer-bot comments on 4,532 PRs from the AI_Dev dataset (a dataset that captured AI agents’ PRs in GitHub projects). Our results show that reviewer-bot comments mainly focus on bug fixes, testing, and documentation, are civil in tone, and are prescriptive in nature. Reviewer bots generally produce clear and concise feedback, though the semantic relevance of comments to underlying code changes is moderate. We find that higher Reviewer Bot Activity volume is associated with longer PR resolution times and lower average feedback quality, showing that as bots generate more comments on a PR, the average pertinence of that feedback appears to degrade. At the same time, Reviewer Bot Feedback Quality shows no meaningful association with workflow outcomes. Our findings suggest that, in agentic PR workflows, reviewer bots should prioritize targeted high-relevance feedback over generating large numbers of comments.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {908–913},
+numpages = {6}
+}
+
+@inproceedings{10.1145/3793302.3793615,
+author = {Cynthia, Shamse Tasnim and Muttakin, Al and Roy, Banani},
+title = {Beyond Bug Fixes: An Empirical Investigation of Post-Merge Code Quality Issues in Agent-Generated Pull Requests},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793615},
+doi = {10.1145/3793302.3793615},
+abstract = {The increasing adoption of AI coding agents has increased the number of agent-generated pull requests (PRs) merged with little or no human intervention. Although such PRs promise productivity gains, their post-merge code quality remains underexplored, as prior work has largely relied on benchmarks and controlled tasks rather than large-scale post-merge analyses. To address this gap, we analyze 1,210 merged agent-generated bug-fix PRs from Python repositories in the AIDev dataset. Using SonarQube, we perform a differential analysis between base and merged commits to identify code quality issues newly introduced by PR changes. We examine issue frequency, density, severity, and rule-level prevalence across five agents. Our results show that apparent differences in raw issue counts across agents largely disappear after normalizing by code churn, indicating that higher issue counts are primarily driven by larger PRs. Across all agents, code smells dominate, particularly at critical and major severities, while bugs are less frequent but often severe. Overall, our findings show that merge success does not reliably reflect post-merge code quality, highlighting the need for systematic quality checks for agent-generated bug-fix PRs.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {989–993},
+numpages = {5},
+keywords = {Coding Agents, Code Quality, Static Analysis, Bug-fix, SonarQube},
+location = {Rio de Janeiro, Brazil},
+series = {MSR '26}
+}
+
+@inbook{10.1145/3793302.3793570,
+author = {Domingues, Renato and Castor, Fernando and Madeiral, Fernanda},
+title = {Bug-Fixing in the Age of AI: Human vs. Agentic Pull Requests},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793570},
+abstract = {AI coding agents have been increasingly integrated into software development workflows to help developers with various coding tasks. However, their effectiveness in real bug-fixing tasks remains uncertain. In this paper, we report on an analysis of 9,052 pull requests (PRs) from five agents—Codex, Copilot, Cursor, Claude, and Devin—alongside human-authored PRs from the same projects. We found that agentic PRs have lower acceptance rates than human-authored PRs (71.37\% vs. 87.62\%), although substantial variation exists between agents. To understand the reasons behind the rejection of agentic PRs, we manually examined 201 rejected agentic PRs and derived five categories of rejection factors. The most frequent issues are related to code quality, solution suitability, and failure to address reviewer feedback, often leading maintainers to abandon the review process. In many cases, agentic PRs are also superseded by other PRs. These findings shed light on current limitations of AI agents and highlight key challenges in developing more reliable and context-aware automated contributors.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {762–766},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793592,
+author = {Abujadallah, Mahmoud and Arabat, Ali and Sayagh, Mohammed},
+title = {Understanding the Rejection of Fixes Generated by Agentic Pull Requests - Insights from the AIDev Dataset},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793592},
+abstract = {AI coding agents are increasingly used to generate pull requests (PRs) that propose code fixes in software projects. From a first exploration of the AIDev dataset, we find that 46.41\% of the fixes proposed by the agents Copilot, Devin, Cursor, and Claude are rejected. This represents a significant amount of wasted resources that require human reviews, verifications, and running tests and validations for fixes that are merely discarded. Our goal in this paper is to understand the failure modes of AI-agents, an understanding that is crucial for better integrating AI-agents as efficient teammates. In this paper, we conduct a qualitative study on a representative sample of 306 non-merged pull requests created or co-authored by the agents mentioned earlier, followed by a quantitative analysis of the reasons for rejection. Our qualitative findings identify 14 reasons divided into four high-level categories for rejecting AI-agent fixes. We observe that developers can reject fixes due to fixes whose implementation is incorrect (e.g., incomplete, wrong approach), fixes that do not pass the continuous integration (CI) pipelines and fail tests, fixes for which the agent is unable to perform the implementation (e.g., no code generated, sessions lost), and fixes whose priority is low. Our results shed light on the importance of better guiding the model at these levels: (1) proposing hints about the approach to follow for fixing an issue, (2) outlining constraints or limitations regarding the approaches that should not be taken, and (3) instructing the agent on how to validate the implementation through CI pipelines and without introducing a breaking change. Our results suggest the need for good prioritization of tasks so that generated fixes do not lead to wasted human review efforts or wasted agent resources (e.g., tokens, compute, or allowed number of requests).},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {873–877},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793567,
+author = {Yoshioka, Haruhiko and Monno, Takahiro and Tokumasu, Haruka and Wakamatsu, Taiki and Ota, Yuki and Weeraddana, Nimmi and Matsumoto, Kenichi},
+title = {Let's Make Every Pull Request Meaningful: An Empirical Analysis of Developer and Agentic Pull Requests},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793567},
+abstract = {The automatic generation of pull requests (PRs) using AI agents has become increasingly common. Although AI-generated PRs are fast and easy to create, their merge rates have been reported to be lower than those created by humans. In this study, we conduct a large-scale empirical analysis of 40,214 PRs collected from the AIDev dataset. We extract 64 features across six families and fit statistical regression models to compare PR merge outcomes for human and agentic PRs, as well as across three AI agents. Our results show that submitter attributes dominate merge outcomes for both groups, while review-related features exhibit contrasting effects between human and agentic PRs. The findings of this study provide insights into improving PR quality through human–AI collaboration.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {747–751},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793579,
+author = {Ehsani, Ramtin and Pathak, Sakshi and Rawal, Shriya and Al Mujahid, Abdullah and Imran, Mia Mohammad and Chatterjee, Preetha},
+title = {Where Do AI Coding Agents Fail? An Empirical Study of Failed Agentic Pull Requests in GitHub},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793579},
+abstract = {AI coding agents are now submitting pull requests (PRs) to software projects, acting not just as assistants but as autonomous contributors. As these agentic contributions are rapidly increasing across real repositories, little is known about how they behave in practice and why many of them fail to be merged. In this paper, we conduct a large-scale study of 33k agent-authored PRs made by five coding agents across GitHub. (RQ1) We first quantitatively characterize merged and not-merged PRs along four broad dimensions: 1) merge outcomes across task types, 2) code changes, 3) CI build results, and 4) review dynamics. We observe that tasks related to documentation, CI, and build update achieve the highest merge success, whereas performance and bug-fix tasks perform the worst. Not-merged PRs tend to involve larger code changes, touch more files, and often do not pass the project’s CI/CD pipeline validation. (RQ2) To further investigate why some agentic PRs are not merged, we qualitatively analyze 600 PRs to derive a hierarchical taxonomy of rejection patterns. This analysis complements the quantitative findings in RQ1 by uncovering rejection reasons not captured by quantitative metrics, including lack of meaningful reviewer engagement, duplicate PRs, unwanted feature implementations, and agent misalignment. Together, our findings highlight key socio-technical and human-AI collaboration factors that are critical to improving the success of future agentic workflows.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {807–811},
+numpages = {5}
+}
+
+@inproceedings{10.1145/3793302.3793586,
+author = {Khelifi, Syrine and Ouni, Ali and Khemaja, Maha},
+title = {Behind Agentic Pull Requests: An Empirical Study on Developer Interventions in AI Agent-Authored Pull Requests},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793586},
+doi = {10.1145/3793302.3793586},
+abstract = {AI coding agents are increasingly being adopted to autonomously author pull requests (PRs). While these agents can perform a wide range of tasks, little is known about how much human intervention is required to collaborate with them and integrate AI Agents contributions in practice. In this paper, we conduct an empirical study on human intervention in agent-authored PRs (APRs) as a measure of human effort and oversight. Using the AIDev dataset, we first compare how often humans intervene in APRs vs human-authored PRs (HPRs), as well as the resulting outcomes of this intervention. We then conduct a qualitative thematic analysis of human interventions in APRs and derive a taxonomy including 4 high-level categories and 42 intervention actions. Our results show that, human interventions occur less frequently in APRs than in HPRs (52.17\% vs. 83.59\%), but when it occurs in APRs, it requires higher review effort, including larger code churn and longer durations. Our taxonomy results show that most human effort is spent on guidance-level interventions with 58.02\%, focusing on restricting the agent’s actions and enforcing project-conventions, followed by decision-level interventions at 21.16\%, direct code changes at 17.05\% and operational-level intervention at 3.69\%. Which indicates that, collaboration with coding agents, is shifting developer work from implementation to supervision, guidance and quality control.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {842–846},
+numpages = {5},
+keywords = {Agentic AI, Human Intervention, Pull Request},
+location = {Rio de Janeiro, Brazil},
+series = {MSR '26}
+}
+
+@inproceedings{10.1145/3793302.3793581,
+author = {Ghaleb, Taher A.},
+title = {When AI Agents Touch CI/CD Configurations: Frequency and Success},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793581},
+doi = {10.1145/3793302.3793581},
+abstract = {AI agents are increasingly used in software development, yet their interaction with CI/CD configurations is not well studied. We analyze 8,031 agentic pull requests (PRs) from 1,605 GitHub repositories where AI agents touch YAML configurations, encompassing 711,923 file changes across five agents. CI/CD configuration files account for only 3.25\% of agent changes, with significant variation across agents (Devin: 4.83\%, Codex: 2.01\%, p &lt; 0.001). When agents change CI/CD, 96.77\% target GitHub&nbsp;Actions. Agentic PRs with CI/CD changes merge slightly less often than others (67.77\% vs. 71.80\%), except for Copilot, whose CI/CD changes are merged 15.63&nbsp;percentage points more often. Across 99,930 workflow runs, we observe comparable build success rates for CI/CD and non-CI/CD changes (75.59\% vs. 74.87\%), though three agents have significantly higher success when changing CI/CD. These results show that AI agents rarely change CI/CD and focus mainly on GitHub&nbsp;Actions, yet their configuration changes are as reliable as regular code. Copilot’s strong CI/CD performance despite lower overall acceptance suggests emerging configuration specialization, with implications for agent training and DevOps automation.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {817–821},
+numpages = {5},
+keywords = {AI agents, CI/CD, YAML Configurations, Pull requests, Empirical software engineering, Mining software repositories},
+location = {Rio de Janeiro, Brazil},
+series = {MSR '26}
+}
+
+@inbook{10.1145/3793302.3793621,
+author = {Branco, Ruben and Canelas, Paulo and Gamboa, Catarina and Fonseca, Alcides},
+title = {LGTM! Characteristics of Auto-Merged LLM-based Agentic PRs},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793621},
+abstract = {AI tools are generating code faster than humans can properly review it, leading repositories to skip review and auto-merge agentic Pull Requests (PR) directly. In this study, we analyze the characteristics of auto-merged agentic PRs and compare them to human-authored ones. We examine code characteristics, repository ecosystems, and agentic tools across the AIDev dataset, spanning diverse software engineering tasks.We find that auto-merged PRs are smaller and more focused, and that repositories tend to either auto-merge all or none agentic PRs, with more mature repositories favoring the latter. Compared to human-authored auto-merges, maintainers auto-merge agentic PRs more often but show caution toward PRs that delete existing code. Among agents, OpenAI Codex and Claude Code receive the highest auto-merge rates. These findings can inform agentic tool design and repository’s auto-merge decisions.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {1019–1023},
+numpages = {5}
+}
+
+@inbook{10.1145/3793302.3793578,
+author = {Lee, Imgyeong and Hassan, Tayyib Ul and Hindle, Abram},
+title = {Mining Type Constructs Using Patterns in AI-Generated Code},
+year = {2026},
+isbn = {9798400724749},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3793302.3793578},
+abstract = {Artificial Intelligence (AI) increasingly automates various parts of the software development tasks. Although AI has enhanced the productivity of development tasks, it remains unstudied whether AI essentially outperforms humans in type-related programming tasks, such as employing type constructs properly for type safety, during its tasks. Moreover, there is no systematic study that evaluates whether AI agents overuse or misuse the type constructs under the complicated type systems to the same extent as humans. In this study, we present the first empirical analysis to answer these questions in the domain of TypeScript projects. Our findings show that, in contrast to humans, AI agents are 9{\texttimes} more prone to use the ‘any’ keyword. In addition, we observed that AI agents use advanced type constructs, including those that ignore type checks, more often compared to humans. Surprisingly, even with all these issues, Agentic pull requests (PRs) have 1.8{\texttimes} higher acceptance rates compared to humans for TypeScript. We encourage software developers to carefully confirm the type safety of their codebases whenever they coordinate with AI agents in the development process.},
+booktitle = {Proceedings of the 23rd International Conference on Mining Software Repositories},
+pages = {802–806},
+numpages = {5}
+}
+

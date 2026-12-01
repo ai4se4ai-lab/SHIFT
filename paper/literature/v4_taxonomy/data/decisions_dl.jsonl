@@ -1,0 +1,77 @@
+{"id": "Rf1f62a9c62", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rf54ec271f6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R87d7ec0fb0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rea398c42f1", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rea398c42f1", "stage": "full_text", "decision": "include", "criteria": [], "evidence_tier": "abstract-only", "locator": "abstract (no full text in the exports)", "reason": "eligible under I1-I3", "screener": "C", "utc": "2026-11-30"}
+{"id": "Rd9a396d213", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R01cee0cca7", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R2536aacd5c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R1377df99ab", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R0124612936", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R6d778d5782", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rd158e6c55b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R07e17b06f2", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R4ca60d670c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R484c4a57ee", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R0419776015", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R80b9185c77", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R2b6d5e5e2c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R9883f352c0", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R1333433a6e", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R0b2567f268", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R222a4e277a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R222f6a8244", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R7c8a076c8a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R4d27c89039", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R5a4804440d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rd6010fd91b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R7dafd46849", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rc72a52a4c6", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R73a6accba3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rcb5a226709", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R2cfcdba216", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R8f75506c69", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R3145f065ad", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R40b9980bf8", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Reb3c999e5a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R44883fcfe3", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R45c0a6704d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rd2797ba024", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rc992e72cbd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rae4ee0db99", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R9756257bea", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Re164285b6c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rbd57e3c7b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R020240b2a1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R5573e33a59", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rb4d77fb2e9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rcb4ff38949", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R2020e7e930", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R42844b70c8", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Re6e2e48d27", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R99766d3389", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R668c5c4183", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R471586236e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R0c43f0ec79", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rf130adc679", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rd5bb923a55", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rb711c2e428", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "R44f8983393", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "", "screener": "C", "utc": "2026-11-30", "source_file": "ieee_xplore"}
+{"id": "Rc1420f1083", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Program reduction for language processors, not code changes", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R80780a2655", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2006, before the 2009 window", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "Re44b3375b6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Storyboard narratives", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R50002877d4", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2008", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R40fc995430", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2008", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R241364eb74", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regulatory test-suite evolution", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R119eaead91", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2007", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R9f95ae00f9", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2008", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "Rfb70dc72c5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Notebook slicing, not parts of a code change", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "Ra2d4f09053", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Magazine column", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "Rbba4e6d454", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2008", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R9a4ec59811", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2008", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R38f1675334", "stage": "title_abstract", "decision": "exclude", "criteria": ["W"], "reason": "2005", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R433f66f401", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Maps security patches to configuration variants; consistent with the historical I1 exclusion of the PatchLens tool paper", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "Rf7b6cc4bb7", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test inclusion and merge outcomes of agentic PRs; consistent with the I1 exclusion of the other MSR 2026 agentic-PR studies", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R06964bdb8c", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Characterizes code-quality issues introduced by merged agent bug-fix PRs via base/merge differential analysis (full text, Sec. 2); analogous to the included Chen et al. 2025", "screener": "C", "utc": "2026-11-30", "source_file": "acm_dl"}
+{"id": "R06964bdb8c", "stage": "full_text", "decision": "include", "criteria": [], "evidence_tier": "abstract-only", "locator": "abstract (no full text in the exports)", "reason": "eligible under I1-I3", "screener": "C", "utc": "2026-11-30"}
+{"id": "Ra3c6525c0d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Logic-circuit ECO for hardware design, not code changes; new to the unified register because the IEEE check had matched it to a stand-alone Scopus run outside the register", "screener": "C", "utc": "2026-11-30", "source_file": "data"}

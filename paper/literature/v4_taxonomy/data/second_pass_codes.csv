@@ -1,0 +1,31 @@
+study_id,basis,decision_supported,counterfactual,per_part,agent_or_llm,dependency_present,note
+S:R00c5471f4c,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:R05c4461c51,title+abstract,Characterization of generated patches,no,no,no,no,also correctness of APR patches
+S:R076cb4faf2,full text,Characterization of generated patches,no,yes,yes,no,
+S:R26ef6fd0e2,title+abstract,Change reduction and isolation,yes,yes,no,no,
+S:R31f1a81f60,title+abstract,Characterization of generated patches,no,no,yes,no,
+S:R3532652e47,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:R3537914c07,title+abstract,Change reduction and isolation,no,yes,no,no,suspect sets from version comparison; no withdrawal described
+S:R39fdb2b165,title+abstract,Decomposition by concern,no,yes,no,no,essential vs non-essential differences
+S:R3a45daf224,title+abstract,Concise patch generation or refinement,no,no,yes,no,
+S:R3b43b79e2a,title only,Whole-patch correctness assessment,no,no,no,no,
+S:R5198ea45a0,title+abstract,Whole-patch correctness assessment,no,no,yes,no,AI reviewer on plausible-but-wrong patches
+S:R56a8bb2bee,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:R61fe751db0,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:R689e3d6df5,title only,Decomposition by concern,no,no,no,yes,
+S:R7c7bddc24f,title+abstract,Functional history slicing,no,no,no,no,abstract does not describe execution or dependencies
+S:R804ae44a0f,title+abstract,Concise patch generation or refinement,no,no,yes,no,
+S:R8388f29493,title+abstract,Review support and governance of edits,no,yes,yes,no,artifact roles per file
+S:R9b2c2c39b5,title+abstract,Review support and governance of edits,no,no,no,no,
+S:Ra3747c8157,title only,Impact estimation and fault attribution,no,yes,no,yes,
+S:Rac4cb43a36,title only,Impact estimation and fault attribution,no,yes,no,yes,
+S:Rc0548a4ff0,title only,Whole-patch correctness assessment,no,no,no,no,
+S:Rc1cc1c3846,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:Rdc0620ba25,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:Re635d2bb1f,title+abstract,Decomposition by concern,no,no,no,no,
+S:Re8ec1341e1,title+abstract,Change reduction and isolation,yes,yes,no,no,
+S:Reb91164840,title+abstract,Whole-patch correctness assessment,no,no,no,no,
+S:Rf04793e8d5,title+abstract,Decomposition by concern,no,no,no,yes,
+S:Rf411037ca7,title+abstract,Test and oracle strengthening,no,no,yes,no,
+S:Rf7c713848f,title+abstract,Decomposition by concern,no,no,no,yes,
+S:Rf90eeaf5a6,title+abstract,Test and oracle strengthening,no,no,yes,no,

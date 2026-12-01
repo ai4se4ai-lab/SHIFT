@@ -1,0 +1,1 @@
+{"record": "20260217_mini-v2.0.0_minimax-2-5-high__django__django-14725", "executed": [{"cfg": ["u01", "u02", "u03", "u04", "u06", "u07", "u08"], "outcome": "goal_fail", "sec": 0.76}, {"cfg": ["u01", "u02", "u03", "u04", "u05", "u06", "u08"], "outcome": "goal_fail", "sec": 0.84}]}

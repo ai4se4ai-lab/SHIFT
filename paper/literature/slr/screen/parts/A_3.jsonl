@@ -1,0 +1,360 @@
+{"id": "R0fa6b7c7ad", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Learning-architecture/memory paper with no code changes or patches.", "screener": "A"}
+{"id": "Rcbab44f61b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Decentralized inference-time computation framework, not about code changes.", "screener": "A"}
+{"id": "R707b3f5954", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Identifies verbosity in LLM APR patches and refines patches toward concise correct edits.", "screener": "A"}
+{"id": "R54bccd389d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Study of open source co-opetition among companies, not patch content.", "screener": "A"}
+{"id": "R44c8959e76", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Commit history slicing is on-topic, but it is a pre-2024 arXiv record with no peer-reviewed venue listed.", "screener": "A"}
+{"id": "R3e9ed398f1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Neuron-level slicing of DNN models, not source code changes.", "screener": "A"}
+{"id": "Rab4a1573b7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Network slicing for 6G, off-topic.", "screener": "A"}
+{"id": "Rf5491ab79a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Conceptual agent operating system architecture, not about code changes.", "screener": "A"}
+{"id": "R72a6a46b6a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Formal language learning theory, off-topic.", "screener": "A"}
+{"id": "Rde7c913f0f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "General program slicing survey not about code changes; pre-2024 arXiv.", "screener": "A"}
+{"id": "R3a3224c9f3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Malicious repository detection via slicing of whole code, not analysis of code changes.", "screener": "A"}
+{"id": "Rd3271b5b87", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Accessibility bug report generation, not about patches.", "screener": "A"}
+{"id": "R3909bdc170", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Minimal changes in abstract-domain formulas, not code patches; pre-2024 arXiv.", "screener": "A"}
+{"id": "Rc6980c1b4b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multilingual code search, not code changes.", "screener": "A"}
+{"id": "Rcbc13bcdd7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multimodal decision models, off-topic.", "screener": "A"}
+{"id": "R25f8b18863", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark of test-generation quality for discriminating patches; characterizes tests rather than patch content.", "screener": "A"}
+{"id": "R4f2459d4a8", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark generation for repository-level tasks without patch content analysis.", "screener": "A"}
+{"id": "Rf0305b9b42", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agent technique using runtime diagnosis, evaluated by resolution.", "screener": "A"}
+{"id": "R79f50a39bd", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Characterizes tangled refactorings in coding-agent patches and mitigates them, an edit-level content analysis.", "screener": "A"}
+{"id": "R9eabb365c4", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies when agents stop relative to first correct patch; process timing, not patch content.", "screener": "A"}
+{"id": "R58d5728ea6", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Augments tests to expose erroneous SWE-bench agent patches, characterizing correctness beyond original tests.", "screener": "A"}
+{"id": "R8e74944e81", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Impact analysis to reduce regressions introduced by agent patches; reports regression behavior beyond resolution rate.", "screener": "A"}
+{"id": "R6514dcb742", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Profiler-guided agent for code optimization; technique with benchmark results.", "screener": "A"}
+{"id": "Rd80ab81919", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Evaluates whether functionally correct agent patches comply with repository policies, a content characterization beyond tests.", "screener": "A"}
+{"id": "Rc452eebb09", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Shows test-passing agent patches violate review constraints, characterizing patch content beyond tests.", "screener": "A"}
+{"id": "R86d0562670", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Execution-guided agent for issue resolution, reports resolution.", "screener": "A"}
+{"id": "R46f2f50559", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Refactoring benchmark for agents without patch-level content analysis.", "screener": "A"}
+{"id": "R3044467263", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Edit-stage decomposition of agent trajectories against reference patches, analyzing edit quality of incorrect patches.", "screener": "A"}
+{"id": "R0c5270422f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark cleanup/hardening; no edit-level patch characterization evident.", "screener": "A"}
+{"id": "Rac4a3ce440", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies LLM-judge errors across agent versions, not patch content.", "screener": "A"}
+{"id": "R3a45daf224", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Fuses candidate patches at the edit-atom level, retaining supported edits and pruning unsupported parts.", "screener": "A"}
+{"id": "R60e7ab47fa", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Environment-free verifier for training agents; not about patch parts or content characterization.", "screener": "A"}
+{"id": "R4f162df6d4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Scaffold enforcing code reasoning, evaluated on resolution.", "screener": "A"}
+{"id": "Rec8cc8427e", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark of agents in shared workspaces; no patch-content analysis.", "screener": "A"}
+{"id": "R4ff153ff13", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Shows agent patches can pass tests yet be vulnerable; correctness beyond tests of agent patches.", "screener": "A"}
+{"id": "R45b69e59bf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repository knowledge acquisition for issue resolution, resolution-rate evaluation.", "screener": "A"}
+{"id": "R3c19105d13", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Adversarial test/patch refinement technique evaluated on resolution.", "screener": "A"}
+{"id": "R3035fe3a26", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Trajectory scoring for fine-tuning data selection, not patch content.", "screener": "A"}
+{"id": "R62f2667b91", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Measures how often wrong patches that differ behaviorally from gold pass tests in code RL environments.", "screener": "A"}
+{"id": "R655bdbe485", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Empirical study of runtime performance of test-passing agent patches, characterizing patches beyond tests.", "screener": "A"}
+{"id": "R52e1db4234", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Retrieval agent for localization, evaluated on agent efficiency/resolution.", "screener": "A"}
+{"id": "R7660feed85", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Structured AST action space for code agents; repair technique evaluation.", "screener": "A"}
+{"id": "Rcbd1da1593", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Tuning repository guidance files for agents; resolution-focused.", "screener": "A"}
+{"id": "R28582d25c9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Codebase navigation agent, resolution-focused.", "screener": "A"}
+{"id": "Re6544e6755", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Execution-free rubric scoring of agent diffs against task requirements; patch-level evaluation beyond tests.", "screener": "A"}
+{"id": "R17b252c3a5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Patch verification framework inside an agent pipeline, evaluated on resolution.", "screener": "A"}
+{"id": "R3f9e35c763", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "New issue-resolution benchmark for Pony without edit-level patch characterization.", "screener": "A"}
+{"id": "R097c1c3d36", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Traces defects of incorrect agent patches back to faulty reasoning claims; patch correctness analysis.", "screener": "A"}
+{"id": "Re7d682c667", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Test augmentation exposing plausible but semantically incorrect agent patches on SWE-bench.", "screener": "A"}
+{"id": "R0fe66aa4dd", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Dynamic benchmark construction; no patch-content analysis.", "screener": "A"}
+{"id": "R67c12ca12d", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Empirical study of root causes in failed patches from seven LLM agents.", "screener": "A"}
+{"id": "R40deb00488", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Detects overspecified benchmark tests; characterizes tests, not patches.", "screener": "A"}
+{"id": "R3f6e5a7eac", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Steering technique for agents, resolution evaluation.", "screener": "A"}
+{"id": "Ra86b7da668", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Uses historical PRs to guide agents; resolution evaluation.", "screener": "A"}
+{"id": "R94056e3f28", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Analyzes whether patch changes after self-tests pass repair or break the patch; possible residual-change analysis.", "screener": "A"}
+{"id": "Rb526507310", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Evaluates design-constraint compliance of LLM issue-resolution patches beyond pass rate.", "screener": "A"}
+{"id": "R4fb39f10f5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "General benchmark for SE agents.", "screener": "A"}
+{"id": "R6971cb50b4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Execution layer preventing premature edits, agent technique.", "screener": "A"}
+{"id": "Rb8c9682b63", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Re-execution of grading configurations, evaluation infrastructure not patch content.", "screener": "A"}
+{"id": "R79d7b171a3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repository views to guide agents, resolution-focused.", "screener": "A"}
+{"id": "R30b9dd2267", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Attributes each block of agent patches to determine unneeded edits (over-editing).", "screener": "A"}
+{"id": "Ra35cd518fa", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark introduction without patch content characterization.", "screener": "A"}
+{"id": "R706b193261", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Exploratory study of rendered-code input for agents; resolution-focused.", "screener": "A"}
+{"id": "R10c6c37f42", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Token reduction cost evaluation, not code changes.", "screener": "A"}
+{"id": "Rf411037ca7", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Manually analyzes SWE-bench patches finding solution leakage and weak-test passing incorrect patches.", "screener": "A"}
+{"id": "Rbd3991aa9c", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "LLM critics predict executability of editing locations of agent patches, an edit-level evaluation.", "screener": "A"}
+{"id": "R3c283714f5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Evaluates explanations of agent patches, not the patches themselves.", "screener": "A"}
+{"id": "Rdd751d3847", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark of realistic user requests.", "screener": "A"}
+{"id": "R5d22cbdac7", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Large-scale study of security risks in LLM and agent patches on SWE-bench.", "screener": "A"}
+{"id": "R5198ea45a0", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Studies AI reviewers on plausible-but-wrong agent patches; correctness beyond tests.", "screener": "A"}
+{"id": "R7ef205a319", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Audits reward-label quality of training tasks, not patch content.", "screener": "A"}
+{"id": "R0c13c99047", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Test-time scaling technique for agents.", "screener": "A"}
+{"id": "Rd0ccbe6e04", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Studies misalignment between PR patches and issues in benchmarks, touching relevance of change content to the concern.", "screener": "A"}
+{"id": "R83e313236f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Issue localization cost study.", "screener": "A"}
+{"id": "R1ff241cc68", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agent behavior position/technique, resolution-oriented.", "screener": "A"}
+{"id": "Ref7273475a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-agent scaffolding for issue resolution.", "screener": "A"}
+{"id": "Rf90eeaf5a6", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Shows one in five solved agent patches are semantically incorrect via strengthened tests.", "screener": "A"}
+{"id": "Rd1edd95747", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Patching agent with resolution results.", "screener": "A"}
+{"id": "Rbf718ee206", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies the value of agent-written tests, not patch content.", "screener": "A"}
+{"id": "R3fd7081faa", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Using existing tests to improve issue resolution.", "screener": "A"}
+{"id": "Rec0267dedf", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Task difficulty characterization rather than produced patch content.", "screener": "A"}
+{"id": "R6f6d16c0ef", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Critic training technique for coding agents.", "screener": "A"}
+{"id": "R2d68648faa", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Test-driven agentic workflow, resolution evaluation.", "screener": "A"}
+{"id": "Rd5e8e9a41a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Test-based patch selection for ensembles, resolution evaluation.", "screener": "A"}
+{"id": "Rdffceb81c5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Test-time compute scaling for SE agents.", "screener": "A"}
+{"id": "R667d864894", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repair strategy exploration for agents.", "screener": "A"}
+{"id": "R528e8a33a1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Unified SE agent, benchmark results.", "screener": "A"}
+{"id": "Rda010fe273", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies context needed by agents, not patch content.", "screener": "A"}
+{"id": "R00e0eb58ec", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Early termination for cost efficiency.", "screener": "A"}
+{"id": "R2879415c22", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multimodal APR technique.", "screener": "A"}
+{"id": "Re7db1b998c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Online monitoring/steering technique for agents.", "screener": "A"}
+{"id": "R2a724d21a7", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Characterizes plausible-looking but wrong agent patches (silent semantic failures) and needless edits on fixed bugs.", "screener": "A"}
+{"id": "R9ca4b59ee3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-agent debate repair technique.", "screener": "A"}
+{"id": "R0646f003e4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Intent extraction for agent repair, resolution-focused.", "screener": "A"}
+{"id": "Ra6375be7cc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Code/test coevolution repair technique.", "screener": "A"}
+{"id": "R6dad55fb31", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Training models on program-state reasoning.", "screener": "A"}
+{"id": "Rba6154ca05", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Patch refinement technique evaluated on resolution.", "screener": "A"}
+{"id": "Rc241f697bc", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Manual semantic-equivalence analysis of agent patches versus ground truth at Google.", "screener": "A"}
+{"id": "Rc52036c54d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agentless repair pipeline with benchmark results.", "screener": "A"}
+{"id": "Rc4e93be2c1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Trajectory structure diagnostics, not patch content.", "screener": "A"}
+{"id": "R7cdfeb5de9", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Audits edit-induced propagation omissions in agent patches undetected by task tests.", "screener": "A"}
+{"id": "Rd9184d4558", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Evidence-construction framework for agents answering patch acceptance/fault localization; not change-part analysis.", "screener": "A"}
+{"id": "R2e0cd4f1a7", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Analyzes patch patterns and code quality of agent-generated patches on GitHub issues.", "screener": "A"}
+{"id": "R0f03f76263", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Context selection for agents.", "screener": "A"}
+{"id": "Rdb75267ae1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Language agent state-binding evaluation, not code changes.", "screener": "A"}
+{"id": "Re24e835664", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Live benchmark construction.", "screener": "A"}
+{"id": "R4c785400f1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Open-weight repair agent.", "screener": "A"}
+{"id": "R14a791b459", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Training recipe for SWE agents.", "screener": "A"}
+{"id": "R3ef9ebdfbf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Bug-fixing agent.", "screener": "A"}
+{"id": "R5d60564d05", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repository-exploration agent.", "screener": "A"}
+{"id": "Rc306f4f293", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Code representation workflows for agents.", "screener": "A"}
+{"id": "R23c930d8a5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Patch-reasoning supervision for training agents.", "screener": "A"}
+{"id": "Rd730d927e7", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "LLVM issue-resolution benchmark.", "screener": "A"}
+{"id": "Racd39ce539", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Architectural reasoning labeling for training code LLMs.", "screener": "A"}
+{"id": "R50a0ac6182", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Robot software issue dataset.", "screener": "A"}
+{"id": "Rbcf245ed19", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Distillation recipe for agents.", "screener": "A"}
+{"id": "R64b04e6d47", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Empirical study of APR agents finding verbose, overfitted test-passing patches.", "screener": "A"}
+{"id": "R3c73c43018", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Multi-agent bug detection in code samples; no change-part analysis.", "screener": "A"}
+{"id": "Rf766e40058", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark with machine-checked proofs.", "screener": "A"}
+{"id": "R04fb25a066", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Self-play RL for agents.", "screener": "A"}
+{"id": "R107da99b83", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Multilingual issue-resolution benchmark without patch-content analysis.", "screener": "A"}
+{"id": "R28a9226a27", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmarking suite for tool-using agents, not patch content.", "screener": "A"}
+{"id": "R1de79e9bfe", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Rubric verifiers used for RL/test-time scaling of SWE agents, resolution-oriented.", "screener": "A"}
+{"id": "Ra7204f9bdd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Planning and memory for issue-resolution agents.", "screener": "A"}
+{"id": "Reabb72845f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "RL training method for SWE agents.", "screener": "A"}
+{"id": "R4d8d28b118", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Long-context bug-fixing evaluation focused on success rates.", "screener": "A"}
+{"id": "R614ea0bd31", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Issue localization agent framework.", "screener": "A"}
+{"id": "R2231f75072", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Program equivalence assessment, not analysis of parts of a code change.", "screener": "A"}
+{"id": "R6e9faab409", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Semantics-aware repair agent with resolution results.", "screener": "A"}
+{"id": "Rc1249913ee", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies execution behavior and cost of repair agents, not patch content.", "screener": "A"}
+{"id": "Ra7192e843a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Process supervision for training SWE agents.", "screener": "A"}
+{"id": "Rafa4565f2e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-agent repair framework.", "screener": "A"}
+{"id": "Re0bedacd73", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Predicting post-training agent performance from base models.", "screener": "A"}
+{"id": "Rb174075dd0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Synthetic bug-fix training data for repair models.", "screener": "A"}
+{"id": "R2ff67088b4", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Empirical study of whether adversarial issues make APR agents produce correct-but-insecure patches; patch security beyond tests.", "screener": "A"}
+{"id": "R6383640063", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Training/inference scaling for SWE agents.", "screener": "A"}
+{"id": "R1ff2b0ee7b", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Studies non-functional quality of agent-generated patches across model generations.", "screener": "A"}
+{"id": "R8a4b19885d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Security-aware repair benchmark for MPC software; benchmark construction.", "screener": "A"}
+{"id": "Rfd08b05533", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies bug-report quality for agents, not patch content.", "screener": "A"}
+{"id": "Ra413b02384", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Symbolic explanations for agent outputs, not patch-part analysis.", "screener": "A"}
+{"id": "Re284eee91e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agent harness optimization, not code changes.", "screener": "A"}
+{"id": "Rae9813ae00", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "AutoCodeRover repair agent with resolution results.", "screener": "A"}
+{"id": "R0c24fa55c8", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Hardware-engineering agent benchmark.", "screener": "A"}
+{"id": "R9ad681a2d2", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Execution primitive for reliable code-generation agents.", "screener": "A"}
+{"id": "Rfadf1a9bf3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Requirement-driven issue-resolution agent.", "screener": "A"}
+{"id": "Rbac4c22cae", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Bug injection for ML engineering benchmarks.", "screener": "A"}
+{"id": "Re1213ee2fb", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Process-centric analysis of agent trajectories, not patch content.", "screener": "A"}
+{"id": "Rb45b81dd80", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "General LLM post-training method.", "screener": "A"}
+{"id": "Rc88e3ef4f5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Evolving agent harnesses, not code changes.", "screener": "A"}
+{"id": "R9b9de26977", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Vulnerability repair agent with memory.", "screener": "A"}
+{"id": "R7d63ee9dd5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Fault localization usefulness for repair agents, success-rate oriented.", "screener": "A"}
+{"id": "R70013cad2c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Bug report information for repair agents.", "screener": "A"}
+{"id": "Rccdc6dffd8", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Self-improving harnesses, not code changes.", "screener": "A"}
+{"id": "R5463fa13bf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "MoE routing analysis.", "screener": "A"}
+{"id": "R6b1c016fbf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Formal model of agent-harness composition.", "screener": "A"}
+{"id": "R6fb6950dce", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Bug report refinement for APR agents.", "screener": "A"}
+{"id": "R6a51f5e85a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "C++ issue-resolution agent.", "screener": "A"}
+{"id": "Rb748bd0d6d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Framework for self-improving agent harnesses.", "screener": "A"}
+{"id": "R36d1a1688d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Graph toolset for repair and fault localization.", "screener": "A"}
+{"id": "R33add7f77b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Model routing evaluation in agents.", "screener": "A"}
+{"id": "Red37cfdd3b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Test generation for patch overfitting, 2017 arXiv record.", "screener": "A"}
+{"id": "R7acab7995d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2", "I3"], "reason": "Conversational LLM APR with fix counts; 2023 arXiv.", "screener": "A"}
+{"id": "R7889d20dba", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Trace-guided debate APR technique.", "screener": "A"}
+{"id": "R9b10563f66", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Reliability of patch correctness assessment, 2018 arXiv record.", "screener": "A"}
+{"id": "R5709aa80be", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Repair assistance technique, 2018 arXiv record.", "screener": "A"}
+{"id": "Ra12c4e88b3", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch prioritization against overfitting, 2020 arXiv record.", "screener": "A"}
+{"id": "R1d54ed4674", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch validation, 2019 arXiv record.", "screener": "A"}
+{"id": "R9ccaadb1b6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Round-trip translation APR reporting repair results.", "screener": "A"}
+{"id": "R0688512e7f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Automated vs manual repair study, 2022 arXiv record.", "screener": "A"}
+{"id": "R91b086feeb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Artifact integration for LLM APR.", "screener": "A"}
+{"id": "R6257605041", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch correctness prediction, 2023 arXiv record.", "screener": "A"}
+{"id": "R24feeda981", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Evidence framework and audit of patch-correctness claims across APR and coding agents.", "screener": "A"}
+{"id": "R6ac07e640a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Sensitive-information-exposure repair benchmark.", "screener": "A"}
+{"id": "R352347b783", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "PHP bug dataset for APR.", "screener": "A"}
+{"id": "Rc7519529c9", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Test-based patch clustering, 2022 arXiv record.", "screener": "A"}
+{"id": "Rb47779a05d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "APR efficiency assessment, 2020 arXiv record.", "screener": "A"}
+{"id": "Rea234a8466", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Ranks plausible APR patches by similarity to historic fixes to separate correct from overfitting patches.", "screener": "A"}
+{"id": "R7d8488278f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Bug-property-guided mitigation technique.", "screener": "A"}
+{"id": "Rdae9951ecd", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch correctness identification, 2017 arXiv record.", "screener": "A"}
+{"id": "R25a3d90a1c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2", "I3"], "reason": "Bug-report-driven repair, 2019 arXiv.", "screener": "A"}
+{"id": "Rac25201257", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "LLM mutators for Simulink model repair.", "screener": "A"}
+{"id": "R03a730f415", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Expected-path APR technique.", "screener": "A"}
+{"id": "Rcbb393a8c4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Contrastive test pairs for conversational APR.", "screener": "A"}
+{"id": "R156b7eb891", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Explainable debugging, 2023 arXiv record.", "screener": "A"}
+{"id": "Rc1cc1c3846", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Evidence-based correctness assessment of APR patches against historical validated patches.", "screener": "A"}
+{"id": "R006e5b5fd5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Machine vs developer patch comparison is on-topic, but 2019 arXiv record.", "screener": "A"}
+{"id": "R95c7045363", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Plausible patch exploration, 2021 arXiv record.", "screener": "A"}
+{"id": "Rae3220a9d1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Entropy to improve APR stages.", "screener": "A"}
+{"id": "Rd6f8ef09ac", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2", "I3"], "reason": "LLM APR study, 2022 arXiv.", "screener": "A"}
+{"id": "Rb9aa85341d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Iterative APR with instruction-tuned models.", "screener": "A"}
+{"id": "R6df7692af4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3", "I3"], "reason": "Survey, not primary study; 2023 arXiv.", "screener": "A"}
+{"id": "R340b8f24de", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Runtime comparison of plausible patches to help validate correctness beyond tests.", "screener": "A"}
+{"id": "Ra9a3ba743e", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Fix pattern mining, 2018 arXiv record.", "screener": "A"}
+{"id": "R386cd1080c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Failure explanation evaluation, not code changes.", "screener": "A"}
+{"id": "Re4a36edec1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Kernel crash-resolution benchmark.", "screener": "A"}
+{"id": "R8f9e7822f6", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Zero-shot patch correctness assessment, 2023 arXiv record.", "screener": "A"}
+{"id": "Rbb8ff7caa9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Maintenance theory vs practice; 2021 arXiv.", "screener": "A"}
+{"id": "R61a74d641c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Change impact prediction, 2015 arXiv record.", "screener": "A"}
+{"id": "R78e2773a62", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "DNS configuration, off-topic.", "screener": "A"}
+{"id": "Rd0ebd510c9", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "LLM-augmented change impact analysis of code changes in commits.", "screener": "A"}
+{"id": "R0e10a9e54a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Pipeline for constructing issue-resolution datasets.", "screener": "A"}
+{"id": "Rb870c68f25", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "File-level bug localization technique.", "screener": "A"}
+{"id": "R55b572c1dd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Vulnerability issue-resolution agent.", "screener": "A"}
+{"id": "R068714cd53", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Process-level assessment of trajectories (lucky passes), not patch content.", "screener": "A"}
+{"id": "R2a425beac4", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "MLOps benchmark for agents.", "screener": "A"}
+{"id": "Rdc0d949e11", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Verifies LLM-generated IaC repairs including regression safety and patch minimality.", "screener": "A"}
+{"id": "Rc29d61006c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Extracting concise bug-fixing patches is on-topic, but the record is a 2021 arXiv preprint with no peer-reviewed venue listed.", "screener": "A"}
+{"id": "R254a07d22e", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Studies over-editing and minimality of LLM code edits.", "screener": "A"}
+{"id": "R9d93e55a87", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agentic detection/refactoring of workflow smells.", "screener": "A"}
+{"id": "R0256f8e3ba", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Diffusion LMs for agent planning; patch in planning sense.", "screener": "A"}
+{"id": "R7f76175a0e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2", "I3"], "reason": "Dockerfile smell repair tool; pre-2024 arXiv.", "screener": "A"}
+{"id": "R38442ae5ba", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Neuron-level model repair, not code patches; pre-2024 arXiv.", "screener": "A"}
+{"id": "Ra65296fdc4", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Audits passing agent trajectories for unearned passes and reward hacking; process-level, not patch content.", "screener": "A"}
+{"id": "R343e0fa589", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Static vulnerability repair agent.", "screener": "A"}
+{"id": "R11a5b05da8", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Predicts which parts of LLM-generated code are edited in minimal intent-aligning patches.", "screener": "A"}
+{"id": "Rfccb7fb439", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multilingual code generation, not code changes.", "screener": "A"}
+{"id": "Rae608987d1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Vision-language models, off-topic.", "screener": "A"}
+{"id": "R14fb285695", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Ecology/physics patch size, off-topic.", "screener": "A"}
+{"id": "R9d51d9a073", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Metapopulation ecology, off-topic.", "screener": "A"}
+{"id": "R871ce8d83e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Random search in patchy media, off-topic.", "screener": "A"}
+{"id": "R379c1d4771", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "3D-LLM relations, off-topic.", "screener": "A"}
+{"id": "R7be8e5ac01", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Visual representations, off-topic.", "screener": "A"}
+{"id": "R377f685636", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Security workarounds; 2017 arXiv record without peer-reviewed venue.", "screener": "A"}
+{"id": "R05c4461c51", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "APR empirical study on QuixBugs with patch correctness, but 2018 arXiv record.", "screener": "A"}
+{"id": "Rdc0620ba25", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Overfitting patch classification is on-topic but 2019 arXiv record.", "screener": "A"}
+{"id": "Re369126e84", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Empirical study of code representations for automated patch correctness assessment of APR patches.", "screener": "A"}
+{"id": "Rfa03bf63cc", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch correctness assessment technique for overfitting APR patches.", "screener": "A"}
+{"id": "R9ba5dc35cc", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch correctness assessment, but 2023 arXiv record.", "screener": "A"}
+{"id": "R61fe751db0", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Reasoning-LLM static patch correctness assessment of APR patches.", "screener": "A"}
+{"id": "Rd29c2fa186", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch-correctness dataset, but 2022 arXiv record.", "screener": "A"}
+{"id": "R9d6be9c3a7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Generalizability of LLM APR measured by fix rates.", "screener": "A"}
+{"id": "Rbfa8a8878a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Vulnerability repair technique.", "screener": "A"}
+{"id": "Ra8c8ad8159", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Fine-tuning for minimal-edit repair addressing over-editing in LLM patches.", "screener": "A"}
+{"id": "R71731f3ba6", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Code-removal patches in APR is on-topic, but 2020 arXiv record.", "screener": "A"}
+{"id": "Ref1c1b56d9", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Template-based repair; 2017 arXiv record.", "screener": "A"}
+{"id": "R276226c77c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Cost-efficient LLM APR tool.", "screener": "A"}
+{"id": "R8684898e2d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Patch correctness prediction, 2022 arXiv record.", "screener": "A"}
+{"id": "Rbd0a42292b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Code-change representations for patch correctness, 2020 arXiv record.", "screener": "A"}
+{"id": "R4b6c2844ec", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Benchmarking patch overfitting detection on realistic APR patch distributions.", "screener": "A"}
+{"id": "R929ed7e5a3", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch semantic graph for automated patch correctness assessment.", "screener": "A"}
+{"id": "Rd16be101e7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Requirement-level change impact analysis, not source code changes.", "screener": "A"}
+{"id": "Rcb33555ff9", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I3"], "reason": "Practitioner study of microservice API evolution; pre-2024 arXiv.", "screener": "A"}
+{"id": "R3f5d4bead9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Architecture-level CIA for requirements changes; 2016 arXiv.", "screener": "A"}
+{"id": "Rdfd91a49b7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Engineering design parameter ontology, not code changes.", "screener": "A"}
+{"id": "R671816e18f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Vision for architectural knowledge management.", "screener": "A"}
+{"id": "R7af00ae273", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Semantic merge conflict dependency analysis of changes, but 2015 arXiv record.", "screener": "A"}
+{"id": "Rd20391da9d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Practitioner CIA study, 2016 arXiv record.", "screener": "A"}
+{"id": "R993aa26182", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Change-based regression test selection, 2016 arXiv record.", "screener": "A"}
+{"id": "Rcf56b2b5da", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Behavioral comparison of software changes, 2022 arXiv record.", "screener": "A"}
+{"id": "R927c5cce44", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Position on change impact in microservice evolution without a technique deciding change parts.", "screener": "A"}
+{"id": "R57b7afba5b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Interview study on CIA information seeking, 2017 arXiv.", "screener": "A"}
+{"id": "R4e8e199b67", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Semantic CIA separating refactoring parts of changes is on-topic, but 2016 arXiv record.", "screener": "A"}
+{"id": "R548e759adc", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Change-focused GUI testing, 2020 arXiv record.", "screener": "A"}
+{"id": "R0f86af68e9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Requirements-driven slicing of Simulink models, not code changes.", "screener": "A"}
+{"id": "R2052974626", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Test reliability for dependency updates, 2021 arXiv record.", "screener": "A"}
+{"id": "R361fb4665d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Model-driven engineering with multi-agent LLMs.", "screener": "A"}
+{"id": "Rc6fc6d1a0b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Clone detection for co-change candidates, 2022 arXiv record.", "screener": "A"}
+{"id": "R45aea79049", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Requirements traceability link recovery.", "screener": "A"}
+{"id": "R7e1b5d5d32", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Assurance cases for safety-critical systems.", "screener": "A"}
+{"id": "Reb89c8d8cd", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Ranks files impacted by a change for change impact analysis; unclear whether code-level changes.", "screener": "A"}
+{"id": "R9b18871121", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Predicts which downstream components a coding agent's code change will break (blast set).", "screener": "A"}
+{"id": "R7ff3253ad8", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Radar altimeter redesign, off-topic.", "screener": "A"}
+{"id": "R75eef75d12", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Enterprise architecture-as-code governance, not patch analysis.", "screener": "A"}
+{"id": "R3bd03d040d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Network model synthesis, not code changes.", "screener": "A"}
+{"id": "Rb9a60fc6ae", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Change-aware testing using change-impact analysis and differential pre/post-change behavior.", "screener": "A"}
+{"id": "Re6213c4d63", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Driving lane change model, off-topic.", "screener": "A"}
+{"id": "R54781c816a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Vision paper on cross-artifact impact analysis without evaluation.", "screener": "A"}
+{"id": "Reaa1e6cfd4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Requirement-to-code traceability, not code changes.", "screener": "A"}
+{"id": "R1b43919081", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Empirical study of plausible-but-incorrect SWE-bench patches using PatchDiff against ground truth.", "screener": "A"}
+{"id": "R3e465088f0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Fine-tuning data for issue resolution.", "screener": "A"}
+{"id": "R4c26506ae0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Component-specific patching models.", "screener": "A"}
+{"id": "Rd1aac94cc0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Memory-augmented repository-level repair.", "screener": "A"}
+{"id": "Rca23bb9f8a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repair plans from historical patches.", "screener": "A"}
+{"id": "R21fdba2581", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Search-based LLM patch generation.", "screener": "A"}
+{"id": "R63ad7b42b7", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Attention analysis on bug reports, not patch content.", "screener": "A"}
+{"id": "R0ccfb8b598", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Co-generated tests and fixes hardening technique.", "screener": "A"}
+{"id": "Rb0c169436a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repair workflow externalizing traces.", "screener": "A"}
+{"id": "R82a03ca248", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Inference-time amplification of reasoning models.", "screener": "A"}
+{"id": "Rcac9da5ec7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Post-localization levers in RAG-APR, repair-rate oriented.", "screener": "A"}
+{"id": "R31f1a81f60", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Manual root-cause analysis of failed LLM issue-resolution attempts versus developer practice.", "screener": "A"}
+{"id": "Rd6065e623e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "LLM reasoning harness, not code changes.", "screener": "A"}
+{"id": "R999b9428be", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test case reduction, not analysis of code change parts.", "screener": "A"}
+{"id": "Rc0f4cb9134", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test case reduction algorithm.", "screener": "A"}
+{"id": "R8833ae3405", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Test case reduction for product lines; no abstract.", "screener": "A"}
+{"id": "R33d8f5552c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Delta debugging for DL robustness, not code changes.", "screener": "A"}
+{"id": "R1364663de0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E4", "E3"], "reason": "Estonian-language thesis without abstract.", "screener": "A"}
+{"id": "R3b87cb79a9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test suite reduction in CI via ILP.", "screener": "A"}
+{"id": "R0f357086af", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Economics essays, off-topic.", "screener": "A"}
+{"id": "R0676e1e1d9", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Locates functions affected by control-flow modifications between versions (change impact).", "screener": "A"}
+{"id": "R471b88e79a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Bug report information extraction.", "screener": "A"}
+{"id": "Rcc0cf6527a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "LLM APR technique with bug-related fact reasoning.", "screener": "A"}
+{"id": "R3ee9189e69", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Tools for generated failing tests.", "screener": "A"}
+{"id": "R84a98d4320", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Program minimization preserving errors, not code changes (thesis).", "screener": "A"}
+{"id": "Rba314af234", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medicine, off-topic.", "screener": "A"}
+{"id": "Red58c6ee7b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Software artifact for Kubernetes allocator testing.", "screener": "A"}
+{"id": "R4259b30847", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Anonymous artifact record for a fault-localization tool, not a paper.", "screener": "A"}
+{"id": "R09184e2c09", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test case subset selection.", "screener": "A"}
+{"id": "Rcfeaf5fe86", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Animal nutrition, off-topic.", "screener": "A"}
+{"id": "R9f44a00f4e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test optimization and prioritization.", "screener": "A"}
+{"id": "R7a10bbc525", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Test case minimization comparison.", "screener": "A"}
+{"id": "R3b028ed201", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Flaky test search, not change parts.", "screener": "A"}
+{"id": "Ra4eda7f10c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "MC/DC coverage test reduction.", "screener": "A"}
+{"id": "Rdc36bf1ec0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Wireless body area networks.", "screener": "A"}
+{"id": "R36ca9e8804", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Earth dam design.", "screener": "A"}
+{"id": "R7d611f8ea9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Neuroscience.", "screener": "A"}
+{"id": "R08e09414c2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Dental health study, not in English.", "screener": "A"}
+{"id": "R022ab458a0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Racial profiling study in Dutch.", "screener": "A"}
+{"id": "R40d145a964", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "DL robustness artifact.", "screener": "A"}
+{"id": "R5ab596c364", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Catalysis chemistry, Turkish.", "screener": "A"}
+{"id": "Raad630d300", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Accounting study.", "screener": "A"}
+{"id": "R4c045d62d6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Labor economics.", "screener": "A"}
+{"id": "R545705dfdd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Birth weight statistics.", "screener": "A"}
+{"id": "Rb74cd0cb8a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Piezoelectric mechanics.", "screener": "A"}
+{"id": "R03cec728fc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cardiology.", "screener": "A"}
+{"id": "R6ea61503b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agronomy.", "screener": "A"}
+{"id": "Rd041e062a5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Earthquake engineering.", "screener": "A"}
+{"id": "Rdcc0cd012b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Fluid simulation.", "screener": "A"}
+{"id": "R833b02c38e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant breeding.", "screener": "A"}
+{"id": "R3974176928", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Psychiatry.", "screener": "A"}
+{"id": "R04dc85361c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Food technology.", "screener": "A"}
+{"id": "R14a5e3e64f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant pathology.", "screener": "A"}
+{"id": "R1518a843c4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Neuroscience.", "screener": "A"}
+{"id": "R97db794e8f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Psychiatry genetics.", "screener": "A"}
+{"id": "Re79dd635aa", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Silkworm breeding.", "screener": "A"}
+{"id": "R31edbc346b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medicine.", "screener": "A"}
+{"id": "Rd329a3576e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Pediatrics.", "screener": "A"}
+{"id": "R16966a1b24", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agricultural land use.", "screener": "A"}
+{"id": "R83336c4f23", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Neurosurgery.", "screener": "A"}
+{"id": "R0825144056", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Medical letter to editor.", "screener": "A"}
+{"id": "Rcac809669e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Pharmacology.", "screener": "A"}
+{"id": "Raec4b92e31", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climate geoengineering.", "screener": "A"}
+{"id": "R251979bf18", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Stem cell biology.", "screener": "A"}
+{"id": "Rb1a01c4d49", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Editorial, off-topic.", "screener": "A"}
+{"id": "R65238d1256", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Rice breeding.", "screener": "A"}
+{"id": "R10ccef7286", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Loan pricing, Russian.", "screener": "A"}
+{"id": "Ra9e8ed2696", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Wetland ecology.", "screener": "A"}
+{"id": "Rfd64d7a818", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Sports science.", "screener": "A"}
+{"id": "Ra2b48e6e18", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Chemistry, Slovenian.", "screener": "A"}
+{"id": "Re74f6cab99", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Emergency medicine.", "screener": "A"}
+{"id": "R9832289818", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Materials science.", "screener": "A"}
+{"id": "R8091d0692c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Orthopaedics.", "screener": "A"}
+{"id": "Rf4eebdb710", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cardiology.", "screener": "A"}
+{"id": "Rf289360741", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Cancer research abstract.", "screener": "A"}
+{"id": "Rd67448481e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Rheumatology abstract.", "screener": "A"}
+{"id": "R40a0586bf9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hepatology.", "screener": "A"}
+{"id": "R6b032df44e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Reproductive medicine.", "screener": "A"}
+{"id": "Rface16aa65", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Sexual medicine fMRI.", "screener": "A"}
+{"id": "Rf2fa263f39", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Weed science.", "screener": "A"}
+{"id": "R075b99629c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climatology.", "screener": "A"}
+{"id": "Rdb8a66af44", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Herbicide study.", "screener": "A"}
+{"id": "R698ed9aafb", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Untangles composite commits into concerns using structural and semantic information (TSE).", "screener": "A"}
+{"id": "Rbbb41f3076", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed atomic commit protocols, not code changes.", "screener": "A"}
+{"id": "R73c2261abd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Conformance profile for atomic commit-binding, off-topic.", "screener": "A"}
+{"id": "R606cbbf8b7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Atomic commit protocols for mobile transactions.", "screener": "A"}
+{"id": "R16aff840b1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Non-blocking atomic commit in distributed computing.", "screener": "A"}
+{"id": "R013440433a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transactional container library.", "screener": "A"}
+{"id": "R576918fddb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed database commit protocols.", "screener": "A"}
+{"id": "R0b9932a3c1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Political science chapter.", "screener": "A"}
+{"id": "Rb87a807bb1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "GitHub-as-CDN library, not code change analysis.", "screener": "A"}
+{"id": "Rec1c97ec00", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Computing primitive for irreversible execution.", "screener": "A"}

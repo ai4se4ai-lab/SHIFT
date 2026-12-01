@@ -1,0 +1,400 @@
+{"id": "R72e192e9de", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agricultural economics study on fruit fly losses; not about code changes.", "screener": "A"}
+{"id": "Rc23b47eac9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Urban road network and land use model; not software.", "screener": "A"}
+{"id": "R598de082fc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Animal science study on pigs; not software.", "screener": "A"}
+{"id": "R565127ed32", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Free-space optical communication; not about code changes.", "screener": "A"}
+{"id": "Rae3be360c1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Quantifies contribution of agent information signals (tests, locations) to task success, not of parts of patches or patch content.", "screener": "A"}
+{"id": "Rd5fe0d5db6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark for LLM performance optimization reporting success/gains without edit-level analysis of patch content.", "screener": "A"}
+{"id": "Rb861276cf4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Observability/fault detection for LLM agents; not about code changes.", "screener": "A"}
+{"id": "Reb12c1ef6c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E1"], "reason": "Zenodo non-peer-reviewed report on mechanistic interpretability of agent finish decisions, not patch content.", "screener": "A"}
+{"id": "Rf116e6e4bd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Ecology study on forest connectivity.", "screener": "A"}
+{"id": "R178ac5d32b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Debugs SMT proof instability by isolating quantifiers in queries, not parts of code changes.", "screener": "A"}
+{"id": "Rebd6105028", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Overfitting patch detection assesses APR patch correctness beyond tests; may fit I1 second clause.", "screener": "A"}
+{"id": "Re0a2f7462a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Studies APR tool runtime vs number of patches, not patch content or edit contribution.", "screener": "A"}
+{"id": "R6e79741b6f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Test selection from changes to EFSM models, not deciding relevance of parts of source code changes.", "screener": "A"}
+{"id": "Rc6af29218b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "General change impact analysis for maintenance; does not decide which parts of a change are needed or attributable.", "screener": "A"}
+{"id": "R405e34aa19", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Traceability for architecture change impact analysis; no code-change part analysis.", "screener": "A"}
+{"id": "Rbeaae3f357", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Requirements management for embedded systems; not about code changes.", "screener": "A"}
+{"id": "R1682bdb13b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Traceability link visualization; not about code change parts.", "screener": "A"}
+{"id": "R3fbb3c22eb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hydrology/climate study.", "screener": "A"}
+{"id": "R82c06ae816", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Delta debugging to extract critical changes of real-world bug-fixing commits; directly decides which change parts are needed.", "screener": "A"}
+{"id": "Rb20853537a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Reduces MLIR IR inputs and compiler passes for bug isolation; compiler input reduction, not code changes.", "screener": "A"}
+{"id": "R8ab313c527", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test case optimization via Q-learning; not about parts of code changes.", "screener": "A"}
+{"id": "R0d8a4ead76", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemistry (zeolite catalysis).", "screener": "A"}
+{"id": "R55dcf45636", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Oncology study.", "screener": "A"}
+{"id": "R4cc612473a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Forestry carbon sequestration.", "screener": "A"}
+{"id": "Rc1d2a3b934", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Entomology study.", "screener": "A"}
+{"id": "R8436883689", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agricultural insurance study.", "screener": "A"}
+{"id": "Rb31e658d2c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Ophthalmology study.", "screener": "A"}
+{"id": "Rbadb5e7248", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Clinical COVID-19 study.", "screener": "A"}
+{"id": "R0bcc834c0a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Atomic commit protocols in sensor networks; not source code changes.", "screener": "A"}
+{"id": "R941528870b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Identifies logical (co-change) dependencies among artifacts, not relevance of parts of a change.", "screener": "A"}
+{"id": "Ra1de36489e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transaction support for service migration in sensor networks.", "screener": "A"}
+{"id": "R9b2c2c39b5", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Evaluates LLMs detecting missing/tangled changes in PRs relative to issues, i.e., attribution of change content to a concern.", "screener": "A"}
+{"id": "R7c7bddc24f", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Semantic history slicing identifies the commits needed for a functionality, a minimal relevant subset of changes.", "screener": "A"}
+{"id": "Reca29b9129", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark for code agents reporting resolved rates and reasoning alignment, not edit-level patch content.", "screener": "A"}
+{"id": "R468a6887c3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agentic APR framework evaluated by repair success.", "screener": "A"}
+{"id": "Rb8cd52a051", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Repository localization technique for coding agents; no patch content analysis.", "screener": "A"}
+{"id": "R58db735358", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Sensor network coverage healing; 'patching' unrelated to code.", "screener": "A"}
+{"id": "Raeb9f108c8", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medical graphene patch.", "screener": "A"}
+{"id": "R31d95fcf53", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Nanoplate mechanics.", "screener": "A"}
+{"id": "Rf90330e00b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medical image classification.", "screener": "A"}
+{"id": "R9bada17764", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Multi-agent patch correctness assessment for APR patches beyond tests; may fit I1 second clause.", "screener": "A"}
+{"id": "R9cf1fd6b53", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Proposes ML-based APR technique evaluated by repair results without edit-level analysis.", "screener": "A"}
+{"id": "R3532652e47", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Empirical study of similarity-based correctness ranking of APR plausible patches; correctness beyond tests.", "screener": "A"}
+{"id": "Rac5f09e28f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change impact analysis for regression test selection; does not decide relevance of change parts per se.", "screener": "A"}
+{"id": "Rf033ec1d2f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test selection for composite services; not change-part analysis.", "screener": "A"}
+{"id": "R0391837d48", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climate change and food availability.", "screener": "A"}
+{"id": "Rc5472a82c1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climate impact on river basin.", "screener": "A"}
+{"id": "Rd1bbd09922", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemistry study.", "screener": "A"}
+{"id": "Rd9cc5ca71a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test generation for autonomic policies; not about code changes.", "screener": "A"}
+{"id": "R301b3c0f85", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change awareness/conflict prediction framework; does not determine needed or relevant parts of a change.", "screener": "A"}
+{"id": "R42b1b20ce7", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Requirements-architecture traceability for change management.", "screener": "A"}
+{"id": "R74851d200f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Predicts maintenance type and time with ML; not change-part analysis.", "screener": "A"}
+{"id": "R89a75cc6dc", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Requirements metamodeling tool; not code changes.", "screener": "A"}
+{"id": "R4160c1720c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Keynote summary only.", "screener": "A"}
+{"id": "Refb322947d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Evaluates effect of file localization on repair resolved rates, not patch content.", "screener": "A"}
+{"id": "R02dbd442a2", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test case reduction via cyclomatic complexity; not code-change parts.", "screener": "A"}
+{"id": "R50c3ca0a5a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test suite reduction via CBR; not code-change parts.", "screener": "A"}
+{"id": "Re4fc6cebdb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Education sociology.", "screener": "A"}
+{"id": "Rb456f6f8e4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agronomy.", "screener": "A"}
+{"id": "Re6df27d165", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Dentistry.", "screener": "A"}
+{"id": "R53c72086cc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Materials chemistry.", "screener": "A"}
+{"id": "Rfde5326c50", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Mobile ad-hoc database transaction protocol.", "screener": "A"}
+{"id": "Rd38c3bbf1a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Doctoral thesis (not peer-reviewed venue) on change genealogies and untangling; topically relevant but fails I3.", "screener": "A"}
+{"id": "R64b5c4989e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Psychology/criminology.", "screener": "A"}
+{"id": "Re0348b9bbf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Biotech IP policy.", "screener": "A"}
+{"id": "R81cf8a3e84", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Data warehouse table formats; not code changes.", "screener": "A"}
+{"id": "Ref1e96a603", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Criminal law.", "screener": "A"}
+{"id": "Re0dd9cf656", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Sociology book.", "screener": "A"}
+{"id": "R2f3f7246d8", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Semantic history slicing framework identifying commits relevant to a functionality.", "screener": "A"}
+{"id": "R09deba57e0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Self-evolving coding agents technique; no edit-level patch analysis indicated.", "screener": "A"}
+{"id": "Re6b14f8d16", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Vulnerability injection for agent training; not patch content analysis.", "screener": "A"}
+{"id": "R78147f38b4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark for coding agents reporting task performance.", "screener": "A"}
+{"id": "R0b3c5a2eef", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-agent vulnerability management technique; no patch content analysis.", "screener": "A"}
+{"id": "R194bb6476f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Geometric surface interpolation.", "screener": "A"}
+{"id": "Rc66e355f39", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cardiac surgery.", "screener": "A"}
+{"id": "R5d2dce6f55", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Ophthalmology.", "screener": "A"}
+{"id": "R5711b69b58", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Corrosion science.", "screener": "A"}
+{"id": "Rb38ad8a795", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E1"], "reason": "Zenodo mathematics preprint; off-topic.", "screener": "A"}
+{"id": "R8dd91c098a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Electromagnetics.", "screener": "A"}
+{"id": "R00ec72a76d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemistry.", "screener": "A"}
+{"id": "R5e890b8e6f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Evaluates CoT prompting for LLM program repair by repair success, no patch content analysis.", "screener": "A"}
+{"id": "R94cbbedf54", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I3"], "reason": "2014 arXiv preprint on regression testing of web services; not change-part analysis.", "screener": "A"}
+{"id": "R3a91e7a32d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Model-based product-line regression testing; not about deciding parts of code changes.", "screener": "A"}
+{"id": "R669a5532aa", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test prioritization; not code-change part analysis.", "screener": "A"}
+{"id": "Rf3453a386c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Multi-artifact change impact analysis via linked data; not part-of-change relevance.", "screener": "A"}
+{"id": "R44e7cdd0cf", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change impact analysis supplemented with fault-proneness prediction; not change-part relevance.", "screener": "A"}
+{"id": "Rb6918d3d6e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Wi-Fi fingerprint radio map updating; not code changes.", "screener": "A"}
+{"id": "R346491bfeb", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Preprints.org (non-peer-reviewed, not arXiv) on Terraform change impact; fails I3.", "screener": "A"}
+{"id": "R5f383deb30", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hydrology climate change report.", "screener": "A"}
+{"id": "Rfb6a8095a1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test completeness and post-release failures; not code-change parts.", "screener": "A"}
+{"id": "R157afbee65", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Enterprise systems changes and impacts; not code patch analysis.", "screener": "A"}
+{"id": "R2e0cfb9b08", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Infrastructure engine (differential factbase) for evolution tools; demo without change-part relevance evaluation.", "screener": "A"}
+{"id": "R9707e6eb62", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant nutrient classification.", "screener": "A"}
+{"id": "R71081f8851", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Fault-prone class prediction; not code changes.", "screener": "A"}
+{"id": "R00b3908dc9", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Mapping study on BPMN-code traceability; not change-part analysis.", "screener": "A"}
+{"id": "R00dd657a17", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hydropower climate study.", "screener": "A"}
+{"id": "Rd2fe14cd4b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "RL training for SWE reasoning reporting benchmark performance.", "screener": "A"}
+{"id": "R0933e94647", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Aviation and forest fire law.", "screener": "A"}
+{"id": "Re9bb2a31ec", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test selection model; not code-change parts.", "screener": "A"}
+{"id": "R9e551a4743", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression testing via path pruning; not code-change part relevance.", "screener": "A"}
+{"id": "R56e155bf96", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test prioritization/selection/reduction.", "screener": "A"}
+{"id": "R577c82f62a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test suite reduction and parallel execution.", "screener": "A"}
+{"id": "R6c5c20f855", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test execution time reduction.", "screener": "A"}
+{"id": "Ra7bbf42819", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Entomology toxicity study.", "screener": "A"}
+{"id": "R5eb0ea3110", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medical histology study.", "screener": "A"}
+{"id": "R7b3055a7a4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agriculture irrigation.", "screener": "A"}
+{"id": "Rbec48dac69", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Civil engineering materials.", "screener": "A"}
+{"id": "Ref52d78c84", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Pharmacology.", "screener": "A"}
+{"id": "R5857b14dea", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Stream temperature ecology.", "screener": "A"}
+{"id": "R16156929f7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Occupational health.", "screener": "A"}
+{"id": "R7eb6196fbc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cancer epidemiology.", "screener": "A"}
+{"id": "R7afa2ee147", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Ophthalmology.", "screener": "A"}
+{"id": "Rceae3c6814", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemistry sorption.", "screener": "A"}
+{"id": "Rd26081fd19", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Editorial on engineering design research.", "screener": "A"}
+{"id": "R983f048f95", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Portuguese thesis on cellulase production economics.", "screener": "A"}
+{"id": "R3fb93bad45", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Obesity review protocol.", "screener": "A"}
+{"id": "R85293be18a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "File system atomic commit protocol; not code changes.", "screener": "A"}
+{"id": "Ra4861b2d10", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Database atomic commit protocol, 2021 arXiv; not code changes.", "screener": "A"}
+{"id": "Ree9b52e88d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Database commit protocol.", "screener": "A"}
+{"id": "Rf9be7b609a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transaction commit protocol in pervasive environments.", "screener": "A"}
+{"id": "R910d0dd326", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Database replication correctness criterion.", "screener": "A"}
+{"id": "R33b5338dba", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Byzantine fault-tolerant storage.", "screener": "A"}
+{"id": "Rbf6bdb985d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Geo-distributed database latency.", "screener": "A"}
+{"id": "R07c3bde980", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Semantic history slicing to identify the subset of commits needed for a functionality.", "screener": "A"}
+{"id": "Rb473f7fe53", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Benchmark for multimodal issue localization; not patch-part or patch-content analysis.", "screener": "A"}
+{"id": "Rb3ba763f31", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Large-scale empirical study comparing structural characteristics and outcomes of agent-authored PRs versus human PRs.", "screener": "A"}
+{"id": "R3c77f81285", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agent-based APR technique evaluated by repair performance.", "screener": "A"}
+{"id": "R50a9557b23", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Relates code metrics to LLM issue-solving success; not patch content.", "screener": "A"}
+{"id": "R11850a772c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Vulnerability repair technique without patch content analysis.", "screener": "A"}
+{"id": "R5cc7e99397", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Shadow patching for maintenance windows in virtualized systems; deployment, not patch content.", "screener": "A"}
+{"id": "R87c49cc043", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hardware functional ECO netlist patching contest.", "screener": "A"}
+{"id": "R9245c99bd3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Antenna SAR measurements.", "screener": "A"}
+{"id": "Rb798260fb6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hormone therapy.", "screener": "A"}
+{"id": "R27372603bd", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Defects vs code unnaturalness; not about parts of code changes.", "screener": "A"}
+{"id": "Rbfa9a399b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Vegetation change remote sensing.", "screener": "A"}
+{"id": "R8477ec7176", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "LLM naturalness for automated patch correctness assessment of APR patches; correctness beyond tests (I1 second clause borderline).", "screener": "A"}
+{"id": "R944e71c0b8", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Validation oracles for partial patches addressing individual faults in multi-fault repair; attribution of patch parts to faults.", "screener": "A"}
+{"id": "R6ef707ed3f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Log-based root cause analysis of performance problems; does not analyze parts of code changes.", "screener": "A"}
+{"id": "Rd7dce6603f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change impact analysis model for Java estimating affected code, not relevance of parts of a change.", "screener": "A"}
+{"id": "Rd772fb2b51", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test prioritization via bat algorithm.", "screener": "A"}
+{"id": "R7d1a30c527", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Access control policy testing.", "screener": "A"}
+{"id": "Rcf69f921d5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Use-case-driven product line change support; not code patches.", "screener": "A"}
+{"id": "R68d745dd5e", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Impact analysis of requirement changes on test cases.", "screener": "A"}
+{"id": "R9445103404", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Traceability for maintainability.", "screener": "A"}
+{"id": "R705169c15f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medicinal chemistry.", "screener": "A"}
+{"id": "Ra0441e8bea", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Ranks co-change candidates; not part-of-change relevance.", "screener": "A"}
+{"id": "R562b1a9efa", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "E4"], "reason": "Regression test reduction model (Chinese-language journal).", "screener": "A"}
+{"id": "R7f4bf2e472", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Contextual factors in regression testing.", "screener": "A"}
+{"id": "Rb1f2fe7495", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Editorial on desk rejects.", "screener": "A"}
+{"id": "Rf22fa9a178", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Metamorphic fuzzing of C++ libraries.", "screener": "A"}
+{"id": "Reeeb6e8f85", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Web service test optimization.", "screener": "A"}
+{"id": "Ra6ac6b5fd8", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "E2"], "reason": "Slices the buggy program before APR to scale repair; reduces program, not patch parts.", "screener": "A"}
+{"id": "R71b3b15e0e", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test case retention via branch coverage.", "screener": "A"}
+{"id": "R00a82deca4", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "E2"], "reason": "Dynamic reduction of programs before APR; evaluates repair efficiency, not patch parts.", "screener": "A"}
+{"id": "Rdc41f97bf0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Entomology toxicity study.", "screener": "A"}
+{"id": "Racb706a212", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Traffic work zone models.", "screener": "A"}
+{"id": "R20df0b8de2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Corporate social responsibility.", "screener": "A"}
+{"id": "Rffb03ed5e0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agronomy.", "screener": "A"}
+{"id": "R5200939f8b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Dentistry review.", "screener": "A"}
+{"id": "R5db42ec8cd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemistry.", "screener": "A"}
+{"id": "R3eae551ba0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Tourism and green hotels study.", "screener": "A"}
+{"id": "Rf06eb481c6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agricultural waste pathogen reduction.", "screener": "A"}
+{"id": "R24ecf6deec", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Portuguese forestry remote-sensing study.", "screener": "A"}
+{"id": "Rd6126829c0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climate change risk perception survey.", "screener": "A"}
+{"id": "R95da28880e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Portuguese medical thesis on ventilation.", "screener": "A"}
+{"id": "R26bedc7a6d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Pain medicine study.", "screener": "A"}
+{"id": "Rf57a95e64f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Indonesian health budget evaluation.", "screener": "A"}
+{"id": "R656ba93724", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed database commit protocol simulation.", "screener": "A"}
+{"id": "R1547c459e2", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I3"], "reason": "Student case study of version control system use in companies; no change-part analysis.", "screener": "A"}
+{"id": "Rc8215e76de", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Commit untangling technique using program slicing to group related changes by task.", "screener": "A"}
+{"id": "R66d8602933", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Election protocol in cellular networks.", "screener": "A"}
+{"id": "R89ac6527b4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "HBase transaction management.", "screener": "A"}
+{"id": "Rbd233ad489", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed database constraint/commit protocols.", "screener": "A"}
+{"id": "R5d2b1042ff", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transaction processing in MANETs.", "screener": "A"}
+{"id": "Rf39c4eaf0e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Human geography study.", "screener": "A"}
+{"id": "R8452691c77", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Blockchain architecture.", "screener": "A"}
+{"id": "R669dd71045", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Tax identity theft advice.", "screener": "A"}
+{"id": "R449072c48f", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Springer work on semantic history slicing (identifying commits relevant to functionality); no abstract, type unclear.", "screener": "A"}
+{"id": "R2eef41e2d3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "3D printing mechanics.", "screener": "A"}
+{"id": "Rac0a945455", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Industrial online repair under costly verification; not source-code patch content.", "screener": "A"}
+{"id": "R19ff228299", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Position paper on restricting LLM patch scope to isolated functions to avoid unrelated changes; venue unclear for I3.", "screener": "A"}
+{"id": "Rf43d0cc4d2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Feature-addition generation technique for LLMs; no patch content analysis indicated.", "screener": "A"}
+{"id": "R167c14cddc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agent benchmark for inference serving tasks.", "screener": "A"}
+{"id": "Raba2ff1813", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Circuit ECO patch minimization (hardware).", "screener": "A"}
+{"id": "Rb62f116795", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "LLM patch porting technique evaluated by porting success; does not assess parts' necessity.", "screener": "A"}
+{"id": "Rfeb22751b1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Numerical methods; 'multi-patch' geometry.", "screener": "A"}
+{"id": "Rdf1f4af1b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Stream ecology.", "screener": "A"}
+{"id": "R526b9026dd", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Antenna design.", "screener": "A"}
+{"id": "R2fcf2ee11f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Zoology.", "screener": "A"}
+{"id": "Rda6e3acdd0", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Hybrid patch correctness assessment of APR patches beyond tests.", "screener": "A"}
+{"id": "R3b43b79e2a", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch correctness prediction for APR patches; abstract missing.", "screener": "A"}
+{"id": "Reb91164840", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Feature extraction for patch correctness assessment of APR patches.", "screener": "A"}
+{"id": "R643b840d98", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "SSRN preprint (not peer-reviewed, not arXiv) on security patch correctness.", "screener": "A"}
+{"id": "R5e8cd42e7f", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Overfitting APR patch identification via expression trees (patch content).", "screener": "A"}
+{"id": "R269393f51c", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Large empirical analysis of 1-edit degree APR patches, characterizing patch content and correctness.", "screener": "A"}
+{"id": "R27cfd440fc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "APR using quantized LMs and PEFT; repair performance only.", "screener": "A"}
+{"id": "Rc0549d9922", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch quality evaluation by syntax-distance features of APR patches (content-level correctness).", "screener": "A"}
+{"id": "R944ea7f133", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression testing method for industry applications.", "screener": "A"}
+{"id": "R827a44e4c6", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Cross-repo contract testing/CIA in microservices; not deciding needed parts of changes.", "screener": "A"}
+{"id": "R2ad3a70d36", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression testing via slicing of affected program parts, not change-part relevance.", "screener": "A"}
+{"id": "R116b9819d5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "System-level change impact analysis; not change-part relevance.", "screener": "A"}
+{"id": "Rc961dfe494", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Formalization of change impact analysis determining affected components, not which parts of a change are needed.", "screener": "A"}
+{"id": "Ra78f4e0723", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Use-case based change impact and test effort estimation.", "screener": "A"}
+{"id": "R62c5485129", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Prioritizes impacted functions for regression testing.", "screener": "A"}
+{"id": "R27b5c98acd", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Change impact on product line use case models.", "screener": "A"}
+{"id": "R108b657f14", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multi-domain CIA in cyber-physical production engineering.", "screener": "A"}
+{"id": "R643019cd4d", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "SSRN preprint on Terraform change impact; not peer-reviewed.", "screener": "A"}
+{"id": "R0fe6b2139c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Recommends running/skipping energy tests for code changes; not part-of-change relevance.", "screener": "A"}
+{"id": "Rab16efa8ff", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Book chapter on change-effects analysis for evolving software; may analyze which changes affect behavior; no abstract.", "screener": "A"}
+{"id": "Re1070226bc", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Protocol for error impact analysis accuracy; not change-part relevance.", "screener": "A"}
+{"id": "R1933a144ac", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Industry vision document.", "screener": "A"}
+{"id": "R123e5267da", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Model-based repositories; not code changes.", "screener": "A"}
+{"id": "R23ab2edaca", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change and release management practice.", "screener": "A"}
+{"id": "R721f4e11a6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Accessibility thesis.", "screener": "A"}
+{"id": "Rfbf0241994", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Software monitor maintenance; no change-part analysis.", "screener": "A"}
+{"id": "Rbd9f0a7f8e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Health information requirements traceability.", "screener": "A"}
+{"id": "R3bcc803b97", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Food science.", "screener": "A"}
+{"id": "R0f2398f634", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Space mission requirements management.", "screener": "A"}
+{"id": "R4438ff4dee", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Conversational test-suite based repair on SWE-bench; reports resolution.", "screener": "A"}
+{"id": "Reba78ec96d", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Measures deletion avoidance in LLM patches (residual unnecessary code), edit-level patch content.", "screener": "A"}
+{"id": "Rcbc41c095a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test reduction.", "screener": "A"}
+{"id": "Rd2f1ee4afb", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test reduction via clustering.", "screener": "A"}
+{"id": "Rf0a41aac36", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test case reduction algorithm.", "screener": "A"}
+{"id": "Rd4fb55cee4", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test case reduction via ACO.", "screener": "A"}
+{"id": "Re560df7307", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Fault localization using code-change features; does not decide relevance of change parts.", "screener": "A"}
+{"id": "R7061d1be8c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Health policy.", "screener": "A"}
+{"id": "R42fd353d4c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cancer research abstract.", "screener": "A"}
+{"id": "R0b9a7e00ea", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Improves delta debugging for identifying failure-inducing changes.", "screener": "A"}
+{"id": "Rb6c7cbc85c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test data generation for test selection.", "screener": "A"}
+{"id": "R965523047b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Coal prediction.", "screener": "A"}
+{"id": "Re79148a551", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Finance.", "screener": "A"}
+{"id": "R7a69dc4a36", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hospital laboratory study.", "screener": "A"}
+{"id": "R2d4d322e5d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Economics.", "screener": "A"}
+{"id": "R82f9eaf5bf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Mining geology.", "screener": "A"}
+{"id": "R33f209295a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agronomy.", "screener": "A"}
+{"id": "Rba4f3091d1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Urban heat island.", "screener": "A"}
+{"id": "Ra51f54b52e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Materials ML.", "screener": "A"}
+{"id": "Rfb6fc82b4f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant ecology.", "screener": "A"}
+{"id": "Ra20f2bd821", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agrometeorology.", "screener": "A"}
+{"id": "Re54bdfec09", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Tourism sociology.", "screener": "A"}
+{"id": "Rc2ebbab8ac", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant distribution under climate change.", "screener": "A"}
+{"id": "R67b48926b1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Antibiotic prescription study.", "screener": "A"}
+{"id": "Rb8f87246a3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Chemical engineering optimization.", "screener": "A"}
+{"id": "Re756fab5a2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Immunology.", "screener": "A"}
+{"id": "Rb55d451c6f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Respiratory medicine case.", "screener": "A"}
+{"id": "Rf58661bac4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hydrology.", "screener": "A"}
+{"id": "Rf00d8b81e1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cancer screening epidemiology.", "screener": "A"}
+{"id": "Rcbd19754f3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multiple sclerosis study.", "screener": "A"}
+{"id": "Rca1c3018b2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Kidney transplant study.", "screener": "A"}
+{"id": "Rc943c48504", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Portuguese animal nutrition study.", "screener": "A"}
+{"id": "Rd2a0a93026", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E4"], "reason": "Indonesian cardiology study.", "screener": "A"}
+{"id": "Rf7ba7caeab", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Endocrinology abstract.", "screener": "A"}
+{"id": "Rb9285d6d79", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Alzheimer imaging.", "screener": "A"}
+{"id": "Rbcc414e7b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Plant pathology thesis abstract.", "screener": "A"}
+{"id": "R52ec0137f3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Radiotherapy.", "screener": "A"}
+{"id": "R5880bddac8", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Power transformer ratings.", "screener": "A"}
+{"id": "R7d3321705f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Pain meeting abstracts.", "screener": "A"}
+{"id": "R529410a248", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Database atomic commit protocol.", "screener": "A"}
+{"id": "R631464655d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Evaluation data for distributed transaction commit.", "screener": "A"}
+{"id": "R650dca1666", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed commit protocol.", "screener": "A"}
+{"id": "Rc99df1d757", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Commit protocol for distributed systems.", "screener": "A"}
+{"id": "Rd21dee5616", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Mobile transaction commit.", "screener": "A"}
+{"id": "R3db923d05f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed commit protocol.", "screener": "A"}
+{"id": "R2297e20e09", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Datastore commit protocol.", "screener": "A"}
+{"id": "R67cf4b472f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "I1"], "reason": "Zenodo replication package on untangling class dependency cycles (design refactoring, not change parts).", "screener": "A"}
+{"id": "R85582a5209", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Identifies the exact bug-fixing modifications within tangled commits, separating fix from unrelated changes.", "screener": "A"}
+{"id": "Rbcaeca1d77", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Biocomposites review.", "screener": "A"}
+{"id": "Rf4f5a55ac9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Mobile transaction constraint checking.", "screener": "A"}
+{"id": "R3a4af7e68f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Collaborative XR interior design.", "screener": "A"}
+{"id": "R5044bf61d3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Database replication.", "screener": "A"}
+{"id": "Rbc0a01b01a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E1"], "reason": "Zenodo preprint on agent self-governance.", "screener": "A"}
+{"id": "R116ef68936", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Inter-vehicle coordination.", "screener": "A"}
+{"id": "Rf41c1bc350", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Distributed protocol optimization; not code patches.", "screener": "A"}
+{"id": "R772bd6d115", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Sensor network service migration.", "screener": "A"}
+{"id": "R2e2979c8dc", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Vehicular network replica determinism.", "screener": "A"}
+{"id": "Re3c1ea4a2f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transactional mobile agents (cloud).", "screener": "A"}
+{"id": "Rcf6b01b52d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Transactional mobile agents.", "screener": "A"}
+{"id": "R80f1862870", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Literary history.", "screener": "A"}
+{"id": "R3274e5a9f0", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E3"], "reason": "Zenodo replication package (code impact analysis), not a peer-reviewed primary study record.", "screener": "A"}
+{"id": "Rf8fda7389b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cloud data transaction security.", "screener": "A"}
+{"id": "R7922de38b3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Literary studies.", "screener": "A"}
+{"id": "R08d0d2661e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "History.", "screener": "A"}
+{"id": "R5f3da40b7e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Medical risk prediction.", "screener": "A"}
+{"id": "R76bb39fa4e", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Measures and reduces complexity/LLOC growth in coding-agent patches on SWE-bench, edit-level patch content.", "screener": "A"}
+{"id": "Rbd98410e17", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark for coding agents reporting performance.", "screener": "A"}
+{"id": "R6459d6cb92", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark on task switching for agents.", "screener": "A"}
+{"id": "R05f3caf0ca", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-agent issue resolution framework evaluated by resolution.", "screener": "A"}
+{"id": "R1ca7ad45d9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Feature-oriented LLM code evolution technique.", "screener": "A"}
+{"id": "R494e2702af", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multimodal SE benchmark.", "screener": "A"}
+{"id": "R78279c362e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Agentic vulnerability repair technique.", "screener": "A"}
+{"id": "R6547a88f12", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Routing dependency-update PRs to repair agents; not patch-part analysis.", "screener": "A"}
+{"id": "R99da8346e6", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Multi-hunk APR framework evaluated by repair counts.", "screener": "A"}
+{"id": "R61abf67c59", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "MCTS for LLM program repair.", "screener": "A"}
+{"id": "Ra19c4f1f17", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E5"], "reason": "Zenodo replication package of RACE-bench (benchmark, E2-type).", "screener": "A"}
+{"id": "R9759394fa2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Benchmark of agent governance improvements.", "screener": "A"}
+{"id": "R0f6ebebe29", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Compilation error repair benchmark.", "screener": "A"}
+{"id": "Rb0dd1c1eba", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Isogeometric solver.", "screener": "A"}
+{"id": "R1560e687ff", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hardware ECO patch generation.", "screener": "A"}
+{"id": "R63674220d1", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "WSN hole patching.", "screener": "A"}
+{"id": "R4c9a7b6e91", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Computer vision depth estimation.", "screener": "A"}
+{"id": "Raae67b0db7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Food chemistry.", "screener": "A"}
+{"id": "R04ceb9ff5d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Civil engineering.", "screener": "A"}
+{"id": "R2563bdb1ac", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Vision transformer.", "screener": "A"}
+{"id": "R85dc1cb782", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Metacompilation patterns; not code changes.", "screener": "A"}
+{"id": "R86cabfcbff", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Numerical linear algebra.", "screener": "A"}
+{"id": "R10756956cf", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Zoology.", "screener": "A"}
+{"id": "R2c0e3482b2", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Ranks plausible APR patches by feature similarity to human fixes; patch content correctness beyond tests.", "screener": "A"}
+{"id": "R6d9388e5f3", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch correctness evaluation for APR patches beyond tests.", "screener": "A"}
+{"id": "Ref168aab74", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E3"], "reason": "Zenodo replication package, not a peer-reviewed primary study.", "screener": "A"}
+{"id": "R870aae875b", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E3"], "reason": "Zenodo dataset for a review; not primary study.", "screener": "A"}
+{"id": "R00c5471f4c", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Manual inspection of plausible Java APR patches identifying anti-patterns in patch content.", "screener": "A"}
+{"id": "R3d6cbd3eb0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "APR technique (condition synthesis) reporting repair results.", "screener": "A"}
+{"id": "R8575bce97d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Position paper based on literature review; not a primary study.", "screener": "A"}
+{"id": "R1ecd595656", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "LLM-based oracles for automated patch correctness assessment of APR patches.", "screener": "A"}
+{"id": "Ra0509eb6b2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Test generation to improve APR repair outcomes.", "screener": "A"}
+{"id": "R898878fa0a", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Termination-based oracles to reduce patch overfitting; correctness beyond tests.", "screener": "A"}
+{"id": "R0a34bd2abe", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E2"], "reason": "Harvard Dataverse replication data for an APR technique paper.", "screener": "A"}
+{"id": "R914ced7be4", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Patch correctness evaluation of APR patches via bug-patch relations.", "screener": "A"}
+{"id": "R02619da0be", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test prioritization using change impact analysis (thesis).", "screener": "A"}
+{"id": "R28a7dfbef5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Regression test selection via textual differencing.", "screener": "A"}
+{"id": "R3a19692adf", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Change impact analysis and reviewer finding in testing frameworks (thesis); no change-part relevance.", "screener": "A"}
+{"id": "Rc889d45712", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Multi-agent change impact analysis and test optimization; does not decide needed parts of a change.", "screener": "A"}
+{"id": "R8cf56c9339", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "E4"], "reason": "AST-based change impact range analysis (Chinese journal); impacted code, not change parts.", "screener": "A"}
+{"id": "R42f7b6cced", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3", "E4"], "reason": "Survey of CIA techniques (Chinese); secondary study.", "screener": "A"}
+{"id": "R97b4f9c05a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Reconstructing architectural artifacts for CIA.", "screener": "A"}
+{"id": "R4313e983a1", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "CIA model for aspect-oriented programs; impacted elements, not change-part relevance.", "screener": "A"}
+{"id": "R44fab760b5", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "CIA visualization approach.", "screener": "A"}
+{"id": "Rd224b9eaed", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "CIA with fault prediction for OO software.", "screener": "A"}
+{"id": "R31f45ad63a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Hybrid CIA for enterprise systems to minimize testing.", "screener": "A"}
+{"id": "R653855466c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "LLM-based artifact synchronization after code changes; not change-part relevance.", "screener": "A"}
+{"id": "Ra3aa957835", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Industrial investigation of CIA and cybersecurity in multi-language systems.", "screener": "A"}
+{"id": "R9fca339033", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Test-to-code relation visualization.", "screener": "A"}
+{"id": "R0cb9b85f72", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Experience report on CIA frameworks.", "screener": "A"}
+{"id": "Raba6446d7a", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Software evolution model with formal concept analysis.", "screener": "A"}
+{"id": "R828c3337fb", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Access control policy checker.", "screener": "A"}
+{"id": "R280c0d63bb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3"], "reason": "Systematic mapping study on impact analysis (secondary).", "screener": "A"}
+{"id": "R0607917fba", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Ripple effect in web applications.", "screener": "A"}
+{"id": "Rd4c1da60fe", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Source code syntax similarity detection.", "screener": "A"}
+{"id": "Ra126815e8f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "E3"], "reason": "Industry vision document.", "screener": "A"}
+{"id": "R63159127a3", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Provenance-based build tool for data scientists.", "screener": "A"}
+{"id": "Rfeb37f161b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Hydrology.", "screener": "A"}
+{"id": "Rf5121c4e4f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Time-leverage point detection for maintenance.", "screener": "A"}
+{"id": "Rc27621afa0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Botany/hydrology.", "screener": "A"}
+{"id": "R60ff57d075", "stage": "title_abstract", "decision": "exclude", "criteria": ["E3", "I1"], "reason": "Mapping study on LLM traceability.", "screener": "A"}
+{"id": "R2a8f2a1855", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Avionics tool qualification.", "screener": "A"}
+{"id": "R242a47e19c", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1", "I2"], "reason": "Goal-oriented requirements influence analysis.", "screener": "A"}
+{"id": "R1c12e41333", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Architecture decisions to DevOps pipelines meta-model.", "screener": "A"}
+{"id": "R04a06ad521", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Climate precipitation analysis.", "screener": "A"}
+{"id": "R12cb6e052a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E4"], "reason": "Hungarian-language thesis on Erlang slicing.", "screener": "A"}
+{"id": "R4ff9de5e19", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Water resources.", "screener": "A"}
+{"id": "Rc6f089bb9c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Patch-driven file retrieval for APR evaluated by recall/resolution.", "screener": "A"}
+{"id": "Raeec8b47a2", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3", "E3"], "reason": "Zenodo artifact snapshot for an APR cost paper.", "screener": "A"}
+{"id": "R6e5f48d558", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "arXiv preprint from 2021 (before 2024) on regression dataset construction; fails I3.", "screener": "A"}
+{"id": "R731f1c46c1", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Reduces unnecessary code in agent-generated patches via trajectory minimization (code slop).", "screener": "A"}
+{"id": "Rf6e7f2b684", "stage": "title_abstract", "decision": "exclude", "criteria": ["E2"], "reason": "Compresses input code context for issue resolution; no patch content analysis.", "screener": "A"}
+{"id": "R8093d3f5e4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Patching transformer attention for DNN backdoors; not source code changes.", "screener": "A"}
+{"id": "Ra5cd99269f", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Program simplification via transformations; reduces programs, not parts of a code change.", "screener": "A"}
+{"id": "Rb52033a520", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Untangling fine-grained code changes, but record is a 2015 arXiv preprint (fails I3); topically relevant.", "screener": "A"}
+{"id": "R1b9bad653c", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "LLM-based commit untangling via dependency reasoning (2025 arXiv).", "screener": "A"}
+{"id": "R7acf8ed088", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Curates commit untangling dataset from tangled PRs (2026 arXiv).", "screener": "A"}
+{"id": "R4433b0ebac", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Untangles large coding-agent patches into runnable commits by purpose.", "screener": "A"}
+{"id": "R9d43e85cac", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Fine-grained tangling analysis of bug-fixing commits, but record is a 2020 arXiv preprint (fails I3).", "screener": "A"}
+{"id": "R992d062db0", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "LLM multi-agent intent-driven commit untangling (2026 arXiv).", "screener": "A"}
+{"id": "R4c276157da", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Datastore commit protocol, 2017 arXiv.", "screener": "A"}
+{"id": "R7c08e7125d", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Database commit protocol, 2011 arXiv.", "screener": "A"}
+{"id": "R1f2710e2e7", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "OS primitives for agent exploration; not code change analysis.", "screener": "A"}
+{"id": "R212c4520f6", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Detects multiple semantic concerns in tangled commits (2026 arXiv).", "screener": "A"}
+{"id": "R6d0ab30b59", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "LLM detection of tangled code changes for method-level bug datasets (2025 arXiv).", "screener": "A"}
+{"id": "Re06c686e6a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Distributed transaction commit theory, 2018 arXiv.", "screener": "A"}
+{"id": "Ra86508ffe4", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Distributed transaction commit, 2019 arXiv.", "screener": "A"}
+{"id": "R5329b05736", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Change untangling tailoring environment, but 2020 arXiv preprint (fails I3).", "screener": "A"}
+{"id": "R6016edd8d9", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Transaction commit, 2019 arXiv.", "screener": "A"}
+{"id": "R755199c656", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Atomic commit protocol, 2023 arXiv.", "screener": "A"}
+{"id": "Rbada286764", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Database concurrency control.", "screener": "A"}
+{"id": "Rf8929640c2", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Sensor network commit protocols, 2019 arXiv.", "screener": "A"}
+{"id": "R65a8042fcb", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Untrusted data management, 2020 arXiv.", "screener": "A"}
+{"id": "R9957da531b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Industrial multi-robot governance.", "screener": "A"}
+{"id": "R63488bfa7a", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Software estimation commitments, 2021 arXiv; not code changes.", "screener": "A"}
+{"id": "R875d316ab3", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Blockchain relay, 2020 arXiv.", "screener": "A"}
+{"id": "R40c2410a93", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Blockchain offchain protocol, 2019 arXiv.", "screener": "A"}
+{"id": "Re288176d83", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Benchmark on agents reconstructing atomic commit histories from squashed patches (concern attribution).", "screener": "A"}
+{"id": "Re60f40c9c1", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Repository-level vulnerability dataset that may untangle vulnerability-fix changes from unrelated edits.", "screener": "A"}
+{"id": "R649d37ab0f", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Agent subgoal authorization; not code changes.", "screener": "A"}
+{"id": "Rd41a79d35e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Diffusion LM decoding.", "screener": "A"}
+{"id": "Rb53e610cc5", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Payment settlement, 2020 arXiv.", "screener": "A"}
+{"id": "R10c2820f82", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Database transactions, 2021 arXiv.", "screener": "A"}
+{"id": "Rd91a10ff67", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Classifies whole commits as vulnerability fixes; not parts of changes.", "screener": "A"}
+{"id": "Ra7f77a5481", "stage": "title_abstract", "decision": "include", "criteria": [], "reason": "Line-level expert annotation of purpose of modified lines in bug-fix commits.", "screener": "A"}
+{"id": "R0ff3400a10", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Semantic slicing of architectural change commits, but 2021 arXiv preprint (fails I3).", "screener": "A"}
+{"id": "R86df674023", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Smart contract language.", "screener": "A"}
+{"id": "R0c61c36c5b", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Cross-chain atomicity.", "screener": "A"}
+{"id": "R49368ed077", "stage": "title_abstract", "decision": "exclude", "criteria": ["I1"], "reason": "Impact analysis of code changes on project via transformers/PDG; affected code, not change-part relevance.", "screener": "A"}
+{"id": "R5fd18fb063", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Surgical robotics.", "screener": "A"}
+{"id": "R2f0ef398d0", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Multimodal spatial intelligence.", "screener": "A"}
+{"id": "Rca456ebf8e", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Distributed communication, 2018 arXiv.", "screener": "A"}
+{"id": "R7075974818", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1", "I3"], "reason": "Blockchain thesis, 2021 arXiv.", "screener": "A"}
+{"id": "R10e744973c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Invoice clearing finance.", "screener": "A"}
+{"id": "Rff8753c880", "stage": "title_abstract", "decision": "exclude", "criteria": ["I3"], "reason": "Stack Overflow edit pairs for maintenance changes, 2020 arXiv (fails I3).", "screener": "A"}
+{"id": "Rb2c2eeee6c", "stage": "title_abstract", "decision": "exclude", "criteria": ["E1"], "reason": "Blockchain sharding.", "screener": "A"}
+{"id": "R44609813da", "stage": "title_abstract", "decision": "maybe", "criteria": [], "reason": "Analyzes refactoring tactics within code changes to separate non-bug-inducing parts for JIT defect prediction.", "screener": "A"}

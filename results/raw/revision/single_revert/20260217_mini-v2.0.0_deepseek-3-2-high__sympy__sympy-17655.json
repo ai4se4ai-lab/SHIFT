@@ -1,0 +1,1 @@
+{"record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-17655", "executed": [{"cfg": ["u02", "u03", "u04", "u05"], "outcome": "valid", "sec": 5.47}, {"cfg": ["u01", "u03", "u04", "u05"], "outcome": "valid", "sec": 5.52}]}

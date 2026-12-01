@@ -18,3 +18,22 @@ logs/
 *.fls
 *.synctex.gz
 .pytest_cache/
+
+# paper-orchestra-hpc
+hpc/fetched/
+hpc/.ssh/
+paper/latex/*.aux
+paper/latex/*.log
+paper/latex/*.out
+paper/latex/*.bbl
+paper/latex/*.blg
+paper/latex/*.fls
+paper/latex/*.fdb_latexmk
+paper/latex/*.synctex.gz
+paper/literature/.cache/
+paper/literature/slr/raw/
+paper/literature/slr/.cache/
+# ACM Digital Library full texts (copyrighted; referenced by DOI, not redistributed)
+paper/literature/acm_dl/*.zip
+paper/literature/acm_dl/pdf/
+paper/literature/acm_dl/txt/

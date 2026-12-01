@@ -1,0 +1,1 @@
+{"record": "gold__sympy__sympy-13877", "executed": [{"cfg": ["u02", "u03", "u04", "u05", "u06", "u07", "u08"], "outcome": "goal_fail", "sec": 5.85}, {"cfg": ["u01", "u02", "u04", "u05", "u06", "u07", "u08"], "outcome": "goal_fail", "sec": 5.76}, {"cfg": ["u01", "u02", "u03", "u04", "u06", "u07", "u08"], "outcome": "goal_fail", "sec": 5.8}]}

@@ -1,0 +1,45 @@
+{
+  "inclusion": [
+    {
+      "id": "I1",
+      "text": "Proposes, formalizes, or empirically evaluates a technique that decides which parts (edits, hunks, statements, change elements, commits) of a code change or patch are needed, relevant, removable, attributable to a concern, or affect behavior; OR empirically characterizes patches produced by program-repair tools, LLMs, or coding agents at the level of their content (size, edits, correctness beyond tests, unnecessary or residual changes)."
+    },
+    {
+      "id": "I2",
+      "text": "Software engineering context with source code changes (patches, diffs, commits, changesets)."
+    },
+    {
+      "id": "I3",
+      "text": "Peer-reviewed venue, or an arXiv preprint from 2024 or later (the agentic literature is largely preprints)."
+    }
+  ],
+  "exclusion": [
+    {
+      "id": "E1",
+      "text": "Off-topic: not about code changes/patches (e.g., input reduction for compilers only, hardware, biology, physics, natural-language editing)."
+    },
+    {
+      "id": "E2",
+      "text": "Only proposes a repair or code-generation technique and reports benchmark resolution rates, without analyzing patch content or edit contribution."
+    },
+    {
+      "id": "E3",
+      "text": "Not a primary study with method or evaluation (editorial, keynote, abstract-only, thesis summary under 4 pages)."
+    },
+    {
+      "id": "E4",
+      "text": "Not in English."
+    },
+    {
+      "id": "E5",
+      "text": "Duplicate or superseded version of an included study."
+    }
+  ],
+  "research_questions": [
+    "SRQ1: Which approaches determine the contribution, relevance, or necessity of parts of a code change or patch, and how can they be classified (unit of analysis, evidence source, oracle, output)?",
+    "SRQ2: How are these approaches evaluated (benchmarks, ground truth, metrics, baselines)?",
+    "SRQ3: Which formal guarantees (e.g., minimality, safety) do they state, and under which assumptions?",
+    "SRQ4: To what extent do they address patches produced by LLMs or coding agents, and what do empirical studies report about such patches at the edit level?",
+    "SRQ5: Which limitations and open problems do the studies report?"
+  ]
+}

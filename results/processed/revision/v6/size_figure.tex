@@ -1,0 +1,47 @@
+\begin{tikzpicture}
+\begin{axis}[name=pa,width=0.56\linewidth,height=60mm,xmin=0.7,xmax=5.4,ymin=0,ymax=90,
+ xtick={1.000,1.737,2.616,4.319},xticklabels={2,3--4,5--8,$\geq$9},xlabel={Edit units per patch},ylabel={Removable source units (\%)},
+ title={\textbf{(a)} Removability grows with size},title style={font=\footnotesize},
+ tick label style={font=\footnotesize},label style={font=\footnotesize},ymajorgrids,grid style={black!8},
+ legend cell align=left,legend style={font=\scriptsize,at={(0.03,0.97)},anchor=north west,draw=none,fill=white,fill opacity=0.85,text opacity=1}]
+\addplot[okblue,only marks,mark=*,mark size=1.9pt] coordinates {(0.930,19.10) (1.667,37.05) (2.546,47.55) (4.249,66.03)};
+\addlegendentry{Agent, main campaign}
+\draw[okblue,line width=0.7pt] (axis cs:0.930,14.69) -- (axis cs:0.930,23.78);
+\draw[okblue,line width=0.7pt] (axis cs:1.667,31.54) -- (axis cs:1.667,42.64);
+\draw[okblue,line width=0.7pt] (axis cs:2.546,37.91) -- (axis cs:2.546,56.81);
+\draw[okblue,line width=0.7pt] (axis cs:4.249,54.16) -- (axis cs:4.249,76.47);
+\addplot[okorange,only marks,mark=triangle*,mark size=1.9pt] coordinates {(1.000,19.09) (1.737,35.67) (2.616,41.78) (4.319,59.31)};
+\addlegendentry{Agent, replication}
+\draw[okorange,line width=0.7pt] (axis cs:1.000,14.48) -- (axis cs:1.000,24.19);
+\draw[okorange,line width=0.7pt] (axis cs:1.737,30.06) -- (axis cs:1.737,41.48);
+\draw[okorange,line width=0.7pt] (axis cs:2.616,31.33) -- (axis cs:2.616,51.96);
+\draw[okorange,line width=0.7pt] (axis cs:4.319,45.87) -- (axis cs:4.319,71.04);
+\addplot[okverm,only marks,mark=square*,mark size=1.9pt] coordinates {(1.070,12.26) (1.807,32.00) (2.686,35.92) (4.389,61.18)};
+\addlegendentry{Reference}
+\draw[okverm,line width=0.7pt] (axis cs:1.070,6.60) -- (axis cs:1.070,17.92);
+\draw[okverm,line width=0.7pt] (axis cs:1.807,24.29) -- (axis cs:1.807,39.77);
+\draw[okverm,line width=0.7pt] (axis cs:2.686,24.26) -- (axis cs:2.686,46.76);
+\draw[okverm,line width=0.7pt] (axis cs:4.389,41.61) -- (axis cs:4.389,76.22);
+\addplot[okblue,thin,forget plot] coordinates {(1.000,21.56) (1.113,22.98) (1.226,24.46) (1.338,26.00) (1.451,27.61) (1.564,29.27) (1.677,31.00) (1.790,32.77) (1.903,34.60) (2.015,36.48) (2.128,38.39) (2.241,40.35) (2.354,42.33) (2.467,44.34) (2.579,46.37) (2.692,48.41) (2.805,50.45) (2.918,52.50) (3.031,54.53) (3.144,56.55) (3.256,58.55) (3.369,60.52) (3.482,62.46) (3.595,64.36) (3.708,66.21) (3.821,68.02) (3.933,69.77) (4.046,71.47) (4.159,73.11) (4.272,74.69) (4.385,76.20) (4.497,77.65) (4.610,79.04) (4.723,80.37) (4.836,81.62) (4.949,82.82) (5.062,83.95) (5.174,85.03) (5.287,86.04) (5.400,86.99)};
+\addplot[okorange,thin,dashed,forget plot] coordinates {(1.000,20.91) (1.113,22.22) (1.226,23.58) (1.338,25.01) (1.451,26.49) (1.564,28.02) (1.677,29.61) (1.790,31.25) (1.903,32.93) (2.015,34.67) (2.128,36.44) (2.241,38.25) (2.354,40.09) (2.467,41.97) (2.579,43.86) (2.692,45.78) (2.805,47.70) (2.918,49.64) (3.031,51.57) (3.144,53.50) (3.256,55.42) (3.369,57.33) (3.482,59.21) (3.595,61.06) (3.708,62.89) (3.821,64.68) (3.933,66.42) (4.046,68.13) (4.159,69.78) (4.272,71.39) (4.385,72.95) (4.497,74.45) (4.610,75.89) (4.723,77.28) (4.836,78.61) (4.949,79.88) (5.062,81.10) (5.174,82.26) (5.287,83.36) (5.400,84.40)};
+\addplot[okverm,thin,forget plot] coordinates {(1.000,18.30) (1.113,19.55) (1.226,20.87) (1.338,22.26) (1.451,23.71) (1.564,25.22) (1.677,26.79) (1.790,28.43) (1.903,30.12) (2.015,31.87) (2.128,33.67) (2.241,35.52) (2.354,37.42) (2.467,39.36) (2.579,41.33) (2.692,43.32) (2.805,45.34) (2.918,47.38) (3.031,49.42) (3.144,51.47) (3.256,53.51) (3.369,55.53) (3.482,57.55) (3.595,59.53) (3.708,61.49) (3.821,63.40) (3.933,65.28) (4.046,67.11) (4.159,68.89) (4.272,70.62) (4.385,72.29) (4.497,73.90) (4.610,75.44) (4.723,76.93) (4.836,78.35) (4.949,79.70) (5.062,81.00) (5.174,82.22) (5.287,83.39) (5.400,84.49)};
+\addplot[okverm,thin,dashed,forget plot] coordinates {(1.000,19.38) (1.113,20.62) (1.226,21.91) (1.338,23.27) (1.451,24.68) (1.564,26.14) (1.677,27.67) (1.790,29.24) (1.903,30.87) (2.015,32.55) (2.128,34.27) (2.241,36.03) (2.354,37.83) (2.467,39.67) (2.579,41.54) (2.692,43.43) (2.805,45.34) (2.918,47.27) (3.031,49.20) (3.144,51.13) (3.256,53.06) (3.369,54.99) (3.482,56.89) (3.595,58.78) (3.708,60.64) (3.821,62.48) (3.933,64.27) (4.046,66.03) (4.159,67.74) (4.272,69.41) (4.385,71.03) (4.497,72.60) (4.610,74.11) (4.723,75.57) (4.836,76.97) (4.949,78.31) (5.062,79.60) (5.174,80.83) (5.287,82.00) (5.400,83.11)};
+\end{axis}
+\begin{axis}[at={(pa.east)},anchor=west,xshift=14mm,width=0.40\linewidth,height=60mm,xbar stacked,bar width=9pt,
+ xmin=0,xmax=100,ymin=-0.6,ymax=2.6,ytick={0,1,2},yticklabels={{Agent, main campaign},{Agent, replication},{Reference}},y dir=reverse,
+ xlabel={Share of conclusive source units (\%)},title={\textbf{(b)} Where the units lie},title style={font=\footnotesize},
+ tick label style={font=\footnotesize},yticklabel style={font=\scriptsize,align=right,text width=17mm},label style={font=\footnotesize},
+ legend columns=5,legend style={font=\scriptsize,at={(0.5,-0.32)},anchor=north,draw=none,/tikz/every even column/.append style={column sep=2pt}},
+ legend image code/.code={\fill[#1] (0cm,-0.08cm) rectangle (0.3cm,0.12cm);}]
+\addplot[fill=black!8,draw=white] coordinates {(22.65,0) (24.52,1) (16.52,2)};
+\addlegendentry{1}
+\addplot[fill=black!22,draw=white] coordinates {(19.43,0) (19.99,1) (11.60,2)};
+\addlegendentry{2}
+\addplot[fill=black!38,draw=white] coordinates {(19.03,0) (20.20,1) (19.15,2)};
+\addlegendentry{3--4}
+\addplot[fill=black!55,draw=white] coordinates {(12.73,0) (16.15,1) (15.54,2)};
+\addlegendentry{5--8}
+\addplot[fill=black!75,draw=white] coordinates {(26.17,0) (19.14,1) (37.20,2)};
+\addlegendentry{$\geq$9}
+\end{axis}
+\end{tikzpicture}

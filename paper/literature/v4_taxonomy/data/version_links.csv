@@ -1,0 +1,12 @@
+report_id,study_key,role,rule,reason
+Rf411037ca7,SWEBenchPlus,primary,V1 preprint-and-published,arXiv 2024 preprint and AIware 2026 paper by the same authors report the same benchmark study; counted once
+R0a36019f03,SWEBenchPlus,secondary,V1 preprint-and-published,Published version of Rf411037ca7
+Rea234a8466,PrevaRank,secondary,V1 preprint-and-published,arXiv 2024 preprint of the JSS 2026 PrevaRank article
+R2c0e3482b2,PrevaRank,primary,V1 preprint-and-published,Journal version; same technique and evaluation lineage
+R9aff4b9370,CompositeCommits,primary,V2 extension,Internetware 2022 conference paper on attributed-graph untangling
+Rd84e8f120f,CompositeCommits,secondary,V2 extension,JCST 2025 extension by overlapping authors adds detection to the same untangling technique; counted once because the core mechanism and evidence lineage are shared
+Rc29d61006c,BugBuilder,primary,V2 extension,ICSE 2021 paper introducing BugBuilder (full text read this revision)
+Rd7605e62df,BugBuilder,secondary,V2 extension,TSE 2022 extension of the same approach by the same first authors
+R39c38fcf1d,CSlicer,primary,V2 extension,TSE 2017 journal article on CSlicer semantic history slicing
+R449072c48f,CSlicer,secondary,V3 summary-or-tool,2022 book chapter by the same group summarising the semantic history slicing line of work
+R2f3f7246d8,CSlicer,secondary,V3 summary-or-tool,ICSE 2018 tool demonstration (CSlicerCloud) of the same technique

@@ -1,0 +1,1075 @@
+{
+  "patches": 3444,
+  "units_total": 8332,
+  "units_with_dependents": {
+    "total": 1333,
+    "by_kind": {
+      "source": 1308,
+      "test": 18,
+      "aux": 7
+    }
+  },
+  "source_units_with_dependents_conclusive": 1305,
+  "shift_removable_conclusive_source_units": 2573,
+  "removable_with_dependents": 217,
+  "removable_with_dependents_baseline_needed": {
+    "n": 125,
+    "share": 0.576,
+    "by_outcome": {
+      "goal_fail": 83,
+      "invalid_precheck": 1,
+      "pres_fail": 41
+    },
+    "share_of_all_shift_removable": 0.0486
+  },
+  "outcome_source_all_units_with_dependents": {
+    "recorded": 732,
+    "executed": 589,
+    "precheck": 12
+  },
+  "outcome_all_units_with_dependents": {
+    "goal_fail": 986,
+    "valid": 231,
+    "pres_fail": 104,
+    "invalid": 12
+  },
+  "removable_share": {
+    "agent_main": {
+      "conclusive_source_units": 3206,
+      "instances": 260,
+      "shift": {
+        "removable": 1093,
+        "share": 0.3409232688708671,
+        "lo": 0.28049627537371097,
+        "hi": 0.3987043682177209
+      },
+      "baseline": {
+        "removable": 1098,
+        "share": 0.3424828446662508,
+        "lo": 0.2793201691546834,
+        "hi": 0.4033063477575924
+      }
+    },
+    "agent_replication": {
+      "conclusive_source_units": 3956,
+      "instances": 264,
+      "shift": {
+        "removable": 1152,
+        "share": 0.29120323559150657,
+        "lo": 0.2363712582605217,
+        "hi": 0.34472409765896933
+      },
+      "baseline": {
+        "removable": 1149,
+        "share": 0.2904448938321537,
+        "lo": 0.23645570592547635,
+        "hi": 0.3439322889021359
+      }
+    },
+    "reference": {
+      "conclusive_source_units": 914,
+      "instances": 295,
+      "shift": {
+        "removable": 328,
+        "share": 0.3588621444201313,
+        "lo": 0.255454325993805,
+        "hi": 0.4544721726471211
+      },
+      "baseline": {
+        "removable": 314,
+        "share": 0.3435448577680525,
+        "lo": 0.24133303189421965,
+        "hi": 0.44052491359447005
+      }
+    },
+    "agent_all": {
+      "conclusive_source_units": 7162,
+      "instances": 267,
+      "shift": {
+        "removable": 2245,
+        "share": 0.3134599273945825,
+        "lo": 0.25623583691752216,
+        "hi": 0.3670550931348418
+      },
+      "baseline": {
+        "removable": 2247,
+        "share": 0.31373917900027926,
+        "lo": 0.2583220083914564,
+        "hi": 0.3688289815240074
+      }
+    },
+    "all": {
+      "conclusive_source_units": 8076,
+      "instances": 295,
+      "shift": {
+        "removable": 2573,
+        "share": 0.3185983159980188,
+        "lo": 0.2607537513473204,
+        "hi": 0.3742292508492015
+      },
+      "baseline": {
+        "removable": 2561,
+        "share": 0.3171124318969787,
+        "lo": 0.2588500059726028,
+        "hi": 0.37325167485915384
+      }
+    }
+  },
+  "reverse_direction": {
+    "n_all_kinds_conclusive": 113,
+    "n_source": 113,
+    "units": [
+      {
+        "record": "20250720_mini-v0.0.0-gpt-4o-2024-11-20__sympy__sympy-24661",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20250803_mini-v1.0.0_qwen2-5-coder-32b-instruct__django__django-13410",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20250803_mini-v1.0.0_qwen2-5-coder-32b-instruct__django__django-13410",
+        "uid": "u14",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20250803_mini-v1.0.0_qwen2-5-coder-32b-instruct__sympy__sympy-22914",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-11265",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-16560",
+        "uid": "u08",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-16560",
+        "uid": "u25",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-16819",
+        "uid": "u06",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-16819",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__django__django-16819",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-11618",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-11618",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-16792",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-16792",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_deepseek-3-2-high__sympy__sympy-16792",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-12125",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-12754",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-pro-high__django__django-15503",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-11138",
+        "uid": "u13",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-11211",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-11490",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-12858",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-13346",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-16560",
+        "uid": "u10",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-16560",
+        "uid": "u27",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-13091",
+        "uid": "u39",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u08",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u12",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u13",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u16",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-16792",
+        "uid": "u17",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-24066",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "J",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-2-high__sympy__sympy-24443",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-mini__django__django-12754",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-mini__sympy__sympy-13878",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-mini__sympy__sympy-13878",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-mini__sympy__sympy-13878",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gpt-5-mini__sympy__sympy-13878",
+        "uid": "u10",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__django__django-11138",
+        "uid": "u12",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-13091",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u06",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-16792",
+        "uid": "u08",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-19783",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "J",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_kimi-k2-5-high__sympy__sympy-19783",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "J",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "gold__django__django-11138",
+        "uid": "u12",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "gold__django__django-14011",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "gold__django__django-16263",
+        "uid": "u16",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "gold__django__django-16263",
+        "uid": "u20",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "gold__django__django-16263",
+        "uid": "u21",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "gold__django__django-16560",
+        "uid": "u23",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-haiku-high__django__django-10973",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-haiku-high__django__django-10973",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-haiku-high__django__django-12125",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-haiku-high__sympy__sympy-17655",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-opus-high__django__django-10973",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-opus-high__django__django-11138",
+        "uid": "u13",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-opus-high__django__django-12039",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__django__django-12209",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__django__django-13346",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__sympy__sympy-19783",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__sympy__sympy-19783",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__sympy__sympy-19783",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_claude-4-5-sonnet-high__sympy__sympy-19783",
+        "uid": "u06",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-10973",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-13569",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-13569",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-13569",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-14351",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-15128",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__django__django-16819",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_gemini-3-flash-high__sympy__sympy-16792",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__django__django-12663",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__django__django-12663",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__django__django-16315",
+        "uid": "u18",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__sympy__sympy-11618",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__sympy__sympy-11618",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__sympy__sympy-16792",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__sympy__sympy-16792",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_glm-5-high__sympy__sympy-16792",
+        "uid": "u07",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__django__django-10973",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__django__django-14725",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__django__django-16560",
+        "uid": "u23",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__django__django-16819",
+        "uid": "u03",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u08",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u12",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u13",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-16792",
+        "uid": "u16",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260217_mini-v2.0.0_minimax-2-5-high__sympy__sympy-19346",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__django__django-11885",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__django__django-14351",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__django__django-14351",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__django__django-16560",
+        "uid": "u09",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__django__django-16560",
+        "uid": "u26",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__sympy__sympy-16792",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__sympy__sympy-16792",
+        "uid": "u06",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260219_mini-v2.0.0_gpt-5-2-codex__sympy__sympy-16792",
+        "uid": "u08",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-12125",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-12754",
+        "uid": "u01",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "recorded"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u02",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u04",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-13449",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      },
+      {
+        "record": "20260226_mini-v2.0.0_gemini-3-pro-high__django__django-15503",
+        "uid": "u05",
+        "kind": "source",
+        "shift_label": "N",
+        "outcome": "valid",
+        "outcome_source": "executed"
+      }
+    ]
+  },
+  "patches_with_different_removable_set": {
+    "source_units": 146,
+    "share_of_patches": 0.0424
+  },
+  "examples_import": [
+    {
+      "record": "20260217_mini-v2.0.0_claude-4-5-opus-high__django__django-15161",
+      "unit": "u01",
+      "path": "django/db/models/aggregates.py",
+      "added": "from django.utils.deconstruct import deconstructible",
+      "shift_label": "U",
+      "outcome": "goal_fail",
+      "n_dependents": 8,
+      "dependents": "u02 u03 u04 u05 u06 u07 u08 u09",
+      "why": "u01 adds an import (from django.utils.deconstruct import deconstructible) used by u02 u03 u04 u05 u06 u07 u08 u09. Reverting only u01 leaves those branches in place and the variant fails the goal tests, so the baseline calls it needed; SHIFT withdraws the import with its dependents, the remainder is valid, label U."
+    },
+    {
+      "record": "gold__django__django-14631",
+      "unit": "u01",
+      "path": "django/forms/boundfield.py",
+      "added": "from django.core.exceptions import ValidationError",
+      "shift_label": "U",
+      "outcome": "pres_fail",
+      "n_dependents": 5,
+      "dependents": "u02 u03 u06 u10 u11",
+      "why": "u01 adds an import (from django.core.exceptions import ValidationError) used by u02 u03 u06 u10 u11. Reverting only u01 leaves those branches in place and the variant breaks preserved tests, so the baseline calls it needed; SHIFT withdraws the import with its dependents, the remainder is valid, label U."
+    },
+    {
+      "record": "20260217_mini-v2.0.0_gpt-5-2-high__django__django-12125",
+      "unit": "u01",
+      "path": "django/db/migrations/serializer.py",
+      "added": "import importlib.util",
+      "shift_label": "U",
+      "outcome": "goal_fail",
+      "n_dependents": 4,
+      "dependents": "u03 u04 u05 u06",
+      "why": "u01 adds an import (import importlib.util) used by u03 u04 u05 u06. Reverting only u01 leaves those branches in place and the variant fails the goal tests, so the baseline calls it needed; SHIFT withdraws the import with its dependents, the remainder is valid, label U."
+    }
+  ],
+  "new_executions": 0,
+  "wall_seconds_this_run": 1.3,
+  "oracle_seconds_all_stored_executions": 1195.6,
+  "pending_unknown": 0,
+  "records_dirs": [
+    "results/raw/shift/main/records",
+    "results/raw/shift/replication/records"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "patches": 1674,
+  "complete": 1674,
+  "incomplete": 0,
+  "multi_unit_patches": 797,
+  "shift_replay_ok": 1674,
+  "fallback_rate_all": 0.0042,
+  "fallback_rate_multi": 0.0088,
+  "kappa_valid_multi": 790,
+  "minimality_pass_shrank": 34,
+  "agreement": {
+    "overall": {
+      "n": 1674,
+      "agree": 1665,
+      "rate": 0.9946,
+      "fallback": 7,
+      "fallback_rate": 0.0042
+    },
+    "multi_unit": {
+      "n": 797,
+      "agree": 788,
+      "rate": 0.9887,
+      "fallback": 7,
+      "fallback_rate": 0.0088
+    },
+    "no_J_no_C_no_X (theorem set)": {
+      "n": 1621,
+      "agree": 1621,
+      "rate": 1.0,
+      "fallback": 0,
+      "fallback_rate": 0.0
+    },
+    "no_J_no_C_with_X": {
+      "n": 4,
+      "agree": 4,
+      "rate": 1.0,
+      "fallback": 1,
+      "fallback_rate": 0.25
+    },
+    "has_J": {
+      "n": 7,
+      "agree": 6,
+      "rate": 0.8571,
+      "fallback": 6,
+      "fallback_rate": 0.8571
+    },
+    "has_C": {
+      "n": 43,
+      "agree": 34,
+      "rate": 0.7907,
+      "fallback": 0,
+      "fallback_rate": 0.0
+    },
+    "has_J_and_C": {
+      "n": 1,
+      "agree": 0,
+      "rate": 0.0,
+      "fallback": 0,
+      "fallback_rate": 0.0
+    },
+    "by_label": {
+      "gold": {
+        "n": 295,
+        "agree": 293,
+        "rate": 0.9932,
+        "fallback": 0,
+        "fallback_rate": 0.0
+      },
+      "system": {
+        "n": 1379,
+        "agree": 1372,
+        "rate": 0.9949,
+        "fallback": 7,
+        "fallback_rate": 0.0051
+      }
+    }
+  },
+  "J_patches_witness_differs": {
+    "n": 1,
+    "loo_first_smaller": 0,
+    "loo_first_larger": 1,
+    "same_size": 0
+  },
+  "cost_multi_unit": {
+    "patches": 797,
+    "loo_first": {
+      "n": 797,
+      "total": 6465,
+      "median": 5.0
+    },
+    "shift": {
+      "n": 797,
+      "total": 9006,
+      "median": 5.0
+    },
+    "plain_ddmin_core_total": {
+      "n": 797,
+      "total": 8788,
+      "median": 6.0
+    },
+    "plain_ddmin_search_only": {
+      "n": 797,
+      "total": 6397,
+      "median": 3.0
+    },
+    "trim_core_total": {
+      "n": 797,
+      "total": 6873,
+      "median": 6.0
+    },
+    "trim_search_only": {
+      "n": 797,
+      "total": 4482,
+      "median": 3.0
+    },
+    "on_trim_subset": {
+      "n": 797,
+      "loo_first_total": 6465,
+      "shift_total": 9006,
+      "trim_core_total": 6873
+    },
+    "loo_first_cheaper_than_shift": 291,
+    "loo_first_equal_shift": 499,
+    "loo_first_dearer_than_shift": 7
+  },
+  "cost_by_size_bin": {
+    "2": {
+      "patches": 376,
+      "loo_first": {
+        "n": 376,
+        "total": 1735,
+        "median": 5.0
+      },
+      "shift": {
+        "n": 376,
+        "total": 1735,
+        "median": 5.0
+      },
+      "plain_ddmin_core_total": {
+        "n": 376,
+        "total": 1942,
+        "median": 5.0
+      },
+      "plain_ddmin_search_only": {
+        "n": 376,
+        "total": 814,
+        "median": 2.0
+      },
+      "trim_core_total": {
+        "n": 376,
+        "total": 2152,
+        "median": 6.0
+      },
+      "trim_search_only": {
+        "n": 376,
+        "total": 1024,
+        "median": 3.0
+      },
+      "on_trim_subset": {
+        "n": 376,
+        "loo_first_total": 1735,
+        "shift_total": 1735,
+        "trim_core_total": 2152
+      },
+      "loo_first_cheaper_than_shift": 0,
+      "loo_first_equal_shift": 376,
+      "loo_first_dearer_than_shift": 0
+    },
+    "3-4": {
+      "patches": 249,
+      "loo_first": {
+        "n": 249,
+        "total": 1716,
+        "median": 7.0
+      },
+      "shift": {
+        "n": 249,
+        "total": 1995,
+        "median": 8.0
+      },
+      "plain_ddmin_core_total": {
+        "n": 249,
+        "total": 2105,
+        "median": 8.0
+      },
+      "plain_ddmin_search_only": {
+        "n": 249,
+        "total": 1358,
+        "median": 5.0
+      },
+      "trim_core_total": {
+        "n": 249,
+        "total": 1875,
+        "median": 7.0
+      },
+      "trim_search_only": {
+        "n": 249,
+        "total": 1128,
+        "median": 4.0
+      },
+      "on_trim_subset": {
+        "n": 249,
+        "loo_first_total": 1716,
+        "shift_total": 1995,
+        "trim_core_total": 1875
+      },
+      "loo_first_cheaper_than_shift": 137,
+      "loo_first_equal_shift": 109,
+      "loo_first_dearer_than_shift": 3
+    },
+    "5-8": {
+      "patches": 101,
+      "loo_first": {
+        "n": 101,
+        "total": 1083,
+        "median": 11.0
+      },
+      "shift": {
+        "n": 101,
+        "total": 1507,
+        "median": 14.0
+      },
+      "plain_ddmin_core_total": {
+        "n": 101,
+        "total": 1436,
+        "median": 16.0
+      },
+      "plain_ddmin_search_only": {
+        "n": 101,
+        "total": 1133,
+        "median": 13.0
+      },
+      "trim_core_total": {
+        "n": 101,
+        "total": 1128,
+        "median": 10.0
+      },
+      "trim_search_only": {
+        "n": 101,
+        "total": 825,
+        "median": 7.0
+      },
+      "on_trim_subset": {
+        "n": 101,
+        "loo_first_total": 1083,
+        "shift_total": 1507,
+        "trim_core_total": 1128
+      },
+      "loo_first_cheaper_than_shift": 87,
+      "loo_first_equal_shift": 10,
+      "loo_first_dearer_than_shift": 4
+    },
+    ">=9": {
+      "patches": 71,
+      "loo_first": {
+        "n": 71,
+        "total": 1931,
+        "median": 20.0
+      },
+      "shift": {
+        "n": 71,
+        "total": 3769,
+        "median": 38.0
+      },
+      "plain_ddmin_core_total": {
+        "n": 71,
+        "total": 3305,
+        "median": 33.0
+      },
+      "plain_ddmin_search_only": {
+        "n": 71,
+        "total": 3092,
+        "median": 30.0
+      },
+      "trim_core_total": {
+        "n": 71,
+        "total": 1718,
+        "median": 20.0
+      },
+      "trim_search_only": {
+        "n": 71,
+        "total": 1505,
+        "median": 17.0
+      },
+      "on_trim_subset": {
+        "n": 71,
+        "loo_first_total": 1931,
+        "shift_total": 3769,
+        "trim_core_total": 1718
+      },
+      "loo_first_cheaper_than_shift": 67,
+      "loo_first_equal_shift": 4,
+      "loo_first_dearer_than_shift": 0
+    }
+  },
+  "new_executions": 161,
+  "theorem_prediction_failures": [],
+  "accounting": "core runs = oracle executions in one memoising session with requires closure and syntax pre-check, as SHIFT's oracle_calls: full patch x2 + empty + distinct executed LOO withdrawals + kappa + minimality-pass configs (+ SHIFT reduction on fallback, reusing the cache); cached configs and pre-check rejections are free. plain_ddmin/trim *_core_total = their search-only oracle calls + 3 preconditions.",
+  "records_dir": "results/raw/shift/main/records"
+}

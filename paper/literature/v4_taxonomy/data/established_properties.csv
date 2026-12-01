@@ -1,0 +1,5 @@
+property_id,statement,source,status
+P1,Return a passing reduced variant (delta-debugging lineage),Zeller and Hildebrandt 2002; TRIM; DRA RQ5,"essential, not novel"
+P2,Grade reference patches with the same method,DRA developer calibration,"essential, not novel"
+P3,Report validation cost in executions,TRIM; DRA,"essential, not novel"
+P4,Separate the search oracle from the evaluation oracle,TRIM; runtime contracts,"essential, not novel; SHIFT does not yet meet it"

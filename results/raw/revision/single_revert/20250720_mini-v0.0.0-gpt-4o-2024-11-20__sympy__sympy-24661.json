@@ -1,0 +1,1 @@
+{"record": "20250720_mini-v0.0.0-gpt-4o-2024-11-20__sympy__sympy-24661", "executed": [{"cfg": ["u02", "u03", "u04"], "outcome": "goal_fail", "sec": 1.25}, {"cfg": ["u01", "u02", "u04"], "outcome": "valid", "sec": 1.24}]}

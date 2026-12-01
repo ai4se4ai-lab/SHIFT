@@ -1,0 +1,223 @@
+[
+ {
+  "doi": "10.1109/icse.2012.6227229",
+  "title": "Improving failure-inducing changes identification using coverage analysis",
+  "year": 2012,
+  "authors": [
+   "Kai Yu"
+  ],
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "vol": null,
+  "issue": null,
+  "fp": "1604",
+  "lp": "1606",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/tse.2019.2949568",
+  "title": "Explaining Regressions via Alignment Slicing and Mending",
+  "year": 2019,
+  "authors": [
+   "Haijun Wang",
+   "Yun Lin",
+   "Zijiang Yang",
+   "Jun Sun",
+   "Yang Liu",
+   "Jin Song Dong",
+   "Qinghua Zheng",
+   "Ting Liu"
+  ],
+  "venue": "IEEE Transactions on Software Engineering",
+  "vol": "47",
+  "issue": "11",
+  "fp": "2421",
+  "lp": "2437",
+  "type": "article"
+ },
+ {
+  "doi": "10.1109/scam.2018.00030",
+  "title": "[Research Paper] Untangling Composite Commits Using Program Slicing",
+  "year": 2018,
+  "authors": [
+   "Ward Muylaert",
+   "Coen De Roover"
+  ],
+  "venue": "IEEE International Working Conference on Source Code Analysis and Manipulation (SCAM)",
+  "vol": "2018",
+  "issue": null,
+  "fp": "193",
+  "lp": "202",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/compsac.2017.153",
+  "title": "Interactively Decomposing Composite Changes to Support Code Review and Regression Testing",
+  "year": 2017,
+  "authors": [
+   "Bo Guo",
+   "Myoungkyu Song"
+  ],
+  "venue": "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+  "vol": null,
+  "issue": null,
+  "fp": "118",
+  "lp": "127",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/tse.2026.3692448",
+  "title": "UntCC: Untangling Composite Commits Using Structural and Semantic Information",
+  "year": 2026,
+  "authors": [
+   "Yuzhe Jin",
+   "Lanxin Yang",
+   "He Zhang",
+   "Gongyuan Li",
+   "Jun Lyu",
+   "Bohan Liu",
+   "Xin Zhou",
+   "Hongyu Kuang",
+   "Liming Dong"
+  ],
+  "venue": "IEEE Transactions on Software Engineering",
+  "vol": "52",
+  "issue": "8",
+  "fp": "2282",
+  "lp": "2302",
+  "type": "article"
+ },
+ {
+  "doi": "10.1109/tse.2024.3452252",
+  "title": "Leveraging Large Language Model for Automatic Patch Correctness Assessment",
+  "year": 2024,
+  "authors": [
+   "Xin Zhou",
+   "Bowen Xu",
+   "Kisub Kim",
+   "DongGyun Han",
+   "Hung Huu Nguyen",
+   "Thanh Le-Cong",
+   "Junda He",
+   "Xuan-Bach D. Le",
+   "David Lo"
+  ],
+  "venue": "IEEE Transactions on Software Engineering",
+  "vol": "50",
+  "issue": "11",
+  "fp": "2865",
+  "lp": "2883",
+  "type": "article"
+ },
+ {
+  "doi": "10.1109/icst60714.2024.00036",
+  "title": "Improving Patch Correctness Analysis via Random Testing and Large Language Models",
+  "year": 2024,
+  "authors": [
+   "Facundo Molina",
+   "Juan Manuel Copia",
+   "Alessandra Gorla"
+  ],
+  "venue": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+  "vol": null,
+  "issue": null,
+  "fp": "317",
+  "lp": "328",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/icst69053.2026.00041",
+  "title": "Improving Automated Patch Correctness Assessment by Designing LLM-Based Oracles",
+  "year": 2026,
+  "authors": [
+   "\uc7a5\uc778\uc601",
+   "Jinyoung Kim"
+  ],
+  "venue": "IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+  "vol": null,
+  "issue": null,
+  "fp": "244",
+  "lp": "255",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1145/3180155.3182536",
+  "title": "Overfitting in semantics-based automated program repair",
+  "year": 2018,
+  "authors": [
+   "Xuan-Bach D. Le",
+   "Ferdian Thung",
+   "David Lo",
+   "Claire Le Goues"
+  ],
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "vol": null,
+  "issue": null,
+  "fp": "163",
+  "lp": "163",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/ibf50092.2020.9034821",
+  "title": "Exploring the Differences between Plausible and Correct Patches at Fine-Grained Level",
+  "year": 2020,
+  "authors": [
+   "Bo Kyum Yang",
+   "Jinqiu Yang"
+  ],
+  "venue": "IEEE International Workshop on Intelligent Bug Fixing (IBF)",
+  "vol": null,
+  "issue": null,
+  "fp": "1",
+  "lp": "8",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/icsme64153.2025.00075",
+  "title": "Towards Interaction-Aware Validation Oracles for Multi-Fault Program Repair",
+  "year": 2025,
+  "authors": [
+   "Omar I. Al-Bataineh"
+  ],
+  "venue": "IEEE International Conference on Software Maintenance (ICSM)",
+  "vol": null,
+  "issue": null,
+  "fp": "755",
+  "lp": "760",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/sse72781.2026.00047",
+  "title": "Complexity Backpressure for AI Coding Agents: A Cross-Model Study on Substantive Software Tasks",
+  "year": 2026,
+  "authors": [
+   "Anthony Shaw",
+   "Amin Beheshti"
+  ],
+  "venue": "IEEE International Conference on Software Services Engineering (SSE)",
+  "vol": null,
+  "issue": null,
+  "fp": "355",
+  "lp": "362",
+  "type": "conference-paper"
+ },
+ {
+  "doi": "10.1109/icse55347.2025.00115",
+  "title": "Datalog-Based Language-Agnostic Change Impact Analysis for Microservices",
+  "year": 2025,
+  "authors": [
+   "Qingkai Shi",
+   "Xiaoheng Xie",
+   "Xianjin Fu",
+   "Peng Di",
+   "Huawei Li",
+   "Ang Zhou",
+   "Gang Fan"
+  ],
+  "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+  "vol": null,
+  "issue": null,
+  "fp": "78",
+  "lp": "89",
+  "type": "conference-paper"
+ }
+]

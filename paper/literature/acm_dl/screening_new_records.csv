@@ -1,0 +1,18 @@
+n,key,year,title,decision,criterion,reason,basis,queries
+1,10.1145/3763053,2025,Boosting Program Reduction with the Missing Piece of Syntax-Guided Transformations,exclude,E1,"Program reduction for language processors, not code changes",title and abstract,Q1
+2,10.1145/1137983.1137996,2006,Mining sequences of changed-files from version histories,exclude,W,"2006, before the 2009 window",title and abstract,Q2
+3,10.1145/3841192.3841748,2026,CausalPatch: Count-Constrained Causal Repair for User-Edited Multi-Shot Narratives,exclude,E1,Storyboard narratives,title and abstract,Q5
+4,10.1145/1328408.1328425,2008,Unparsed patterns: easy user-extensibility of program manipulation tools,exclude,W,2008,title and abstract,Q5
+5,10.1145/2109211.2109212,2008,Firewall policy change-impact analysis,exclude,W,2008,title and abstract,Q7
+6,10.1145/3832295,2026,CARE: Cascading Impact-Aware Compliance Test Suite Evolution under Regulatory Changes,exclude,I1,Regulatory test-suite evolution,title and abstract,Q7
+7,10.1109/sess.2007.5,2007,Automated Test Generation for Access Control Policies via Change-Impact Analysis,exclude,W,2007,title and abstract,Q7
+8,10.1145/1512475.1512493,2008,Towards a more efficient static software change impact analysis method,exclude,W,2008,title and abstract,Q7
+9,10.14778/3565838.3565855,2022,"Bolt-on, Compact, and Rapid Program Slicing for Notebooks",exclude,I1,"Notebook slicing, not parts of a code change",title and abstract,N1
+10,10.1145/3155112.3161600,2017,Reducing the Attack Surface: Sometimes you can give the monkey a less dangerous club.,exclude,E3,Magazine column,title and abstract,N1
+11,10.1145/1512475.1512492,2008,Effective identification of failure-inducing changes: a hybrid approach,exclude,W,2008,title and abstract,N2
+12,10.1145/1370175.1370184,2008,Celadon: a change impact analysis tool for aspect-oriented programs,exclude,W,2008,title and abstract,N2
+13,10.1145/1062455.1062598,2005,Chianti: a change impact analysis tool for java programs,exclude,W,2005,title and abstract,N2
+14,10.1145/3808126,2026,Automated Detection of Configuration-Specific Security Vulnerabilities via Patch Analysis,exclude,I1,Maps security patches to configuration variants; consistent with the historical I1 exclusion of the PatchLens tool paper,title and abstract,N4
+15,10.1109/icse.2019.00020,2019,Harnessing evolution for multi-hunk program repair,exclude,E2,Multi-hunk repair technique (Hercules); same decision as in the IEEE Xplore check,title and abstract,N4
+16,10.1145/3793302.3793604,2026,An Empirical Study of Tests in Agentic Pull Requests,exclude,I1,Test inclusion and merge outcomes of agentic PRs; consistent with the I1 exclusion of the other MSR 2026 agentic-PR studies,title and abstract,N5
+17,10.1145/3793302.3793615,2026,Beyond Bug Fixes: An Empirical Investigation of Post-Merge Code Quality Issues in Agent-Generated Pull Requests,include,,"Characterizes code-quality issues introduced by merged agent bug-fix PRs via base/merge differential analysis (full text, Sec. 2); analogous to the included Chen et al. 2025",full text,N5

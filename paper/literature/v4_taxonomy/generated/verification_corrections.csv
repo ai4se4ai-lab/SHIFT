@@ -1,0 +1,56 @@
+study_id,field,historical_value,verified_value
+S:R0b9a7e00ea,goal_preservation_separation,not reported,absent (verified)
+S:R0b9a7e00ea,guarantee,"1-minimality [abstract-level, unverified]",none stated (verified)
+S:R1b43919081,mechanism,Counterfactual execution; Human annotation; Whole-variant test execution,removes Counterfactual execution (rule M1)
+S:R1daaf4deb3,goal_preservation_separation,not reported,absent (verified)
+S:R1e3f02c4e1,goal_preservation_separation,not reported,absent (verified)
+S:R1e3f02c4e1,guarantee,not reported,none stated (verified)
+S:R26ef6fd0e2,dependency_treatment,not reported,absent (verified)
+S:R26ef6fd0e2,goal_preservation_separation,not reported,absent (verified)
+S:R26ef6fd0e2,guarantee,not reported,none stated (verified)
+S:R30b9dd2267,dependency_treatment,partial,absent (verified)
+S:R31158a4647,goal_preservation_separation,not reported,absent (verified)
+S:R31158a4647,guarantee,not reported,none stated (verified)
+S:R39c38fcf1d,goal_preservation_separation,not reported,absent (verified)
+S:R4433b0ebac,dependency_treatment,present,partial
+S:R4433b0ebac,goal_preservation_separation,absent (historical full-text extraction),present
+S:R4433b0ebac,guarantee,none stated,conditional
+S:R45b8c4d288,goal_preservation_separation,not reported,absent (verified)
+S:R58f453a76c,goal_preservation_separation,not reported,absent (verified)
+S:R62f2667b91,mechanism,Counterfactual execution; LLM judgment; Whole-variant test execution,"removes Counterfactual execution (rule M1, Abstract: executes candidate and gold patches to find tests )"
+S:R65d07671ce,goal_preservation_separation,not reported,absent (verified)
+S:R65d07671ce,guarantee,not reported,none stated (verified)
+S:R707b3f5954,goal_preservation_separation,absent (historical full-text extraction),partial
+S:R707b3f5954,guarantee,none stated,conditional
+S:R76bb39fa4e,goal_preservation_separation,not reported,absent (verified)
+S:R76bb39fa4e,guarantee,not reported,none stated (verified)
+S:R82c06ae816,goal_preservation_separation,not reported,absent (verified)
+S:R82c06ae816,guarantee,"Minimality under an assumption [abstract-level, unverified]",none stated (verified)
+S:R8388f29493,goal_preservation_separation,present,partial
+S:R8aa32eb42b,dependency_treatment,partial,present
+S:R8aa32eb42b,goal_preservation_separation,not reported,absent (verified)
+S:R8aa32eb42b,guarantee,not reported,conditional
+S:R9aff4b9370,dependency_treatment,present,partial
+S:R9aff4b9370,goal_preservation_separation,not reported,absent (verified)
+S:R9aff4b9370,guarantee,not reported,none stated (verified)
+S:R9bada17764,goal_preservation_separation,not reported,absent (verified)
+S:R9bada17764,guarantee,not reported,none stated (verified)
+S:Rb1375e0e92,goal_preservation_separation,not reported,absent (verified)
+S:Rb1375e0e92,guarantee,not reported,none stated (verified)
+S:Rb53c4f62e4,guarantee,not reported,none stated (verified)
+S:Rc147c8b478,guarantee,not reported,none stated (verified)
+S:Rc29d61006c,goal_preservation_separation,absent (historical full-text extraction),present
+S:Rd8f1954025,dependency_treatment,not reported,partial
+S:Rd8f1954025,goal_preservation_separation,not reported,absent (verified)
+S:Rd8f1954025,guarantee,not reported,none stated (verified)
+S:Rda6e3acdd0,goal_preservation_separation,not reported,present
+S:Rda6e3acdd0,guarantee,not reported,none stated (verified)
+S:Re7d682c667,mechanism,Counterfactual execution; Learned model; Whole-variant test execution,removes Counterfactual execution (rule M1)
+S:Rebd6105028,goal_preservation_separation,not reported,absent (verified)
+S:Rebd6105028,guarantee,not reported,conditional
+S:Rf3097b0f7b,dependency_treatment,present,partial
+S:Rf3097b0f7b,goal_preservation_separation,not reported,absent (verified)
+S:Rf3097b0f7b,guarantee,not reported,none stated (verified)
+S:Rf90eeaf5a6,mechanism,Counterfactual execution; Learned model; Static dependency analysis; Whole-variant test execution,removes Counterfactual execution (rule M1)
+S:Rfb965ee7df,goal_preservation_separation,not reported,absent (verified)
+S:Rfb965ee7df,guarantee,not reported,none stated (verified)

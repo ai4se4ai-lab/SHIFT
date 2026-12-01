@@ -1,0 +1,318 @@
+{
+ "note": "Computed by script from extraction.jsonl; families assigned by priority rules (F1 agent/LLM patch with sub-patch unit; F2 other agent/LLM; then by theme).",
+ "rows": [
+  {
+   "family_id": "F1",
+   "family": "Edit-level analysis and minimization of agent/LLM patches",
+   "definition": "Studies of LLM or coding-agent patches that look below the whole patch (hunk, statement, edit, trajectory step) to find unneeded, risky or misplaced parts, or to shrink the patch.",
+   "n_studies": 18,
+   "year_range": [
+    2025,
+    2026
+   ],
+   "representative_ids": [
+    "R731f1c46c1",
+    "R30b9dd2267",
+    "R8388f29493",
+    "R4433b0ebac",
+    "Reba78ec96d",
+    "R7cdfeb5de9",
+    "R254a07d22e"
+   ],
+   "pct_handle_dependencies_yes": 11.1,
+   "pct_handle_dependencies_yes_or_partial": 38.9,
+   "pct_separate_goal_preservation": 16.7,
+   "pct_per_part_explanation": 27.8,
+   "pct_state_guarantee": 5.6,
+   "pct_agent_or_llm_patches": 100.0,
+   "pct_counterfactual_execution": 11.1,
+   "representative_ids_quality_ranked": [
+    "Reba78ec96d",
+    "Re288176d83",
+    "R79f50a39bd",
+    "R254a07d22e",
+    "Rd80ab81919"
+   ],
+   "representative": [
+    "R731f1c46c1 (2026) TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization",
+    "R30b9dd2267 (2026) How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+    "R8388f29493 (2026) Toward Bounding Coding-Agent Autonomy in Software Maintenance: A Pilot Study of Boundary Contracts",
+    "R4433b0ebac (2026) Runnable Commit Untangling for Coding Agents",
+    "Reba78ec96d (2026) To Add Is Machine, To Delete Is Human: Measuring and Mitigating Deletion Avoidance in LLM Code Editing",
+    "R7cdfeb5de9 (2026) Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
+    "R254a07d22e (2026) When Models Edit Too Much: On the Fidelity of Minimal Code Edits"
+   ],
+   "latex_cell_cite_ids": "R731f1c46c1,R30b9dd2267,R8388f29493,R4433b0ebac,Reba78ec96d,R7cdfeb5de9,R254a07d22e"
+  },
+  {
+   "family_id": "F2",
+   "family": "Whole-patch evaluation of agent/LLM patches and benchmark validity",
+   "definition": "Studies that judge agent or LLM patches as a whole (resolution, overfitting, security, test-suite weakness, verbosity) without attributing individual edits.",
+   "n_studies": 25,
+   "year_range": [
+    2024,
+    2026
+   ],
+   "representative_ids": [
+    "R707b3f5954",
+    "R1b43919081",
+    "Rf90eeaf5a6",
+    "R58d5728ea6",
+    "Re7d682c667",
+    "Rc147c8b478"
+   ],
+   "pct_handle_dependencies_yes": 0.0,
+   "pct_handle_dependencies_yes_or_partial": 4.0,
+   "pct_separate_goal_preservation": 12.0,
+   "pct_per_part_explanation": 0.0,
+   "pct_state_guarantee": 0.0,
+   "pct_agent_or_llm_patches": 100.0,
+   "pct_counterfactual_execution": 16.0,
+   "representative_ids_quality_ranked": [
+    "R5198ea45a0",
+    "R1ff2b0ee7b",
+    "R16fd37987f",
+    "R5d22cbdac7",
+    "Re6544e6755"
+   ],
+   "representative": [
+    "R707b3f5954 (2026) Refine After Generation: Toward Correct and Concise Patches in LLM-based Program Repair",
+    "R1b43919081 (2025) Are \"Solved Issues\" in SWE-bench Really Solved Correctly? An Empirical Study",
+    "Rf90eeaf5a6 (2026) SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on Test-based Benchmark",
+    "R58d5728ea6 (2025) UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench",
+    "Re7d682c667 (2026) Probe to Generate: Program Variant-Guided Test Augmentation for Repository-Level Repair Benchmarks",
+    "Rc147c8b478 (2026) Investigating Test Overfitting on SWE-bench"
+   ],
+   "latex_cell_cite_ids": "R707b3f5954,R1b43919081,Rf90eeaf5a6,R58d5728ea6,Re7d682c667,Rc147c8b478"
+  },
+  {
+   "family_id": "F3",
+   "family": "Patch-correctness assessment for APR and human patches",
+   "definition": "Whole-patch verdict, ranking or measurement of plausible/overfitting patches from APR tools or developers using tests, similarity, learned models, or dynamic analysis.",
+   "n_studies": 59,
+   "year_range": [
+    2015,
+    2026
+   ],
+   "representative_ids": [
+    "R56a8bb2bee",
+    "R96e295fcbf",
+    "R9ba5dc35cc",
+    "R4b6c2844ec"
+   ],
+   "pct_handle_dependencies_yes": 0.0,
+   "pct_handle_dependencies_yes_or_partial": 3.4,
+   "pct_separate_goal_preservation": 11.9,
+   "pct_per_part_explanation": 3.4,
+   "pct_state_guarantee": 1.7,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 0.0,
+   "representative_ids_quality_ranked": [
+    "Rc1cc1c3846",
+    "Rfa03bf63cc",
+    "R4b6c2844ec",
+    "R929ed7e5a3",
+    "R56a8bb2bee"
+   ],
+   "representative": [
+    "R56a8bb2bee (2023) A Large-Scale Empirical Review of Patch Correctness Checking Approaches",
+    "R96e295fcbf (2015) Is the cure worse than the disease? overfitting in automated program repair",
+    "R9ba5dc35cc (2023) Invalidator: Automated Patch Correctness Assessment via Semantic and Syntactic Reasoning",
+    "R4b6c2844ec (2026) Unveiling Practical Shortcomings of Patch Overfitting Detection Techniques"
+   ],
+   "latex_cell_cite_ids": "R56a8bb2bee,R96e295fcbf,R9ba5dc35cc,R4b6c2844ec"
+  },
+  {
+   "family_id": "F4",
+   "family": "Change reduction, delta debugging and minimal repair",
+   "definition": "Techniques that shrink a change, failing input or patch to a smaller one that still satisfies a property, mostly on human changes.",
+   "n_studies": 10,
+   "year_range": [
+    2011,
+    2025
+   ],
+   "representative_ids": [
+    "Rc29d61006c",
+    "Rd7605e62df",
+    "R82c06ae816",
+    "R1daaf4deb3",
+    "Rd8f1954025"
+   ],
+   "pct_handle_dependencies_yes": 20.0,
+   "pct_handle_dependencies_yes_or_partial": 60.0,
+   "pct_separate_goal_preservation": 0.0,
+   "pct_per_part_explanation": 20.0,
+   "pct_state_guarantee": 30.0,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 80.0,
+   "representative_ids_quality_ranked": [
+    "Rc29d61006c",
+    "R479be7d1f6",
+    "Rd8f1954025",
+    "R82c06ae816",
+    "Rd7605e62df"
+   ],
+   "representative": [
+    "Rc29d61006c (2021) Extracting Concise Bug-Fixing Patches from Human-Written Patches in Version Control Systems",
+    "Rd7605e62df (2022) BugBuilder: An Automated Approach to Building Bug Repository",
+    "R82c06ae816 (2024) C2D2: Extracting Critical Changes for Real-World Bugs with Dependency-Sensitive Delta Debugging",
+    "R1daaf4deb3 (2018) Automated patch extraction via syntax- and semantics-aware Delta debugging on source code changes",
+    "Rd8f1954025 (2012) Practical isolation of failure-inducing changes for debugging regression faults"
+   ],
+   "latex_cell_cite_ids": "Rc29d61006c,Rd7605e62df,R82c06ae816,R1daaf4deb3,Rd8f1954025"
+  },
+  {
+   "family_id": "F5",
+   "family": "Commit and change untangling",
+   "definition": "Partition a composite or tangled change into concern-specific parts, mostly by static dependencies, similarity or learned models.",
+   "n_studies": 31,
+   "year_range": [
+    2013,
+    2026
+   ],
+   "representative_ids": [
+    "R992d062db0",
+    "Rfb19d055a6",
+    "R1b9bad653c",
+    "R06a41bde15"
+   ],
+   "pct_handle_dependencies_yes": 35.5,
+   "pct_handle_dependencies_yes_or_partial": 67.7,
+   "pct_separate_goal_preservation": 0.0,
+   "pct_per_part_explanation": 19.4,
+   "pct_state_guarantee": 0.0,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 0.0,
+   "representative_ids_quality_ranked": [
+    "R992d062db0",
+    "R6d0ab30b59",
+    "R44609813da",
+    "Rfb19d055a6",
+    "R1b9bad653c"
+   ],
+   "representative": [
+    "R992d062db0 (2026) Atomizer: An LLM-based Collaborative Multi-Agent Framework for Intent-Driven Commit Untangling",
+    "Rfb19d055a6 (2020) Flexeme: untangling commits using lexical flows",
+    "R1b9bad653c (2025) LLM-Driven Collaborative Model for Untangling Commits via Explicit and Implicit Dependency Reasoning",
+    "R06a41bde15 (2013) The impact of tangled code changes"
+   ],
+   "latex_cell_cite_ids": "R992d062db0,Rfb19d055a6,R1b9bad653c,R06a41bde15"
+  },
+  {
+   "family_id": "F6",
+   "family": "Semantic history slicing",
+   "definition": "Extract the subset of a version history or edits needed for a behavior, with dependency-aware slicing.",
+   "n_studies": 8,
+   "year_range": [
+    2011,
+    2022
+   ],
+   "representative_ids": [
+    "Rc4fcd7071f",
+    "R7c7bddc24f",
+    "R39c38fcf1d",
+    "R449072c48f"
+   ],
+   "pct_handle_dependencies_yes": 87.5,
+   "pct_handle_dependencies_yes_or_partial": 87.5,
+   "pct_separate_goal_preservation": 0.0,
+   "pct_per_part_explanation": 0.0,
+   "pct_state_guarantee": 50.0,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 50.0,
+   "representative_ids_quality_ranked": [
+    "Rc4fcd7071f",
+    "R44c8959e76",
+    "R39c38fcf1d",
+    "R7c7bddc24f",
+    "R31158a4647"
+   ],
+   "representative": [
+    "Rc4fcd7071f (2019) Precise semantic history slicing through dynamic delta refinement",
+    "R7c7bddc24f (2020) GenSlice: Generalized Semantic History Slicing",
+    "R39c38fcf1d (2017) Semantic Slicing of Software Version Histories",
+    "R449072c48f (2022) Semantic History Slicing"
+   ],
+   "latex_cell_cite_ids": "Rc4fcd7071f,R7c7bddc24f,R39c38fcf1d,R449072c48f"
+  },
+  {
+   "family_id": "F7",
+   "family": "Change impact analysis at the edit level",
+   "definition": "Determine which parts of a change affect which behaviors, tests or program entities.",
+   "n_studies": 13,
+   "year_range": [
+    2009,
+    2025
+   ],
+   "representative_ids": [
+    "R1e68cfe7f9",
+    "R66081e1bfc",
+    "R58f453a76c"
+   ],
+   "pct_handle_dependencies_yes": 53.8,
+   "pct_handle_dependencies_yes_or_partial": 84.6,
+   "pct_separate_goal_preservation": 0.0,
+   "pct_per_part_explanation": 30.8,
+   "pct_state_guarantee": 7.7,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 7.7,
+   "representative_ids_quality_ranked": [
+    "R58f453a76c",
+    "R66081e1bfc",
+    "R1e68cfe7f9",
+    "R81f78502d8",
+    "R61a74d641c"
+   ],
+   "representative": [
+    "R1e68cfe7f9 (2019) Explaining Regressions via Alignment Slicing and Mending",
+    "R66081e1bfc (2013) FaultTracer : a spectrum\u2010based approach to localizing failure\u2010inducing program edits",
+    "R58f453a76c (2017) Refining interprocedural change-impact analysis using equivalence relations"
+   ],
+   "latex_cell_cite_ids": "R1e68cfe7f9,R66081e1bfc,R58f453a76c"
+  },
+  {
+   "family_id": "F8",
+   "family": "Test adequacy for patches and other",
+   "definition": "Studies of test-suite adequacy for judging changes (mutation, coverage of the change) and miscellaneous works.",
+   "n_studies": 3,
+   "year_range": [
+    2009,
+    2025
+   ],
+   "representative_ids": [
+    "R9b2c2c39b5",
+    "R046bde0a71",
+    "Rec5248915d"
+   ],
+   "pct_handle_dependencies_yes": 0.0,
+   "pct_handle_dependencies_yes_or_partial": 33.3,
+   "pct_separate_goal_preservation": 0.0,
+   "pct_per_part_explanation": 100.0,
+   "pct_state_guarantee": 0.0,
+   "pct_agent_or_llm_patches": 0.0,
+   "pct_counterfactual_execution": 0.0,
+   "representative_ids_quality_ranked": [
+    "R9b2c2c39b5",
+    "R046bde0a71",
+    "Rec5248915d"
+   ],
+   "representative": [
+    "R9b2c2c39b5 (2025) Enhancing Pull Request Reviews: Leveraging Large Language Models to Detect Inconsistencies Between Issues and Pull Requests",
+    "R046bde0a71 (2024) On Refining the SZZ Algorithm with Bug Discussion Data",
+    "Rec5248915d (2009) Tool Support for Change-Centric Test Development"
+   ],
+   "latex_cell_cite_ids": "R9b2c2c39b5,R046bde0a71,Rec5248915d"
+  }
+ ],
+ "total": {
+  "family": "ALL",
+  "n_studies": 167,
+  "pct_handle_dependencies_yes": 17.4,
+  "pct_handle_dependencies_yes_or_partial": 33.5,
+  "pct_separate_goal_preservation": 7.8,
+  "pct_per_part_explanation": 13.2,
+  "pct_state_guarantee": 6.0,
+  "pct_agent_or_llm_patches": 25.7,
+  "pct_counterfactual_execution": 11.4
+ }
+}

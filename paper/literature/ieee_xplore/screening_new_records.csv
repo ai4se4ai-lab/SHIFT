@@ -1,0 +1,59 @@
+n,key,year,title,decision,criterion,screener,queries
+1,10.1109/TCSVT.2026.3657945,2026,SoEdit: Improving Instruction-Driven Object Editing by Focusing on a Single Object Within a Cropped Region,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",N1
+2,10.1109/ICSE.2019.00020,2019,Harnessing Evolution for Multi-Hunk Program Repair,exclude,E2,"Claude Code (claude-opus-5-5), title and abstract",N4
+3,10.1109/ESIAT.2009.58,2009,Study on Driving Forces of Small-Scale Land Use Based on Logistic Regression Model A Case Study of Fubei Farm of Xinjiang Province,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+4,10.1109/ICSE.2015.46,2015,A Synergistic Analysis Method for Explaining Failed Regression Tests,include,,"Claude Code (claude-opus-5-5), title and abstract",Q1
+5,5488549,2010,Analytical survey on automated software test data evaluation,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+6,10.1109/CEC55065.2022.9870238,2022,Test Case Prioritization and Reduction Using Hybrid Quantum-behaved Particle Swarm Optimization,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+7,10.1109/ICSTW.2018.00076,2018,Effects of an Economic Approach for Test Case Selection and Reduction for a Large Industrial Project,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+8,10.1109/CSICSSE.2017.8320118,2017,Test suite reduction using data mining techniques: A review article,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+9,10.1109/SCAM51674.2020.00008,2020,Incremental Flow Analysis through Computational Dependency Reification,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+10,10.1109/ACCESS.2024.3497321,2024,CS-FuzGA-PTS: Maximizing Fault Detection Through Optimizing T-Way Test Suite Prioritization Based on Boundary Value Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q1
+11,9284005,2020,Planning for Untangling: Predicting the Difficulty of Merge Conflicts,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q2
+12,10.1109/ICSE.2017.74,2017,Fuzzy Fine-Grained Code-History Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q3
+13,10.1109/IGARSS.2013.6723576,2013,Interactive satellite image change detection,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q5
+14,10.1109/ICPR.2016.7900147,2016,Misalignment resilient CCA for interactive satellite image change detection,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q5
+15,10.23919/APSAR64635.2025.11392382,2025,Examination of Change Detection in Urban Area Using Polsar by Changing the Basis,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q5
+16,10.1109/EITCE70137.2026.11634507,2026,TACE: Task-Aware Counterfactual Exploration for Regional Resource Allocation under Sparse Feedback,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q5
+17,10.1109/LGRS.2025.3581725,2025,GFMNet: A Frequency-Aware Feature Fusion Network for Remote Sensing Change Detection,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q5
+18,10.1109/TD-ASIA.2009.5356923,2009,S/W change impact analysis tool in railway system,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+19,10.1109/SANER.2016.101,2016,Generalizing the Analysis of Evolutionary Coupling for Software Change Impact Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+20,10.1109/ICSME.2017.29,2017,SimEvo: Testing Evolving Multi-process Software Systems,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+21,10.1109/SANER48275.2020.9054846,2020,Associating Code Clones with Association Rules for Change Impact Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+22,10.1109/IBCAST.2016.7429908,2016,Change impact analysis with a software traceability approach to support software maintenance,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+23,10.1109/RE.2012.6345814,2012,Requirements Composition Table explained,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+24,10.1109/ICOSAAS68663.2026.11648694,2026,Operationalizing Large Language Models for Automated Software Requirement Interpretation and Change Impact Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+25,10.1109/ASE.2015.58,2015,Configuration-Aware Change Impact Analysis (T),exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+26,10.1109/QRS-C60940.2023.00032,2023,ECIA: Elaborate Change Impact Analysis Based on Sub-Statement Level Dependency Graph,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+27,10.1109/APSEC.2012.89,2012,A Change Impact Analysis Approach for the Software Development Phase,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+28,10.1109/ASWEC.2009.39,2009,An Approach for Comparison of Architecture Level Change Impact Analysis Methods and Their Relevance in Web Systems Evolution,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+29,10.1109/CSMR.2013.72,2013,PINCETTE - Validating Changes and Upgrades in Networked Software,exclude,E3,"Claude Code (claude-opus-5-5), title and abstract",Q7
+30,10.1109/SEAA.2017.64,2017,Utilizing Change Impact Analysis for Effort Estimation in Agile Development,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+31,10.1109/I-SMAC70384.2026.11747556,2026,KEDA: Knowledge-Graph-Enhanced Reasoning for Cross-Artifact Change-Impact Analysis and Question Answering in Electronic Design Automation,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+32,10.1109/SERE.2014.18,2014,Estimating the Accuracy of Dynamic Change-Impact Analysis Using Sensitivity Analysis,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+33,8543449,2018,How Do Android Operating System Updates Impact Apps?,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+34,10.1109/ISSC70693.2026.11792294,2026,DevOps Practices for Managing Complex Salesforce Metadata Landscapes: Impact Analysis and Inner Loop Optimisation in VS Code,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+35,10.1109/TR.2015.2481000,2016,Prioritizing Change-Impact Analysis via Semantic Program-Dependence Quantification,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+36,10.1109/MITP.2018.043141666,2018,Change Taxonomy: A Fine-Grained Classification of Software Change,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+37,10.1109/CGO.2013.6494984,2013,Profmig: A framework for flexible migration of program profiles across software versions,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+38,10.1109/SafeConfig.2011.6111679,2011,Vulnerability hierarchies in access control configurations,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+39,4809984,2009,An architectural design decision-centric approach to architectural evolution,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+40,10.1109/SSIRI.2011.20,2011,Evaluation of Experiences from Applying the PREDIQT Method in an Industrial Case Study,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+41,10.1109/VISSOFT52517.2021.00013,2021,Continuous Rationale Visualization,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+42,10.1109/RESEM70152.2026.11721653,2026,PLM-Driven Adoption of Model-Based Systems Engineering: An RFLP-Based Framework for Automotive System Development,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+43,10.1109/DAPSE.2013.6603802,2013,Exploring software engineering data with formal concept analysis,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+44,10.1109/ICSME46990.2020.00100,2020,A toolset to support a software maintenance process in academic environments,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+45,10.1109/QRS-C.2019.00110,2019,"Fault Density, Fault Depth and Fault Multiplicity: The Reward of Discernment",exclude,E3,"Claude Code (claude-opus-5-5), title and abstract",Q7
+46,10.1109/SOSE62659.2024.10620964,2024,Graph-based Parameter Management for Configuration Controlled Multi-level Modeling of Cyber-physical Systems,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+47,10.1109/RE.2013.6636722,2013,A review of traceability research at the requirements engineering conferencere@21,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+48,10.1109/AERO58975.2024.10521274,2024,Digital Transformation of the NASA Engineering Domain,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+49,10.1109/WICSA-ECSA.212.55,2012,Documenting Early Architectural Assumptions in Scenario-Based Requirements,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+50,10.1109/ISSREW51248.2020.00087,2020,Towards Automated Evidence Generation for Rapid and Continuous Software Certification,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+51,10.1109/SCAM.2014.25,2014,SENSA: Sensitivity Analysis for Quantitative Change-Impact Prediction,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+52,10.1109/EmpiRE.2011.6046255,2011,Proximity-based traceability: An empirical validation using ranked retrieval and set-based measures,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+53,10.1109/TCAD.2023.3303220,2024,Automated Model-Based Assurance Case Management Using Constrained Natural Language,exclude,E1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+54,10.1109/ICSM.2009.5306311,2009,Incremental call graph reanalysis for AspectJ software,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+55,10.1109/ICSM.2015.7332477,2015,GreenAdvisor: A tool for analyzing the impact of software evolution on energy consumption,exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q7
+56,10.1109/ICSM.2012.6404867,2012,[Front cover],exclude,E3,"Claude Code (claude-opus-5-5), title and abstract",Q7
+57,10.1109/ASWEC.2009.2,2009,[Title page iii],exclude,E3,"Claude Code (claude-opus-5-5), title and abstract",Q7
+58,10.1109/ASE63991.2025.00192,2025,"SPICE: An Automated SWE-Bench Labeling Pipeline for Issue Clarity, Test Coverage, and Effort Estimation",exclude,I1,"Claude Code (claude-opus-5-5), title and abstract",Q8

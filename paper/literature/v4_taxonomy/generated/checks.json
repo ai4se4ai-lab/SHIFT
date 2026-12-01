@@ -1,0 +1,217 @@
+[
+ {
+  "check": "historical: hits = records + duplicates + no-title + known",
+  "ok": true,
+  "detail": "2502 vs 1572+924+6+0"
+ },
+ {
+  "check": "historical: records = excluded_ta + sought_ft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical: sought = excluded_ft + included + not_retrieved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical: primary TA reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical: primary FT reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical: no unresolved conflicts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "amendment: hits = records + duplicates + no-title + known",
+  "ok": true,
+  "detail": "640 vs 506+62+0+72"
+ },
+ {
+  "check": "amendment: records = excluded_ta + sought_ft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "amendment: sought = excluded_ft + included + not_retrieved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "amendment: primary TA reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "amendment: primary FT reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "amendment: no unresolved conflicts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "digital_library: hits = records + duplicates + no-title + known",
+  "ok": true,
+  "detail": "470 vs 75+64+0+331"
+ },
+ {
+  "check": "digital_library: records = excluded_ta + sought_ft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "digital_library: sought = excluded_ft + included + not_retrieved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "digital_library: primary TA reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "digital_library: primary FT reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "digital_library: no unresolved conflicts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "all: hits = records + duplicates + no-title + known",
+  "ok": true,
+  "detail": "3612 vs 2153+1050+6+403"
+ },
+ {
+  "check": "all: records = excluded_ta + sought_ft",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "all: sought = excluded_ft + included + not_retrieved",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "all: primary TA reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "all: primary FT reasons sum",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "all: no unresolved conflicts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical identified total matches stored PRISMA (2502)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical included reports (as historically decided) match stored PRISMA (167)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical FT exclusions (as historically decided) match stored PRISMA (78)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "historical TA exclusions match stored PRISMA (1327)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target Rf411037ca7 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R0a36019f03 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target Rea234a8466 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R2c0e3482b2 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R9aff4b9370 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target Rd84e8f120f is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target Rc29d61006c is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target Rd7605e62df is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R39c38fcf1d is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R449072c48f is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "version link target R2f3f7246d8 is an included report",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "study ids unique",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "every included report maps to exactly one study",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "every included report has an extraction row",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "check": "every extraction row is an included report",
+  "ok": true,
+  "detail": ""
+ }
+]

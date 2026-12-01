@@ -1,0 +1,237 @@
+study_key,record_id,version,capability,state,locator,evidence_note,interpretation
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K1,P,Abstract; Sec. IV-A,Edit actions recorded in the trajectory are the removable units,Sub-patch units derived from the trajectory
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K2,P,Fig. 3; Alg. 1,Candidate removals are applied and validated by re-running the validation suite TF,Counterfactual execution
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K3,C,Alg. 1 (coarse-to-fine levels),Removes whole edit sequences and files before single edit actions; a removal is accepted when TF still passes,Group removals along trajectory structure; no search over arbitrary combinations
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K4,C,Sec. IV-A; Sec. I,Trajectory grouping is used because the necessity of one edit depends on others,Trajectory order serves as a dependency proxy; no explicit requires relation
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K5,A,Sec. V (oracle definitions),TF is the agent's own tests (SWE-bench Verified) or a crash-reproducing script (Live-kBench); one undifferentiated pass/fail signal,No separation of goal and preservation obligations described
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K6,P,p.7 Sec. V,Oracle tests are used only for evaluation and are never available to TRIM during minimization,Search oracle differs from evaluation oracle
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K7,C,Fig. 4,Output is the minimized patch; removed edits are labelled CodeSlop,Binary retained/removed per edit action; no contextual roles
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K8,P,p.7 One-Minimality Guarantee,TRIM-G repeats each phase to a local fixpoint so no remaining edit can be removed,1-minimality argued by termination at a fixpoint; no stronger property
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K9,P,p.7 Sec. V,Minimized patches evaluated against hidden oracle tests,Held-out evaluation of the reduced patch
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K10,C,Sec. VI,Minimized patches compared with developer patches (some become identical),Developer patch used as a reference and not graded by the same method
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K11,P,Sec. V,4544 trajectories from four agents,Agent patches
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K12,A,Sections inspected (I-VI),No task contract beyond the test suite,
+DRA,R30b9dd2267,arXiv:2611.34875v1,K1,P,Sec. 3.2,Units are contiguous changed-line blocks; new or deleted file is one unit,Sub-patch units
+DRA,R30b9dd2267,arXiv:2611.34875v1,K2,P,Sec. 3.4,Each unit is reverted in the task container and the task tests are rerun,Counterfactual execution
+DRA,R30b9dd2267,arXiv:2611.34875v1,K3,A,Sec. 3.4; Sec. 6 Limitations,Units are reverted one at a time; authors state jointly needed pairs and mixed blocks can mislead,Single-unit reverts only (RQ5 pruning is cumulative but greedy)
+DRA,R30b9dd2267,arXiv:2611.34875v1,K4,A,Sec. 3.4; App. A Table 4,Reversions that cannot be applied or do not parse count as needed; registered AST units with dependency closure were replaced by line blocks,No dependency closure in the executed design
+DRA,R30b9dd2267,arXiv:2611.34875v1,K5,A,Sec. 3.1,O_test runs FAIL_TO_PASS and PASS_TO_PASS together as one oracle,No goal/preservation separation
+DRA,R30b9dd2267,arXiv:2611.34875v1,K6,C,Sec. 5.5 Table 1,Pruning with the agent's tests (plus PASS_TO_PASS) is evaluated with the task tests; main grading uses the task tests themselves,Separation only in the pruning experiment
+DRA,R30b9dd2267,arXiv:2611.34875v1,K7,P,Sec. 3.1; Sec. 3.3,Needed/unneeded per unit plus the role of the trajectory step that wrote it,Binary necessity plus provenance role
+DRA,R30b9dd2267,arXiv:2611.34875v1,K8,A,Sec. 3.1; App. B.2,NP=1 is defined to coincide with 1-minimality; no algorithmic guarantee is stated,Definitional link only
+DRA,R30b9dd2267,arXiv:2611.34875v1,K9,P,Sec. 3.4; App. C.1,LLM-written differential probes run on agent patch / reverted state / developer patch; mutation analysis of agent tests,Preservation probes beyond the task tests
+DRA,R30b9dd2267,arXiv:2611.34875v1,K10,P,Sec. 3.5,Developer patches graded by the same method (Delta_dev),Same-method developer calibration
+DRA,R30b9dd2267,arXiv:2611.34875v1,K11,P,Sec. 4.1,7660 resolved trajectories from 18 models (Copilot CLI),Agent patches
+DRA,R30b9dd2267,arXiv:2611.34875v1,K12,A,Sections inspected (1-7; App. A-B),No task contract beyond the task tests,
+DRA,R30b9dd2267,arXiv:2611.34875v1,K13,A,Sec. 6 Limitations; App. B.5,Role labels validated against a second LLM judge only; human labeling is a protocol for future work,No human validation yet
+RECAP,R707b3f5954,arXiv:2608.13292v1,K1,A,Abstract; Sec. I,Learned refiner rewrites the whole patch after generation,Whole-patch refinement
+RECAP,R707b3f5954,arXiv:2608.13292v1,K2,A,"Sec. IV-D, Eq. 4",OGR applies the refined patch and runs the tests; no part of the change is withdrawn,No counterfactual withdrawal
+RECAP,R707b3f5954,arXiv:2608.13292v1,K10,P,Abstract,Size of agent patches compared with developer patches across 28 approaches,Developer reference for size only
+RECAP,R707b3f5954,arXiv:2608.13292v1,K11,P,Abstract,28 LLM-based APR approaches on SWE-bench Verified,LLM/agent patches
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K1,C,p.1 Abstract,Artifact (file) roles: editable / inspect-only / required / protected,File-level granularity
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K2,A,p.4 Sec. 4,Evaluation compares agent runs with and without contracts; no withdrawal of edits,
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K12,P,p.1; p.3,Machine-readable contract generated from reusable maintenance knowledge before modification,A priori contract on artifacts; not on behavioural obligations of a final patch
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K11,P,p.1,Codex-based coding agent on 40 enterprise tasks,Agent edits
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K13,NR,p.4,Edit-selection F1 against task ground truth; source of ground truth not further verified,
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K1,P,Abstract,Agent patches split into ordered commits,Sub-patch partition
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K2,C,Abstract; p.5,Runnability checks after each commit guide grouping revisions,Execution checks runnability of prefixes; no necessity test
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K4,C,p.5,The agent considers dependencies when ordering commits,Agent-judged dependencies; no explicit relation
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K7,C,Abstract,Partition into purpose groups with messages,Group labels rather than contribution roles
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K11,P,Abstract,131 and 453 agent-generated patches,Agent patches
+AddIsMachine,Reba78ec96d,arXiv:2607.28887v1,K9,P,p.1; p.3,Retrofitted tests that fail if targeted code remains on 34 tasks,Test strengthening reveals deletion avoidance
+AddIsMachine,Reba78ec96d,arXiv:2607.28887v1,K10,P,p.1,Deletion recall measured against developer patches,Developer reference
+AddIsMachine,Reba78ec96d,arXiv:2607.28887v1,K11,P,p.1,Five leading SWE-bench Verified systems,Agent patches
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K4,P,p.1; p.5,Edit-induced consumer obligations (dependents that must be synchronised) are audited,Dependency obligations of edits
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K9,P,p.1,Supplementary execution checks expose consumer defects missed by task evaluations,Evidence beyond task tests
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K13,P,p.1; p.5,Full-corpus blinded human audit of DeepSWE runs,Human validation
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K11,P,p.1,deepseek-v4-flash and Qwen3.8-Flash trajectories,Agent patches
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K1,P,p.1-2,Bug-fixing commits split into bug-fixing and irrelevant changes,Sub-commit units
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K2,P,p.2,Enumerates subsets of the remaining changes and validates them on test cases,Counterfactual execution
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K3,P,p.2,Exhaustive enumeration of subsets after refactoring removal,Joint search (exhaustive)
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K4,C,p.1,Detected refactorings are excluded and reapplied on the faulty version,Refactoring separation rather than a general dependency model
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K11,A,p.1,Human-written patches in version control,
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K13,P,Abstract,Precision compared with human experts (99%),Human comparison
+Herbold2022,R9d43e85cac,arXiv:2011.06244v4,K1,P,p.5,Line-level labels for every changed line,Sub-commit units
+Herbold2022,R9d43e85cac,arXiv:2011.06244v4,K13,P,p.5,Four participants per line; consensus if three agree,Human labels (crowd)
+Herbold2022,R9d43e85cac,arXiv:2011.06244v4,K11,A,p.5,Bug-fixing commits of 23 Java projects,Human patches
+PatchDiff,R1b43919081,arXiv:2503.15223v2,K1,A,Abstract,Whole-patch differential testing against the developer patch,
+PatchDiff,R1b43919081,arXiv:2503.15223v2,K9,P,Abstract,29.6% of plausible patches behave differently from ground truth,Evidence beyond the benchmark tests
+PatchDiff,R1b43919081,arXiv:2503.15223v2,K11,P,Abstract,SWE-bench Verified agent patches,
+UTBoost,R58d5728ea6,arXiv:2506.09289v1,K1,A,Abstract,Test augmentation judged at task/patch level,
+UTBoost,R58d5728ea6,arXiv:2506.09289v1,K9,P,Abstract,Generated tests uncover 345 erroneous patches,
+PROBE,Re7d682c667,arXiv:2604.01518v2,K1,A,Results,Program variants of the oracle patch guide test augmentation; agent patches judged whole,
+PROBE,Re7d682c667,arXiv:2604.01518v2,K9,P,Results,Augmented tests lower resolved rates by 6.24-7.06%,
+SWEABS,Rf90eeaf5a6,arXiv:2603.00520v1,K1,A,Abstract,Whole-patch re-evaluation,
+SWEABS,Rf90eeaf5a6,arXiv:2603.00520v1,K9,P,Abstract,Mutation-driven adversarial tests reject 19.78% of accepted solutions,
+SpecTestGap,R40deb00488,arXiv:2611.31839v1,K9,C,Abstract; Sec. 4.1,Detects overspecified benchmark tests (the opposite risk: tests reject valid alternatives),Oracle validity analysis
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K1,P,p.2 Sec. 2.2,Methods added in agentic PRs are the units,Method-level units
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K2,A,p.2-3,Learned prediction; no execution,
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K13,P,p.2,Ground truth = methods deleted between PR creation and merge (review outcome),Human review behaviour as label
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K11,P,p.1,Agentic pull requests,
+PDB,Rcf0110d344,arXiv:2604.17338v5,K1,P,p.1-2,Edit-level precision against synthesized atomic bugs,Edit-level
+PDB,Rcf0110d344,arXiv:2604.17338v5,K10,P,p.1,Known minimal fix by construction,Synthetic reference
+PDB,Rcf0110d344,arXiv:2604.17338v5,K11,P,p.1,Frontier LLMs and agentic debugging strategies,
+SDC,Rdacd1f01ce,arXiv:2606.17099v1,K12,P,p.1,Explicit delegation contract (task / authority / work package / acceptance context),Contract for delegated agent work
+SDC,Rdacd1f01ce,arXiv:2606.17099v1,K9,P,p.1,Hidden acceptance tests and mutation checks,
+SDC,Rdacd1f01ce,arXiv:2606.17099v1,K13,C,p.1,Three condition-blinded model-based reviewers (192 reviews),LLM reviewers rather than humans
+SDC,Rdacd1f01ce,arXiv:2606.17099v1,K1,C,p.1,Scope analysis of changed files,File scope
+RuntimeContracts,Raf6d6061cf,arXiv:2611.19549v1,K12,P,Abstract,Executable contracts enforced while the agent works,Contract on engineering rules
+RuntimeContracts,Raf6d6061cf,arXiv:2611.19549v1,K6,P,Abstract,Violations scored by an oracle whose methods differ from the in-loop checks,
+RuntimeContracts,Raf6d6061cf,arXiv:2611.19549v1,K13,P,Abstract,Oracle validated by two human reviewers and a model reviewer,
+DEPTEST,Re8ec1341e1,SANER 2021 (green landing without PDF),ALL,I,ink.library.smu.edu.sg landing; no PDF retrieved,Abstract states coverage plus delta debugging to purify developer patches,
+CSlicer,R39c38fcf1d,TSE 2017 (closed),ALL,I,OpenAlex oa_status closed,Abstract states test-defined functional slices of histories,
+Definer,Rc4fcd7071f,ASE Journal 2019 (closed),ALL,I,OpenAlex oa_status closed,Abstract states dynamic delta refinement of slices,
+GenSlice,R7c7bddc24f,ICSME 2020 (closed),ALL,I,OpenAlex oa_status closed,Abstract states generalized semantic history slicing,
+BoundaryContracts,R8388f29493,arXiv:2611.01265v1,K5,C,p.1; p.3,Required and protected artifact roles separate what must change from what must stay unchanged,Artifact-level analogue of goal/preservation separation; not test obligations
+SWEABS,Rf90eeaf5a6,arXiv:2603.00520v1,K2,A,Abstract,Synthesizes mutant patches and adversarial tests; parts of the analysed patch are not withdrawn,Codebook rule M1: executing mutants is not counterfactual withdrawal
+PatchDiff,R1b43919081,arXiv:2503.15223v2,K2,A,Abstract,Differential testing of the whole agent patch against the developer patch; parts are not withdrawn,Rule M1
+PROBE,Re7d682c667,arXiv:2604.01518v2,K2,A,Abstract; Sec. 3,Program variants of the oracle patch guide test generation; parts of the analysed patch are not withdrawn,Rule M1
+TRIM,R731f1c46c1,arXiv:2607.18161v1,K13,A,Sections I-VI (full text),No human validation of removed edits reported anywhere in the paper,Human validation absent
+RECAP,R707b3f5954,arXiv:2608.13292v1,K3,A,"Sec. IV-D, Eqs. 2-4","One rewrite, judge decision, or rewrite-and-test with fallback per candidate; no subset search",No joint withdrawal search
+RECAP,R707b3f5954,arXiv:2608.13292v1,K4,A,"Sec. IV-B, IV-D",No relation among patch parts is described,No dependency model
+RECAP,R707b3f5954,arXiv:2608.13292v1,K5,C,"Sec. IV-A, Eq. 1",Concision is the objective and test correctness a constraint that preserves a correct patch,"Correctness constraint separated from the concision goal, not fix from preservation"
+RECAP,R707b3f5954,arXiv:2608.13292v1,K6,A,Sec. IV-D; V-B2; VII,OGR decides with the SWE-bench tests that also evaluate the result,Same oracle
+RECAP,R707b3f5954,arXiv:2608.13292v1,K7,A,"Sec. IV-D, Eq. 3",The judge labels the whole candidate as refinable or not,No per-unit label
+RECAP,R707b3f5954,arXiv:2608.13292v1,K8,C,Sec. V-D; IV-D,"OGR cannot drop an already-resolved instance, relative to the test suite only","Conditional, test-relative guarantee"
+RECAP,R707b3f5954,arXiv:2608.13292v1,K9,A,Sec. V-D; VII,No preservation checks beyond SWE-bench resolution,No additional preservation evidence
+RECAP,R707b3f5954,arXiv:2608.13292v1,K12,A,"Sec. IV-A, IV-B",The intended specification is conceptual and rarely available; input is issue and code context,No contract artifact
+RECAP,R707b3f5954,arXiv:2608.13292v1,K13,A,Sec. III-C; VII,Labels and judgments are LLM-produced; no human validation of the method's labels,Human validation absent
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K3,A,Sec. 3.1 Step 4,"Bisection over positions in one linear history, no subset search",No joint withdrawal search
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K5,P,Sec. 3.2.2; 5.2,Repair study scores target tests and previously passing tests separately,Separation in the repair study
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K6,P,Sec. 2.2; 3.1; 5.1,"Grouping is decided by runnability; evaluation uses test outcomes, which do not drive the grouping",Separate oracles
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K8,C,Sec. 2.2; 3.1 Steps 2-3,Each commit is runnable by construction when the final version is runnable; no formal proof,Conditional property
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K9,P,Sec. 3.2.1; 5.1; 5.2,Intermediate test failures and new regressions on previously passing tests are measured,Preservation evidence beyond runnability
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K10,A,Sec. 4.1.2; 5.1,Only agent patches are evaluated,No developer commits graded
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K12,C,Sec. 2.2; 3.1,Task formulation is explicit but no per-task artifact is produced,"Formulation, not an artifact"
+RucTangle,R4433b0ebac,arXiv:2610.11593v1,K13,A,Sec. 5.3; 6.2; 6.3,No human validation of groupings or messages; message quality not controlled,Human validation absent
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K5,P,Sec. IV-D; V-D3,A candidate must pass all tests of the faulty version and at least one triggering test that fails on it,Goal and preservation separated
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K6,P,Sec. IV-D; V-B; V-D2,Search uses the test suites; evaluation uses manually constructed Defects4J patches,Separate oracles
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K7,C,Sec. IV-B to IV-D,Refactorings are labeled individually; bug-fixing versus irrelevant is decided per subset,Partial per-unit label
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K8,A,Sec. I; IV-D; V-D3,No minimality or formal property of the output is stated,No guarantee
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K9,A,Sec. IV-D; V-E,Only compilation and the deciding test suites are run,No additional preservation evidence
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K10,NA,Sec. II; V,Only developer commits are analyzed,Not applicable
+BugBuilder,Rc29d61006c,arXiv:2103.00156v1,K12,C,Sec. I; IV-A,"Prose definition of a complete and concise patch, not an inspectable artifact",Partial contract
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K3,A,Sec. 3 RQ2,Each method is classified on its own,No joint withdrawal search
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K4,A,Sec. 2.3; Table 1,No relation between methods; features are per method,No dependency model
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K5,A,Sec. 3 RQ2; 5,The only target is a deleted or survived label,No separation
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K6,A,Sec. 2.2; 3 RQ2,Training and 10-fold evaluation use the same label source,Same oracle
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K7,P,Sec. 2.2; 3,Each added method is labeled deleted or survived and predicted individually,Per-unit label
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K8,A,Whole paper,Empirical results only,No guarantee
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K9,A,Sec. 3 RQ2; 5,No tests or checks detect lost behavior,No additional preservation evidence
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K10,A,Sec. 2.1; 4,Only agent-generated methods are analyzed,No human code graded
+WhatToCut,Re59611d466,arXiv:2602.17091v1,K12,A,Sec. 2.3; Table 1,Inputs are code features; no task specification,No contract artifact
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K1,P,Sec. 2.1; 2.2,The unit is an edit with its obligation and a specific consumer,Sub-patch unit
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K2,A,Sec. 6.1; 6.2,Original patches are compared with added consumer synchronizations; no part is withdrawn (rule M1),No withdrawal
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K3,A,Sec. 2.2; 6.1,No search procedure,No joint withdrawal search
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K5,P,"Sec. 6.1, Table 3; 6.2",Target checks and preserved checks are reported separately,Separation
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K6,A,Sec. 6.2,"No search, hence no separate search oracle",Not separated
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K7,P,Sec. 2.2; 3.1; App. E,"Each event receives its own state, scope label, and evidence type",Per-unit label
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K8,A,Sec. 2.2; 4.1; 7,Confirmation is limited to the tested relations; no formal property,No guarantee
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K10,A,Sec. 2.1; 6.1,The reference patch is not analyzed with the method,No reference patches graded
+EIDM,R7cdfeb5de9,arXiv:2611.29242v1,K12,C,Sec. 2.1; App. E,"Per-event obligations are recorded, but no task-level contract artifact",Partial contract
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K1,P,Sec. 2.1; Sec. 4.1.2,Change elements are AST-node changes from Diff/TS,Sub-patch units
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K2,P,Sec. 2.1,phi(X) reverts the elements of X and runs the bug-related test,Counterfactual execution
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K3,P,Sec. 2.1-2.2; Sec. 3,Delta debugging over subsets of change elements with a probabilistic running set,Joint withdrawal search
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K4,P,Sec. 3.2,Dependency matrix initialized from DDJ and updated to resolve compilation errors,Dependency-aware variants
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K5,A,Sec. 2.1,A single bug-related test decides the property,No goal/preservation separation
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K6,P,Sec. 4.1.1; Sec. 4.1.4,"Evaluation against human-isolated critical changes, not the search test",Separate evaluation oracle
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K7,C,Sec. 2.1; Eq. 1,Output is the critical change set; elements are in or out,Set membership
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K8,A,Sec. 2.1; Sec. 4,Eq. 1 states the objective argmin |X|; no minimality of the returned set is claimed,No guarantee stated
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K9,A,Sec. 2.1; Sec. 4,Only the bug-related test is executed,No additional preservation evidence
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K10,NA,Sec. 4.1.1,Developer bug fixes and bug-inducing commits only,Not applicable
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K11,A,Sec. 4.1.1,Defects4J and RegMiner human commits,No agent patches
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K12,C,Sec. 1; Eq. 1,"Formal definition of critical changes, not an inspectable task artifact",Partial contract
+C2D2,R82c06ae816,"ISSTA 2024 (ACM DL full text, 10.1145/3650212.3652129)",K13,P,Sec. 4.1.4; Sec. 4.4,65 regression bugs annotated by two authors (kappa 0.78) and Defects4J human-isolated changes,Human comparison
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K1,P,Sec. 3-4,AST delta decomposed into delta components of tree hunks,Sub-patch units
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K2,P,Sec. 5.1,Subsets are applied to produce intermediate versions and tested,Counterfactual execution
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K3,P,Sec. 5.1-5.2,Bisecting delta debugging and staged (hierarchical) DD,Joint withdrawal search
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K4,P,Sec. 4; Sec. 5.1,Syntactic and semantic coupling rules keep subsets buildable,Dependency-aware variants
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K5,A,Sec. 6.1.1,PASS/FAIL/UNRESOLVED from the triggering tests only,No goal/preservation separation
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K6,P,Sec. 6.1.3,Results compared with human-extracted Defects4J patches,Separate evaluation oracle
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K7,C,Sec. 5.1,Output is the failure-inducing set of components,Set membership
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K8,C,Sec. 5.1,"DD 'obtains 1-minimal failure-inducing changes', stated for the DD procedure with UNRESOLVED outcomes",Conditional 1-minimality
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K9,A,Sec. 6,Only the triggering tests decide,No additional preservation evidence
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K10,NA,Sec. 6,Developer bug fixes and regressions only,Not applicable
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K11,A,Sec. 6; Sec. 7,Human changes; machine-generated patches only mentioned as future use,No agent patches
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K12,A,Sec. 5.1,No task-level definition beyond the DD test,No contract
+Hashimoto2018,R1daaf4deb3,"ESEC/FSE 2018 (ACM DL full text, 10.1145/3236024.3236047)",K13,P,Sec. 6.1.3,Token overlap with human-extracted patches and manual semantic-equivalence inspection,Human comparison
+DDQuantum,R26ef6fd0e2,AST 2024 (ACM DL full text),K2,P,p3,Re-runs property-based tests on subsets of deltas,Counterfactual execution
+DDQuantum,R26ef6fd0e2,AST 2024 (ACM DL full text),K4,A,p3-4,Deltas split into subsets without dependency handling; inconclusive results returned,No dependency handling
+DDQuantum,R26ef6fd0e2,AST 2024 (ACM DL full text),K5,A,p3,One property-based test oracle,No separation
+DDQuantum,R26ef6fd0e2,AST 2024 (ACM DL full text),K8,A,p1-8,No property of the output is stated,No guarantee
+PracticalIsolation,Rd8f1954025,Journal version (ACM DL full text),K2,P,p2,Patches subsets of changes and observes execution,Counterfactual execution
+PracticalIsolation,Rd8f1954025,Journal version (ACM DL full text),K4,C,p3,Coverage-based dubious set mitigates unresolved outcomes caused by dependences,Heuristic proxy
+PracticalIsolation,Rd8f1954025,Journal version (ACM DL full text),K5,A,p1-2,A single test input t that passes P and fails P',No separation
+PracticalIsolation,Rd8f1954025,Journal version (ACM DL full text),K8,A,p2,Only DD's minimal difference is described; no guarantee for the output,No guarantee
+Yu2012,R0b9a7e00ea,ICSE 2012 companion (ACM DL full text),K2,P,p2,Augmented DD patches change subsets and runs t,Counterfactual execution
+Yu2012,R0b9a7e00ea,ICSE 2012 companion (ACM DL full text),K4,C,p2,Larger starting sets reduce compilation-error outcomes; no dependency model,Heuristic proxy
+Yu2012,R0b9a7e00ea,ICSE 2012 companion (ACM DL full text),K5,A,p2,A single test case t,No separation
+Yu2012,R0b9a7e00ea,ICSE 2012 companion (ACM DL full text),K8,A,p1-3,No minimality or other property is stated,No guarantee
+CompositeCommits,R9aff4b9370,ComUnt (ACM DL full text),K2,A,p1-2,Graph clustering; no variant is executed,No counterfactual execution
+CompositeCommits,R9aff4b9370,ComUnt (ACM DL full text),K4,C,p2,"Control, data, and name flow edges feed attributed graph clustering; not hard constraints",Dependencies as clustering input
+CompositeCommits,R9aff4b9370,ComUnt (ACM DL full text),K5,A,p2,No behavioral oracle,No separation
+CompositeCommits,R9aff4b9370,ComUnt (ACM DL full text),K8,A,p1-10,No property of the partition is stated,No guarantee
+HiddenDep,Rf3097b0f7b,ASE 2024 (ACM DL full text),K2,A,p1,GNN classification of change pairs; no execution,No counterfactual execution
+HiddenDep,Rf3097b0f7b,ASE 2024 (ACM DL full text),K4,C,p1-2,"Dependencies and hidden dependencies are learned features, not constraints",Dependencies as model input
+HiddenDep,Rf3097b0f7b,ASE 2024 (ACM DL full text),K5,A,p1-8,No behavioral oracle,No separation
+HiddenDep,Rf3097b0f7b,ASE 2024 (ACM DL full text),K8,A,p1-10,No property stated,No guarantee
+SmartCommit,Rb1375e0e92,ESEC/FSE 2021 (ACM DL full text),K2,A,p4,Graph partitioning; no execution,No counterfactual execution
+SmartCommit,Rb1375e0e92,ESEC/FSE 2021 (ACM DL full text),K4,P,p4,"Hard links from AST, data dependency, and call graph keep dependent hunks together",Dependency constraints
+SmartCommit,Rb1375e0e92,ESEC/FSE 2021 (ACM DL full text),K5,A,p4-8,No behavioral oracle,No separation
+SmartCommit,Rb1375e0e92,ESEC/FSE 2021 (ACM DL full text),K8,A,p1-11,No property stated,No guarantee
+UTANGO,Rfb965ee7df,ESEC/FSE 2022 (ACM DL full text),K2,A,p1-3,Learned clustering; no execution,No counterfactual execution
+UTANGO,Rfb965ee7df,ESEC/FSE 2022 (ACM DL full text),K4,C,p2-3,Context-aware graph embeddings; dependencies inform but do not constrain clusters,Dependencies as model input
+UTANGO,Rfb965ee7df,ESEC/FSE 2022 (ACM DL full text),K5,A,p1-10,No behavioral oracle,No separation
+UTANGO,Rfb965ee7df,ESEC/FSE 2022 (ACM DL full text),K8,A,p1-10,No property stated,No guarantee
+HierEdit,R8aa32eb42b,Edit-operation hierarchy (ACM DL full text),K2,A,p1-8,Reorders recorded operations; no tests executed,No counterfactual execution
+HierEdit,R8aa32eb42b,Edit-operation hierarchy (ACM DL full text),K4,P,p2; p4,Changes constructed from dependencies between edit operations,Dependency constraints
+HierEdit,R8aa32eb42b,Edit-operation hierarchy (ACM DL full text),K5,A,p2,No behavioral oracle,No separation
+HierEdit,R8aa32eb42b,Edit-operation hierarchy (ACM DL full text),K8,C,p2,Consistency of resulting changes is guaranteed when the procedure succeeds,Conditional consistency
+HistorySlicing,R31158a4647,ICSE 2012 (ACM DL full text),K2,A,p2,History graph of lines; no execution,No counterfactual execution
+HistorySlicing,R31158a4647,ICSE 2012 (ACM DL full text),K4,NR,p2,"Tracks line histories, not variants of a change",Not applicable to variants
+HistorySlicing,R31158a4647,ICSE 2012 (ACM DL full text),K5,A,p2,No behavioral oracle,No separation
+HistorySlicing,R31158a4647,ICSE 2012 (ACM DL full text),K8,A,p1-4,No property stated,No guarantee
+FHistorian,R45b8c4d288,SPLC 2017 (ACM DL full text),K2,P,p1-2,"Slices the history with the feature tests T_f, building on Definer",Counterfactual execution
+FHistorian,R45b8c4d288,SPLC 2017 (ACM DL full text),K4,P,p1-2,Depends-on relationships between features and commits,Dependency constraints
+FHistorian,R45b8c4d288,SPLC 2017 (ACM DL full text),K5,A,p1-2,Feature test suite T_f is the only oracle,No separation
+FHistorian,R45b8c4d288,SPLC 2017 (ACM DL full text),K8,P,p1,Feature changes are 'guaranteed to preserve the desired behaviors',Stated soundness
+Wily,R76bb39fa4e,Wily (ACM DL full text),K2,A,p1,Complexity deltas reported to the agent; no withdrawal,No counterfactual execution
+Wily,R76bb39fa4e,Wily (ACM DL full text),K4,NR,p1-4,Not applicable,Not applicable
+Wily,R76bb39fa4e,Wily (ACM DL full text),K5,A,p1,Pass/fail on SWE-bench tests plus a complexity signal,No separation
+Wily,R76bb39fa4e,Wily (ACM DL full text),K8,A,p1-4,No property stated,No guarantee
+ShibbolethTool,Rda6e3acdd0,Tool paper (ACM DL full text),K2,A,p1,Whole-patch heuristics; no withdrawal,No counterfactual execution
+ShibbolethTool,Rda6e3acdd0,Tool paper (ACM DL full text),K4,NR,p1-4,Not applicable,Not applicable
+ShibbolethTool,Rda6e3acdd0,Tool paper (ACM DL full text),K5,P,p1,"Heuristics from both test and production code, including originally passing tests",Separation via passing tests
+ShibbolethTool,Rda6e3acdd0,Tool paper (ACM DL full text),K8,A,p1-4,No property stated,No guarantee
+FURINA,R9bada17764,TOSEM (ACM DL full text),K2,A,p1-2,Multi-agent reasoning over a patch; no withdrawal,No counterfactual execution
+FURINA,R9bada17764,TOSEM (ACM DL full text),K4,NR,p1-25,Not applicable,Not applicable
+FURINA,R9bada17764,TOSEM (ACM DL full text),K5,A,p1,Judges overfitting against developer intent from failing tests,No separation
+FURINA,R9bada17764,TOSEM (ACM DL full text),K8,A,p10; p22,No property of the output stated,No guarantee
+PRISM,Rebd6105028,OOPSLA 2025 (ACM DL full text),K2,A,p1,Static semantic features of whole patches,No counterfactual execution
+PRISM,Rebd6105028,OOPSLA 2025 (ACM DL full text),K4,NR,p9,"Data dependencies are analysis features, not variants",Not applicable
+PRISM,Rebd6105028,OOPSLA 2025 (ACM DL full text),K5,A,p1,Patch classification only,No separation
+PRISM,Rebd6105028,OOPSLA 2025 (ACM DL full text),K8,C,p5,Learning algorithm guarantees a specified correct-patch preservation ratio on the training set,Conditional guarantee
+Ghanbari2022,Rb53c4f62e4,"ISSTA 2022 (ACM DL full text, 10.1145/3533767.3534368)",K2,A,p1,Whole-patch impact measures,No counterfactual execution
+Ghanbari2022,Rb53c4f62e4,"ISSTA 2022 (ACM DL full text, 10.1145/3533767.3534368)",K4,NR,p1-12,Not applicable,Not applicable
+Ghanbari2022,Rb53c4f62e4,"ISSTA 2022 (ACM DL full text, 10.1145/3533767.3534368)",K5,P,p1,Impact on originally passing tests is measured separately from the fix,Separation via passing tests
+Ghanbari2022,Rb53c4f62e4,"ISSTA 2022 (ACM DL full text, 10.1145/3533767.3534368)",K8,A,p1-12,No property stated,No guarantee
+MicroScope,R65d07671ce,ICSE 2025 (ACM DL full text),K2,A,p1-7,Static Datalog analysis,No counterfactual execution
+MicroScope,R65d07671ce,ICSE 2025 (ACM DL full text),K4,P,p1-7,Datalog rules relate changes to impacted interfaces through dependencies,Dependency analysis
+MicroScope,R65d07671ce,ICSE 2025 (ACM DL full text),K5,A,p1,"Impact estimation, no behavioral oracle",No separation
+MicroScope,R65d07671ce,ICSE 2025 (ACM DL full text),K8,A,p7,Authors acknowledge that the may-alias treatment is unsound,No guarantee
+RefineCIA,R58f453a76c,ISSTA 2017 (ACM DL full text),K2,A,p1-10,Static dataflow analysis,No counterfactual execution
+RefineCIA,R58f453a76c,ISSTA 2017 (ACM DL full text),K4,P,p2,Data and control dependencies propagate impact,Dependency analysis
+RefineCIA,R58f453a76c,ISSTA 2017 (ACM DL full text),K5,A,p1,No behavioral oracle,No separation
+RefineCIA,R58f453a76c,ISSTA 2017 (ACM DL full text),K8,P,Thm. 3.2; Thm. 4.3; Thm. 4.4,Soundness theorems for the refined impact analysis,Stated soundness
+CIA-AO,R1e3f02c4e1,CIA for OO to AO programs (ACM DL full text),K2,A,p1-2,Static analysis,No counterfactual execution
+CIA-AO,R1e3f02c4e1,CIA for OO to AO programs (ACM DL full text),K4,P,p1-2,Impacts computed from dependency relations in base code,Dependency analysis
+CIA-AO,R1e3f02c4e1,CIA for OO to AO programs (ACM DL full text),K5,A,p1,No behavioral oracle,No separation
+CIA-AO,R1e3f02c4e1,CIA for OO to AO programs (ACM DL full text),K8,A,p1-6,No property stated,No guarantee
+SWEOverfit,Rc147c8b478,Test overfitting on SWE-bench (ACM DL full text),K2,A,p1,Whole-patch test execution,No counterfactual execution
+SWEOverfit,Rc147c8b478,Test overfitting on SWE-bench (ACM DL full text),K4,NR,p1-4,Not applicable,Not applicable
+SWEOverfit,Rc147c8b478,Test overfitting on SWE-bench (ACM DL full text),K5,P,p1,Regression tests t_old for existing behavior are distinguished from acceptance tests t_gold,Separation
+SWEOverfit,Rc147c8b478,Test overfitting on SWE-bench (ACM DL full text),K8,A,p1-4,No property stated,No guarantee
+CSlicer,R39c38fcf1d,"ASE 2015 conference version (ACM DL full text, 10.1109/ase.2015.47); the TSE 2017 article extends it",K2,NR,Sec. III,Static slicing; tests define the functionality,Not inspected in the TSE version
+CSlicer,R39c38fcf1d,"ASE 2015 conference version (ACM DL full text, 10.1109/ase.2015.47); the TSE 2017 article extends it",K4,P,Sec. III-IV,Compilation and functional dependencies (COMPDEP rules),Dependency constraints
+CSlicer,R39c38fcf1d,"ASE 2015 conference version (ACM DL full text, 10.1109/ase.2015.47); the TSE 2017 article extends it",K5,A,Sec. III,Tests T define the functionality to preserve; no separate obligations,No separation
+CSlicer,R39c38fcf1d,"ASE 2015 conference version (ACM DL full text, 10.1109/ase.2015.47); the TSE 2017 article extends it",K8,P,Theorem 1,Soundness of the sliced history under well-typedness of intermediate versions,Stated soundness
